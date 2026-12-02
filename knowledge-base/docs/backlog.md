@@ -128,10 +128,13 @@ Rank
 
 
 <a id="urtheil-und-schluss-formen"></a>
-### The twelve forms of judgment and nine of syllogism as notions, read line by line
+### Read the forms of judgment from the infinite judgment on, and the syllogism, line by line; correct the notions where the reading shows more
 
 Status
 : open
+
+Note
+: 2026-12-03: the twelve and nine forms are notions with their wordings (PR after #7). Not yet read line by line: judgment from c. Unendliches Urtheil on, and the whole chapter Der Schluß.
 
 About
 : lehre-vom-begriff

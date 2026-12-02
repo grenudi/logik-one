@@ -15,10 +15,10 @@ let werden = die_wahrheit_des_seyns_und_des_nichts_ist_das_werden((seyn, nichts)
 ## How far it is
 
 The whole work, from *Seyn* to the absolute Idee, which goes back into *Seyn* and lets itself go as
-*Natur*: 170 notions, 176 relations. The doctrine of Being and the doctrine of Essence were read line by
+*Natur*: 194 notions, 200 relations. The doctrine of Being and the doctrine of Essence were read line by
 line in the main text (without the Anmerkungen). The doctrine of the Concept is written at the level of
-its main notions: its first chapter was read whole, the rest at the opening and close of each part, and the
-forms of judgment and syllogism, definition, division and theorem are named but not yet notions. The whole of
+its main notions: its first chapter was read whole, the rest at the opening and close of each part, the forms
+of judgment and syllogism are notions; definition, division and theorem are named but not yet notions. The whole of
 it as one page, diagram and tables: [GANG.md](GANG.md). The rest of the work is on the backlog
 (`tad q next`).
 

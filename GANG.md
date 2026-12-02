@@ -1,6 +1,6 @@
 # Der Gang
 
-*Printed by `cargo run -- seite` from the Rust source; not written by hand. 170 notions, 176 relations, from Seyn on.*
+*Printed by `cargo run -- seite` from the Rust source; not written by hand. 194 notions, 200 relations, from Seyn on.*
 
 ```mermaid
 flowchart TD
@@ -145,14 +145,38 @@ flowchart TD
     Besonderes["das Besondere"]
     Einzelnes["das Einzelne"]
     Urtheil["Urtheil"]
+    Subjekt["Subjekt"]
+    Prädikat["Prädikat"]
+    Kopula["Kopula"]
     UrtheilDesDaseyns["Urtheil des Daseyns"]
+    PositivesUrtheil["positives Urtheil"]
+    NegativesUrtheil["negatives Urtheil"]
+    UnendlichesUrtheil["unendliches Urtheil"]
     UrtheilDerReflexion["Urtheil der Reflexion"]
+    SingularesUrtheil["singulares Urtheil"]
+    PartikularesUrtheil["partikulares Urtheil"]
+    UniversellesUrtheil["universelles Urtheil"]
     UrtheilDerNothwendigkeit["Urtheil der Nothwendigkeit"]
+    KategorischesUrtheil["kategorisches Urtheil"]
+    HypothetischesUrtheil["hypothetisches Urtheil"]
+    DisjunktivesUrtheil["disjunktives Urtheil"]
     UrtheilDesBegriffs["Urtheil des Begriffs"]
+    AssertorischesUrtheil["assertorisches Urtheil"]
+    ProblematischesUrtheil["problematisches Urtheil"]
+    ApodiktischesUrtheil["apodiktisches Urtheil"]
     Schluß["Schluß"]
     SchlußDesDaseyns["Schluß des Daseyns"]
+    ErsteFigur["erste Figur"]
+    ZweiteFigur["zweite Figur"]
+    DritteFigur["dritte Figur"]
     SchlußDerReflexion["Schluß der Reflexion"]
+    SchlußDerAllheit["Schluß der Allheit"]
+    SchlußDerInduktion["Schluß der Induktion"]
+    SchlußDerAnalogie["Schluß der Analogie"]
     SchlußDerNothwendigkeit["Schluß der Nothwendigkeit"]
+    KategorischerSchluß["kategorischer Schluß"]
+    HypothetischerSchluß["hypothetischer Schluß"]
+    DisjunktiverSchluß["disjunktiver Schluß"]
     Objektivität["Objektivität"]
     Mechanismus["Mechanismus"]
     MechanischerProceß["mechanischer Proceß"]
@@ -441,16 +465,45 @@ flowchart TD
     Besonderes -->|"ist aufgehoben in"| Einzelnes
     Begriff -->|"ist gesetzt als"| Urtheil
     Einzelnes -->|"ist gesetzt als"| Urtheil
+    Urtheil -->|"hat an ihm den Unterschied"| Subjekt
+    Urtheil -->|"gegen sein Anderes gesetzt ist"| Prädikat
+    Subjekt -->|"gegen sein Anderes gesetzt ist"| Prädikat
+    Subjekt -->|"ist identisch als"| Kopula
+    Prädikat -->|"ist identisch als"| Kopula
     Urtheil -->|"ist zunächst"| UrtheilDesDaseyns
-    UrtheilDesDaseyns -->|"ist übergegangen in"| UrtheilDerReflexion
-    UrtheilDerReflexion -->|"geht über in"| UrtheilDerNothwendigkeit
-    UrtheilDerNothwendigkeit -->|"ist erhoben zu"| UrtheilDesBegriffs
-    UrtheilDesBegriffs -->|"ist übergegangen in"| Schluß
+    Kopula -->|"ist zunächst"| UrtheilDesDaseyns
+    UrtheilDesDaseyns -->|"ist zunächst"| PositivesUrtheil
+    PositivesUrtheil -->|"hat zu seiner Wahrheit"| NegativesUrtheil
+    NegativesUrtheil -->|"hat zu seiner Wahrheit"| UnendlichesUrtheil
+    UnendlichesUrtheil -->|"ist übergegangen in"| UrtheilDerReflexion
+    UrtheilDerReflexion -->|"ist zunächst"| SingularesUrtheil
+    SingularesUrtheil -->|"hat zu seiner Wahrheit"| PartikularesUrtheil
+    PartikularesUrtheil -->|"ist übergegangen in"| UniversellesUrtheil
+    UniversellesUrtheil -->|"geht über in"| UrtheilDerNothwendigkeit
+    UrtheilDerNothwendigkeit -->|"ist zunächst"| KategorischesUrtheil
+    KategorischesUrtheil -->|"ist übergegangen in"| HypothetischesUrtheil
+    HypothetischesUrtheil -->|"ist bestimmt zu"| DisjunktivesUrtheil
+    DisjunktivesUrtheil -->|"ist erhoben zu"| UrtheilDesBegriffs
+    UrtheilDesBegriffs -->|"ist zunächst"| AssertorischesUrtheil
+    AssertorischesUrtheil -->|"ist bestimmt zu"| ProblematischesUrtheil
+    ProblematischesUrtheil -->|"ist gesetzt als"| ApodiktischesUrtheil
+    ApodiktischesUrtheil -->|"ist übergegangen in"| Schluß
     Begriff -->|"ist übergegangen in"| Schluß
     Schluß -->|"ist zunächst"| SchlußDesDaseyns
-    SchlußDesDaseyns -->|"ist gesetzt als"| SchlußDerReflexion
-    SchlußDerReflexion -->|"ist übergegangen in"| SchlußDerNothwendigkeit
-    SchlußDerNothwendigkeit -->|"hebt sich auf in"| Objektivität
+    SchlußDesDaseyns -->|"ist zunächst"| ErsteFigur
+    ErsteFigur -->|"hat zu seiner Wahrheit"| ZweiteFigur
+    ZweiteFigur -->|"hat zu seiner Wahrheit"| DritteFigur
+    ErsteFigur -->|"ist übergegangen in"| SchlußDerReflexion
+    ZweiteFigur -->|"ist übergegangen in"| SchlußDerReflexion
+    DritteFigur -->|"ist übergegangen in"| SchlußDerReflexion
+    SchlußDerReflexion -->|"ist zunächst"| SchlußDerAllheit
+    SchlußDerAllheit -->|"geht über in"| SchlußDerInduktion
+    SchlußDerInduktion -->|"hat zu seiner Wahrheit"| SchlußDerAnalogie
+    SchlußDerAnalogie -->|"ist übergegangen in"| SchlußDerNothwendigkeit
+    SchlußDerNothwendigkeit -->|"ist zunächst"| KategorischerSchluß
+    KategorischerSchluß -->|"ist bestimmt zu"| HypothetischerSchluß
+    HypothetischerSchluß -->|"ist bestimmt zu"| DisjunktiverSchluß
+    DisjunktiverSchluß -->|"hebt sich auf in"| Objektivität
     Begriff -->|"hebt sich auf in"| Objektivität
     Objektivität -->|"ist zunächst"| Mechanismus
     Mechanismus -->|"ist bestimmt zu"| MechanischerProceß
@@ -623,14 +676,38 @@ flowchart TD
 | **das Besondere** | das Besondere | the particular | Zweiter Theil, Erster Abschnitt, Erstes Kapitel, B. Der besondere Begriff | Das Besondere ist das Allgemeine selbst, aber es ist dessen Unterschied oder Beziehung auf ein Anderes, |
 | **das Einzelne** | das Einzelne | the individual | Zweiter Theil, Erster Abschnitt, Erstes Kapitel, C. Das Einzelne | Das Einzelne also ist als sich auf sich beziehende Negativität unmittelbare Identität des Negativen mit sich; |
 | **Urtheil** | Urteil | judgment | Zweiter Theil, Erster Abschnitt, Zweites Kapitel. Das Urtheil | Das Urtheil ist die am Begriffe selbst gesetzte Bestimmtheit desselben. |
+| **Subjekt** | Subjekt | the subject | Zweiter Theil, Erster Abschnitt, Zweites Kapitel. Das Urtheil | so ist das Subjekt als solches zunächst nur eine Art von Name; |
+| **Prädikat** | Prädikat | the predicate | Zweiter Theil, Erster Abschnitt, Zweites Kapitel. Das Urtheil | Das Prädikat drückt das Subjekt in seinem Begriffe aus; |
+| **Kopula** | Kopula | the copula | Zweiter Theil, Erster Abschnitt, Zweites Kapitel. Das Urtheil | die Kopula ist als die noch unbestimmte Beziehung des Seyns überhaupt: A ist B; |
 | **Urtheil des Daseyns** | Urteil des Daseins | the judgment of existence | Zweiter Theil, Erster Abschnitt, Zweites Kapitel, A. Das Urtheil des Daseyns | das auch das qualitative genannt werden kann, |
+| **positives Urtheil** | positives Urteil | the positive judgment | Zweiter Theil, Erster Abschnitt, Zweites Kapitel, A. Das Urtheil des Daseyns, a. Das positive Urtheil | Dieser Ausdruck muß nicht gefaßt werden: A ist B; denn A und B sind gänzlich formlose und daher bedeutungslose Namen; |
+| **negatives Urtheil** | negatives Urteil | the negative judgment | Zweiter Theil, Erster Abschnitt, Zweites Kapitel, A. Das Urtheil des Daseyns, b. Negatives Urtheil | Das negative Urtheil ist also nicht die totale |
+| **unendliches Urtheil** | unendliches Urteil | the infinite judgment | Zweiter Theil, Erster Abschnitt, Zweites Kapitel, A. Das Urtheil des Daseyns, c. Unendliches Urtheil | ist ein widersinniges Urtheil. |
 | **Urtheil der Reflexion** | Urteil der Reflexion | the judgment of reflection | Zweiter Theil, Erster Abschnitt, Zweites Kapitel, B. Das Urtheil der Reflexion | Im Reflexions-Urtheil ist eigentlich erst ein bestimmter Inhalt, d. h. ein Inhalt überhaupt vorhanden; |
+| **singulares Urtheil** | singuläres Urteil | the singular judgment | Zweiter Theil, Erster Abschnitt, Zweites Kapitel, B. Das Urtheil der Reflexion, a. Das singulare Urtheil | Dieses ist ein wesentlich Allgemeines. |
+| **partikulares Urtheil** | partikuläres Urteil | the particular judgment | Zweiter Theil, Erster Abschnitt, Zweites Kapitel, B. Das Urtheil der Reflexion, b. Das partikulare Urtheil | Besonderheit sich deswegen als Einige bestimmte, |
+| **universelles Urtheil** | universelles Urteil | the universal judgment | Zweiter Theil, Erster Abschnitt, Zweites Kapitel, B. Das Urtheil der Reflexion, c. Das universelle Urtheil | Alle sind alle Einzelne; das Einzelne ist unverändert darin. |
 | **Urtheil der Nothwendigkeit** | Urteil der Notwendigkeit | the judgment of necessity | Zweiter Theil, Erster Abschnitt, Zweites Kapitel, C. Das Urtheil der Nowthwendigkeit, a. Das kategorische Urtheil | Die Gattung theilt sich, oder stößt sich wesentlich in Arten ab; |
+| **kategorisches Urtheil** | kategorisches Urteil | the categorical judgment | Zweiter Theil, Erster Abschnitt, Zweites Kapitel, C. Das Urtheil der Nowthwendigkeit, a. Das kategorische Urtheil | kategorische Urtheil hat nun eine solche Allgemeinheit zum |
+| **hypothetisches Urtheil** | hypothetisches Urteil | the hypothetical judgment | Zweiter Theil, Erster Abschnitt, Zweites Kapitel, C. Das Urtheil der Nowthwendigkeit, b. Das hypothetische Urtheil | Wenn A ist, so ist B; oder das Seyn des A ist nicht sein eigenes Seyn, sondern das Seyn eines Andern, des B. |
+| **disjunktives Urtheil** | disjunktives Urteil | the disjunctive judgment | Zweiter Theil, Erster Abschnitt, Zweites Kapitel, C. Das Urtheil der Nowthwendigkeit, c. Das disjunktive Urtheil | disjunktive Urtheil ist daher die objektive Allgemeinheit zugleich in der Vereinigung mit der Form gesetzt. |
 | **Urtheil des Begriffs** | Urteil des Begriffs | the judgment of the concept | Zweiter Theil, Erster Abschnitt, Zweites Kapitel, D. Das Urtheil des Begriffs | --Solches Urtheil enthält daher erst eine wahrhafte Beurtheilung; |
+| **assertorisches Urtheil** | assertorisches Urteil | the assertoric judgment | Zweiter Theil, Erster Abschnitt, Zweites Kapitel, D. Das Urtheil des Begriffs, a. Das assertorische Urtheil | (Dieß Haus ist schlecht, diese Handlung ist gut.) |
+| **problematisches Urtheil** | problematisches Urteil | the problematic judgment | Zweiter Theil, Erster Abschnitt, Zweites Kapitel, D. Das Urtheil des Begriffs, b. Das problematische Urtheil | Das problematische Urtheil ist das assertorische, insofern dieses ebenso wohl positiv als negativ genommen werden muß. |
+| **apodiktisches Urtheil** | apodiktisches Urteil | the apodictic judgment | Zweiter Theil, Erster Abschnitt, Zweites Kapitel, D. Das Urtheil des Begriffs, c. Das apodiktische Urtheil | Das Urtheil hat daher an der Beschaffenheit des Subjekts seinen Grund, und ist dadurch apodiktisch. |
 | **Schluß** | Schluss | the syllogism | Zweiter Theil, Erster Abschnitt, Drittes Kapitel. Der Schluß | Der Schluß ist somit der vollständig gesetzte Begriff; er ist daher das Vernünftige. |
 | **Schluß des Daseyns** | Schluss des Daseins | the syllogism of existence | Zweiter Theil, Erster Abschnitt, Drittes Kapitel, A. Der Schluß des Daseyns | Der erste Schluß ist daher der eigentlich formelle. |
+| **erste Figur** | erste Figur | the first figure | Zweiter Theil, Erster Abschnitt, Drittes Kapitel, A. Der Schluß des Daseyns, a. Erste Figur des Schlusses | Einzelnheit schließt sich durch die Besonderheit mit der Allgemeinheit zusammen; |
+| **zweite Figur** | zweite Figur | the second figure | Zweiter Theil, Erster Abschnitt, Drittes Kapitel, A. Der Schluß des Daseyns, b. Die zweite Figur: B-E-A | für sich zusammengeschlossen ist, sondern durch eine Zufälligkeit, oder in einer Einzelnheit. |
+| **dritte Figur** | dritte Figur | the third figure | Zweiter Theil, Erster Abschnitt, Drittes Kapitel, A. Der Schluß des Daseyns, c. Die dritte Figur: E-A-B | 1. Dieser dritte Schluß hat keine einzige unmittelbare Prämisse mehr; |
 | **Schluß der Reflexion** | Schluss der Reflexion | the syllogism of reflection | Zweiter Theil, Erster Abschnitt, Drittes Kapitel, B. Der Schluß der Reflexion | indem die Mitte als die Totalität der Bestimmungen gesetzt ist; |
+| **Schluß der Allheit** | Schluss der Allheit | the syllogism of allness | Zweiter Theil, Erster Abschnitt, Drittes Kapitel, B. Der Schluß der Reflexion, a. Schluß der Allheit | 1. Der Schluß der Allheit ist der Verstandesschluß in seiner Vollkommenheit, mehr aber noch nicht. |
+| **Schluß der Induktion** | Schluss der Induktion | the syllogism of induction | Zweiter Theil, Erster Abschnitt, Drittes Kapitel, B. Der Schluß der Reflexion, b. Schluß der Induktion | der Schluß der Induktion unter dem der zweiten A-E-B, |
+| **Schluß der Analogie** | Schluss der Analogie | the syllogism of analogy | Zweiter Theil, Erster Abschnitt, Drittes Kapitel, B. Der Schluß der Reflexion, c. Der Schluß der Analogie | E-A-B zu seinem abstrakten Schema. |
 | **Schluß der Nothwendigkeit** | Schluss der Notwendigkeit | the syllogism of necessity | Zweiter Theil, Erster Abschnitt, Drittes Kapitel, C. Der Schluß der Nothwendigkeit | die allgemeine Natur der Sache, die Gattung. |
+| **kategorischer Schluß** | kategorischer Schluss | the categorical syllogism | Zweiter Theil, Erster Abschnitt, Drittes Kapitel, C. Der Schluß der Nothwendigkeit, a. Der kategorische Schluß | 1. Der kategorische Schluß hat das kategorische Urtheil zu einer oder zu seinen beiden Prämissen. |
+| **hypothetischer Schluß** | hypothetischer Schluss | the hypothetical syllogism | Zweiter Theil, Erster Abschnitt, Drittes Kapitel, C. Der Schluß der Nothwendigkeit, b. Der hypothetische Schluß | hypothetische Schluß fügt diese Unmittelbarkeit des Seyns hinzu: |
+| **disjunktiver Schluß** | disjunktiver Schluss | the disjunctive syllogism | Zweiter Theil, Erster Abschnitt, Drittes Kapitel, C. Der Schluß der Nothwendigkeit, c. Der disjunktive Schluß | so steht der disjunktive unter dem Schema der dritten Figur des formalen Schlusses: E-A-B. |
 | **Objektivität** | Objektivität | objectivity | Zweiter Theil, Erster Abschnitt, Drittes Kapitel, C. Der Schluß der Nothwendigkeit, c. Der disjunktive Schluß | daher eine Sache, die an und für sich ist,--die Objektivität. |
 | **Mechanismus** | Mechanismus | mechanism | Zweiter Theil, Zweiter Abschnitt, Erstes Kapitel. Der Mechanismus | zwischen den Verbunden Statt findet, diese Beziehung ihnen eine fremde ist, |
 | **mechanischer Proceß** | mechanischer Prozess | the mechanical process | Zweiter Theil, Zweiter Abschnitt, Erstes Kapitel, B. Der mechanische Proceß | Wenn die Objekte nur als in sich abgeschlossene Totalitäten betrachtet werden, so können sie nicht auf einander wirken. |
@@ -802,32 +879,56 @@ flowchart TD
 | 145 | das Allgemeine ist bestimmt zu das Besondere | bestimmt sich, so ist es selbst das Besondere; | Zweiter Theil, Erster Abschnitt, Erstes Kapitel, B. Der besondere Begriff | `das_allgemeine_bestimmt_sich_so_ist_es_selbst_das_besondere` |
 | 146 | das Allgemeine und das Besondere sind aufgehoben in das Einzelne | Die Einzelnheit ist, wie sich ergeben, schon durch die Besonderheit gesetzt; | Zweiter Theil, Erster Abschnitt, Erstes Kapitel, C. Das Einzelne | `die_einzelnheit_ist_schon_durch_die_besonderheit_gesetzt` |
 | 147 | Begriff und das Einzelne sind gesetzt als Urtheil | oder als Einzelnheit ist er als Urtheil gesetzt. | Zweiter Theil, Erster Abschnitt, Erstes Kapitel, C. Das Einzelne | `als_einzelnheit_ist_der_begriff_als_urtheil_gesetzt` |
-| 148 | Urtheil ist zunächst Urtheil des Daseyns | Diese Unmittelbarkeit macht das erste Urtheil zu einem Urtheile des Daseyns, | Zweiter Theil, Erster Abschnitt, Zweites Kapitel, A. Das Urtheil des Daseyns | `das_erste_urtheil_ist_ein_urtheil_des_daseyns` |
-| 149 | Urtheil des Daseyns ist übergegangen in Urtheil der Reflexion | Das Urtheil des Daseyns ist in das Urtheil der Reflexion übergegangen. | Zweiter Theil, Erster Abschnitt, Zweites Kapitel, A. Das Urtheil des Daseyns, c. Unendliches Urtheil | `das_urtheil_des_daseyns_ist_in_das_urtheil_der_reflexion_übergegangen` |
-| 150 | Urtheil der Reflexion geht über in Urtheil der Nothwendigkeit | --Dieser an und für sich seyende Zusammenhang macht die Grundlage eines neuen Urtheils aus;--des Urtheils der Nothwendigkeit. | Zweiter Theil, Erster Abschnitt, Zweites Kapitel, B. Das Urtheil der Reflexion, c. Das universelle Urtheil | `der_an_und_für_sich_seyende_zusammenhang_ist_die_grundlage_des_urtheils_der_nothwendigkeit` |
-| 151 | Urtheil der Nothwendigkeit ist erhoben zu Urtheil des Begriffs | das bloße Urtheil der Nothwendigkeit hat sich damit zum Urtheil des Begriffs erhoben. | Zweiter Theil, Erster Abschnitt, Zweites Kapitel, C. Das Urtheil der Nowthwendigkeit, c. Das disjunktive Urtheil | `das_urtheil_der_nothwendigkeit_hat_sich_zum_urtheil_des_begriffs_erhoben` |
-| 152 | Urtheil des Begriffs und Begriff sind übergegangen in Schluß | Erfüllung der Kopula ist das Urtheil zum Schlusse geworden. | Zweiter Theil, Erster Abschnitt, Zweites Kapitel, D. Das Urtheil des Begriffs, c. Das apodiktische Urtheil | `durch_die_erfüllung_der_kopula_ist_das_urtheil_zum_schlusse_geworden` |
-| 153 | Schluß ist zunächst Schluß des Daseyns | 1. Der Schluß, wie er unmittelbar ist, hat zu seinen Momenten die Begriffsbestimmungen als unmittelbare. | Zweiter Theil, Erster Abschnitt, Drittes Kapitel, A. Der Schluß des Daseyns | `der_schluß_wie_er_unmittelbar_ist_ist_der_schluß_des_daseyns` |
-| 154 | Schluß des Daseyns ist gesetzt als Schluß der Reflexion | Nunmehr ist sie gesetzt als die Totalität der Bestimmungen; | Zweiter Theil, Erster Abschnitt, Drittes Kapitel, B. Der Schluß der Reflexion | `die_mitte_ist_gesetzt_als_die_totalität_der_bestimmungen` |
-| 155 | Schluß der Reflexion ist übergegangen in Schluß der Nothwendigkeit | der Reflexion in den Schluß der Nothwendigkeit übergegangen. | Zweiter Theil, Erster Abschnitt, Drittes Kapitel, B. Der Schluß der Reflexion, c. Der Schluß der Analogie | `der_schluß_der_reflexion_ist_in_den_schluß_der_nothwendigkeit_übergegangen` |
-| 156 | Schluß der Nothwendigkeit und Begriff heben sich auf in Objektivität | Damit ist der Begriff überhaupt realisirt worden; bestimmter hat er eine solche Realität gewonnen, welche Objektivität ist. | Zweiter Theil, Erster Abschnitt, Drittes Kapitel, C. Der Schluß der Nothwendigkeit, c. Der disjunktive Schluß | `der_begriff_hat_eine_realität_gewonnen_welche_objektivität_ist` |
-| 157 | Objektivität ist zunächst Mechanismus | Vor's Erste nun ist die Objektivität in ihrer Unmittelbarkeit, | Zweiter Theil, Zweiter Abschnitt. Die Objektivität | `die_objektivität_in_ihrer_unmittelbarkeit_ist_der_mechanismus` |
-| 158 | Mechanismus ist bestimmt zu mechanischer Proceß | Widerspruch ist somit die negative Einheit mehrerer sich in ihr schlechthin abstoßender Objekte,--der mechanische Proceß. | Zweiter Theil, Zweiter Abschnitt, Erstes Kapitel, A. Das mechanische Objekt | `der_widerspruch_der_gleichgültigen_objekte_ist_der_mechanische_proceß` |
-| 159 | mechanischer Proceß hat zu seiner Wahrheit Centrum | objektive Einsseyn der Objekte, welches individuelle Selbstständigkeit,--das Centrum ist. | Zweiter Theil, Zweiter Abschnitt, Erstes Kapitel, B. Der mechanische Proceß, c. Das Produkt des mechanischen Processes | `das_objektive_einsseyn_der_objekte_ist_das_centrum` |
-| 160 | Centrum ist übergegangen in Gesetz des Mechanismus | immanente und objektive Bestimmung übergegangen; diese ist das Gesetz. | Zweiter Theil, Zweiter Abschnitt, Erstes Kapitel, C. Der absolute Mechanismus, a. Das Centrum | `die_ordnung_ist_in_die_immanente_bestimmung_übergegangen_das_gesetz` |
-| 161 | Centrum und Gesetz des Mechanismus sind bestimmt zu Chemismus | So bestimmt sich der freie Mechanismus zum Chemismus. | Zweiter Theil, Zweiter Abschnitt, Erstes Kapitel, C. Der absolute Mechanismus, c. Übergang des Mechanismus | `der_freie_mechanismus_bestimmt_sich_zum_chemismus` |
-| 162 | Chemismus hebt sich auf in Zweck | vollständig befreit, auf welche er sich nur als eine unwesentliche Realität bezieht; dieser objektive freie Begriff ist der Zweck. | Zweiter Theil, Zweiter Abschnitt, Zweites Kapitel, C. Übergang des Chemismus | `der_von_der_äußerlichkeit_befreite_begriff_ist_der_zweck` |
-| 163 | Zweck setzt voraus Mittel | Der Zweck bedarf eines Mittels zu seiner Ausführung, weil er endlich ist; | Zweiter Theil, Zweiter Abschnitt, Drittes Kapitel, B. Das Mittel | `der_zweck_bedarf_eines_mittels_weil_er_endlich_ist` |
-| 164 | Zweck und Mittel haben zu ihrer Wahrheit ausgeführter Zweck | Zweck in dem Mittel erreicht, und im erfüllten Zwecke das Mittel und die Vermittelung erhalten ist, | Zweiter Theil, Zweiter Abschnitt, Drittes Kapitel, C. Der ausgeführte Zweck | `der_zweck_ist_in_dem_mittel_erreicht_und_das_mittel_im_erfüllten_zwecke_erhalten` |
-| 165 | ausgeführter Zweck und Begriff und Objektivität sind bestimmt zu Idee | So ist der Begriff nun die Idee. | Zweiter Theil, Zweiter Abschnitt, Drittes Kapitel, C. Der ausgeführte Zweck | `so_ist_der_begriff_nun_die_idee` |
-| 166 | Idee ist zunächst Leben | erstlich das Leben; | Zweiter Theil, Dritter Abschnitt. Die Idee | `die_idee_ist_erstlich_das_leben` |
-| 167 | Leben hat zur Bestimmtheit lebendiges Individuum | die Einzelnheit zur Form ihrer Existenz. | Zweiter Theil, Dritter Abschnitt. Die Idee | `das_leben_hat_die_einzelnheit_zur_form_seiner_existenz` |
-| 168 | lebendiges Individuum geht über in Lebens-Proceß | Individuums eingeschlossene Proceß des Lebens geht in die Beziehung zur vorausgesetzten Objektivität als solcher dadurch über, | Zweiter Theil, Dritter Abschnitt, Erstes Kapitel, A. Das lebendige Individuum | `der_proceß_des_lebens_geht_in_die_beziehung_zur_vorausgesetzten_objektivität_über` |
-| 169 | Lebens-Proceß ist gesetzt als Gattung | Leben, als Gattung gesetzt. | Zweiter Theil, Dritter Abschnitt, Erstes Kapitel, B. Der Lebens-Proceß | `das_lebendige_hat_sich_als_gattung_gesetzt` |
-| 170 | Gattung hebt sich auf in Erkennen | dieses Lebens ist das Hervorgehen des Geistes. | Zweiter Theil, Dritter Abschnitt, Erstes Kapitel, C. Die Gattung | `der_tod_dieses_lebens_ist_das_hervorgehen_des_geistes` |
-| 171 | Erkennen ist zunächst analytisches Erkennen | Dieß Erkennen ist das Analytische. | Zweiter Theil, Dritter Abschnitt, Zweites Kapitel, A. Die Idee des Wahren | `das_erkennen_als_auffassen_eines_gegebenen_ist_das_analytische` |
-| 172 | analytisches Erkennen geht über in synthetisches Erkennen | Übergange von der Form der Unmittelbarkeit zur Vermittelung, der abstrakten Identität zum Unterschiede. | Zweiter Theil, Dritter Abschnitt, Zweites Kapitel, A. Die Idee des Wahren, a. Das analytische Erkennen | `das_analytische_erkennen_geht_über_zur_vermittelung` |
-| 173 | synthetisches Erkennen geht über in praktische Idee | ist die praktische Idee, das Handeln. | Zweiter Theil, Dritter Abschnitt, Zweites Kapitel, A. Die Idee des Wahren, b. Das synthetische Erkennen | `die_idee_als_an_und_für_sich_bestimmter_begriff_ist_die_praktische_idee` |
-| 174 | synthetisches Erkennen und praktische Idee sind identisch als absolute Idee | Die absolute Idee, wie sich ergeben hat, ist die Identität der theoretischen und der praktischen, | Zweiter Theil, Dritter Abschnitt, Drittes Kapitel. Die absolute Idee | `die_absolute_idee_ist_die_identität_der_theoretischen_und_der_praktischen` |
-| 175 | absolute Idee hat zur Bestimmtheit Methode | somit nicht ein Inhalt als solcher, sondern das Allgemeine seiner Form,--das ist die Methode. | Zweiter Theil, Dritter Abschnitt, Drittes Kapitel. Die absolute Idee | `das_allgemeine_der_form_der_absoluten_idee_ist_die_methode` |
-| 176 | absolute Idee und Methode entlassen sich frei als Natur | ist also hier vielmehr so zu fassen, daß die Idee sich selbst frei entläßt, ihrer absolut sicher und in sich ruhend. | Zweiter Theil, Dritter Abschnitt, Drittes Kapitel. Die absolute Idee | `die_idee_entläßt_sich_selbst_frei_als_natur` |
+| 148 | Urtheil hat an ihm den Unterschied Subjekt | Selbstständigen, welche Subjekt und Prädikat heißen. | Zweiter Theil, Erster Abschnitt, Zweites Kapitel. Das Urtheil | `das_urtheil_enthält_die_beiden_selbstständigen_subjekt_und_prädikat` |
+| 149 | Urtheil und Subjekt in qualitativer Beziehung zueinander gesetzt sind Prädikat | denn was es ist, drückt erst das Prädikat aus, | Zweiter Theil, Erster Abschnitt, Zweites Kapitel. Das Urtheil | `was_das_subjekt_ist_drückt_erst_das_prädikat_aus` |
+| 150 | Subjekt und Prädikat sind identisch als Kopula | die Kopula drückt aus, daß das Subjekt das Prädikat ist. | Zweiter Theil, Erster Abschnitt, Zweites Kapitel. Das Urtheil | `die_kopula_drückt_aus_daß_das_subjekt_das_prädikat_ist` |
+| 151 | Urtheil und Kopula sind zunächst Urtheil des Daseyns | Diese Unmittelbarkeit macht das erste Urtheil zu einem Urtheile des Daseyns, | Zweiter Theil, Erster Abschnitt, Zweites Kapitel, A. Das Urtheil des Daseyns | `das_erste_urtheil_ist_ein_urtheil_des_daseyns` |
+| 152 | Urtheil des Daseyns ist zunächst positives Urtheil | noch keine Vermittelung oder Negation enthält, wird dieß Urtheil das Positive genannt. | Zweiter Theil, Erster Abschnitt, Zweites Kapitel, A. Das Urtheil des Daseyns, a. Das positive Urtheil | `das_urtheil_das_noch_keine_negation_enthält_wird_das_positive_genannt` |
+| 153 | positives Urtheil hat zu seiner Wahrheit negatives Urtheil | Das positive Urtheil hat seine Wahrheit zunächst in dem negativen: | Zweiter Theil, Erster Abschnitt, Zweites Kapitel, A. Das Urtheil des Daseyns, b. Negatives Urtheil | `das_positive_urtheil_hat_seine_wahrheit_in_dem_negativen` |
+| 154 | negatives Urtheil hat zu seiner Wahrheit unendliches Urtheil | ist der ganze Umfang des Prädikats negirt, und keine positive Beziehung mehr zwischen ihm und dem Subjekte. | Zweiter Theil, Erster Abschnitt, Zweites Kapitel, A. Das Urtheil des Daseyns, b. Negatives Urtheil | `der_ganze_umfang_des_prädikats_negirt_ist_das_unendliche_urtheil` |
+| 155 | unendliches Urtheil ist übergegangen in Urtheil der Reflexion | Das Urtheil des Daseyns ist in das Urtheil der Reflexion übergegangen. | Zweiter Theil, Erster Abschnitt, Zweites Kapitel, A. Das Urtheil des Daseyns, c. Unendliches Urtheil | `das_urtheil_des_daseyns_ist_in_das_urtheil_der_reflexion_übergegangen` |
+| 156 | Urtheil der Reflexion ist zunächst singulares Urtheil | Das unmittelbare Reflexions-Urtheil ist nun wieder: Das Einzelne ist allgemein; | Zweiter Theil, Erster Abschnitt, Zweites Kapitel, B. Das Urtheil der Reflexion, a. Das singulare Urtheil | `das_unmittelbare_reflexions_urtheil_ist_das_singulare` |
+| 157 | singulares Urtheil hat zu seiner Wahrheit partikulares Urtheil | Urtheil hat hiermit seine nächste Wahrheit im partikularen. | Zweiter Theil, Erster Abschnitt, Zweites Kapitel, B. Das Urtheil der Reflexion, a. Das singulare Urtheil | `das_singuläre_urtheil_hat_seine_wahrheit_im_partikularen` |
+| 158 | partikulares Urtheil ist übergegangen in universelles Urtheil | partikulare Urtheil ist in das universelle übergegangen. | Zweiter Theil, Erster Abschnitt, Zweites Kapitel, B. Das Urtheil der Reflexion, b. Das partikulare Urtheil | `das_partikulare_urtheil_ist_in_das_universelle_übergegangen` |
+| 159 | universelles Urtheil geht über in Urtheil der Nothwendigkeit | --Dieser an und für sich seyende Zusammenhang macht die Grundlage eines neuen Urtheils aus;--des Urtheils der Nothwendigkeit. | Zweiter Theil, Erster Abschnitt, Zweites Kapitel, B. Das Urtheil der Reflexion, c. Das universelle Urtheil | `der_an_und_für_sich_seyende_zusammenhang_ist_die_grundlage_des_urtheils_der_nothwendigkeit` |
+| 160 | Urtheil der Nothwendigkeit ist zunächst kategorisches Urtheil | aber selbst das erste oder unmittelbare Urtheil der Nothwendigkeit; | Zweiter Theil, Erster Abschnitt, Zweites Kapitel, C. Das Urtheil der Nowthwendigkeit, a. Das kategorische Urtheil | `das_erste_urtheil_der_nothwendigkeit_ist_das_kategorische` |
+| 161 | kategorisches Urtheil ist übergegangen in hypothetisches Urtheil | ist auf diese Weise in das hypothetische Urtheil übergegangen. | Zweiter Theil, Erster Abschnitt, Zweites Kapitel, C. Das Urtheil der Nowthwendigkeit, a. Das kategorische Urtheil | `das_kategorische_urtheil_ist_in_das_hypothetische_übergegangen` |
+| 162 | hypothetisches Urtheil ist bestimmt zu disjunktives Urtheil | nur in ihr gesetzte Besonderheiten sind. So ist es das disjunktive Urtheil. | Zweiter Theil, Erster Abschnitt, Zweites Kapitel, C. Das Urtheil der Nowthwendigkeit, b. Das hypothetische Urtheil | `das_hypothetische_urtheil_ist_so_das_disjunktive` |
+| 163 | disjunktives Urtheil ist erhoben zu Urtheil des Begriffs | das bloße Urtheil der Nothwendigkeit hat sich damit zum Urtheil des Begriffs erhoben. | Zweiter Theil, Erster Abschnitt, Zweites Kapitel, C. Das Urtheil der Nowthwendigkeit, c. Das disjunktive Urtheil | `das_urtheil_der_nothwendigkeit_hat_sich_zum_urtheil_des_begriffs_erhoben` |
+| 164 | Urtheil des Begriffs ist zunächst assertorisches Urtheil | Das Urtheil des Begriffs ist zuerst unmittelbar; so ist es das assertorische Urtheil. | Zweiter Theil, Erster Abschnitt, Zweites Kapitel, D. Das Urtheil des Begriffs, a. Das assertorische Urtheil | `das_urtheil_des_begriffs_ist_zuerst_das_assertorische` |
+| 165 | assertorisches Urtheil ist bestimmt zu problematisches Urtheil | Das Urtheil ist daher wesentlich problematisch. | Zweiter Theil, Erster Abschnitt, Zweites Kapitel, D. Das Urtheil des Begriffs, a. Das assertorische Urtheil | `das_assertorische_urtheil_ist_wesentlich_problematisch` |
+| 166 | problematisches Urtheil ist gesetzt als apodiktisches Urtheil | ihrer Beschaffenheit, gesetzt, so ist das Urtheil selbst nicht mehr problematisch, sondern apodiktisch. | Zweiter Theil, Erster Abschnitt, Zweites Kapitel, D. Das Urtheil des Begriffs, b. Das problematische Urtheil | `die_sache_mit_ihrer_beschaffenheit_gesetzt_ist_das_urtheil_apodiktisch` |
+| 167 | apodiktisches Urtheil und Begriff sind übergegangen in Schluß | Erfüllung der Kopula ist das Urtheil zum Schlusse geworden. | Zweiter Theil, Erster Abschnitt, Zweites Kapitel, D. Das Urtheil des Begriffs, c. Das apodiktische Urtheil | `durch_die_erfüllung_der_kopula_ist_das_urtheil_zum_schlusse_geworden` |
+| 168 | Schluß ist zunächst Schluß des Daseyns | 1. Der Schluß, wie er unmittelbar ist, hat zu seinen Momenten die Begriffsbestimmungen als unmittelbare. | Zweiter Theil, Erster Abschnitt, Drittes Kapitel, A. Der Schluß des Daseyns | `der_schluß_wie_er_unmittelbar_ist_ist_der_schluß_des_daseyns` |
+| 169 | Schluß des Daseyns ist zunächst erste Figur | E-B-A ist das allgemeine Schema des bestimmten Schlusses. | Zweiter Theil, Erster Abschnitt, Drittes Kapitel, A. Der Schluß des Daseyns, a. Erste Figur des Schlusses | `e_b_a_ist_das_allgemeine_schema_des_bestimmten_schlusses` |
+| 170 | erste Figur hat zu seiner Wahrheit zweite Figur | Beziehung, somit die Vermittelung aus; insofern ist das Einzelne in Wahrheit die Mitte. | Zweiter Theil, Erster Abschnitt, Drittes Kapitel, A. Der Schluß des Daseyns, b. Die zweite Figur: B-E-A | `in_wahrheit_ist_das_einzelne_die_mitte` |
+| 171 | zweite Figur hat zu seiner Wahrheit dritte Figur | Mitte in dieser Bestimmung, welche ihre Wahrheit ist, gesetzt wird, ist dieß aber eine andere Form des Schlusses. | Zweiter Theil, Erster Abschnitt, Drittes Kapitel, A. Der Schluß des Daseyns, b. Die zweite Figur: B-E-A | `die_mitte_als_abstrakte_allgemeinheit_gesetzt_ist_eine_andere_form_des_schlusses` |
+| 172 | erste Figur und zweite Figur und dritte Figur sind übergegangen in Schluß der Reflexion | ist hiermit in den Schluß der Reflexion übergegangen. | Zweiter Theil, Erster Abschnitt, Drittes Kapitel, A. Der Schluß des Daseyns, c. Die dritte Figur: E-A-B | `der_schluß_des_daseyns_ist_in_den_schluß_der_reflexion_übergegangen` |
+| 173 | Schluß der Reflexion ist zunächst Schluß der Allheit | der Reflexion kann der Schluß der Allheit genannt werden. | Zweiter Theil, Erster Abschnitt, Drittes Kapitel, B. Der Schluß der Reflexion | `der_erste_schluß_der_reflexion_ist_der_schluß_der_allheit` |
+| 174 | Schluß der Allheit geht über in Schluß der Induktion | Dieß aber ist der Schluß der Induktion. | Zweiter Theil, Erster Abschnitt, Drittes Kapitel, B. Der Schluß der Reflexion, a. Schluß der Allheit | `der_obersatz_ist_durch_die_einzelnheit_als_allheit_vermittelt_der_schluß_der_induktion` |
+| 175 | Schluß der Induktion hat zu seiner Wahrheit Schluß der Analogie | Allgemeinheit ist;--der Schluß der Analogie. | Zweiter Theil, Erster Abschnitt, Drittes Kapitel, B. Der Schluß der Reflexion, b. Schluß der Induktion | `die_wahrheit_des_schlusses_der_induktion_ist_der_schluß_der_analogie` |
+| 176 | Schluß der Analogie ist übergegangen in Schluß der Nothwendigkeit | der Reflexion in den Schluß der Nothwendigkeit übergegangen. | Zweiter Theil, Erster Abschnitt, Drittes Kapitel, B. Der Schluß der Reflexion, c. Der Schluß der Analogie | `der_schluß_der_reflexion_ist_in_den_schluß_der_nothwendigkeit_übergegangen` |
+| 177 | Schluß der Nothwendigkeit ist zunächst kategorischer Schluß | Zunächst ist dieser Schluß der unmittelbare, und insofern so formale, | Zweiter Theil, Erster Abschnitt, Drittes Kapitel, C. Der Schluß der Nothwendigkeit | `der_schluß_der_nothwendigkeit_ist_zunächst_der_kategorische` |
+| 178 | kategorischer Schluß ist bestimmt zu hypothetischer Schluß | Nothwendigkeit sich zum hypothetischen bestimmt. | Zweiter Theil, Erster Abschnitt, Drittes Kapitel, C. Der Schluß der Nothwendigkeit, a. Der kategorische Schluß | `der_schluß_der_nothwendigkeit_hat_sich_zum_hypothetischen_bestimmt` |
+| 179 | hypothetischer Schluß ist bestimmt zu disjunktiver Schluß | Der Schluß ist in dieser Bestimmung der disjunktive | Zweiter Theil, Erster Abschnitt, Drittes Kapitel, C. Der Schluß der Nothwendigkeit, b. Der hypothetische Schluß | `der_schluß_ist_in_dieser_bestimmung_der_disjunktive` |
+| 180 | disjunktiver Schluß und Begriff heben sich auf in Objektivität | Damit ist der Begriff überhaupt realisirt worden; bestimmter hat er eine solche Realität gewonnen, welche Objektivität ist. | Zweiter Theil, Erster Abschnitt, Drittes Kapitel, C. Der Schluß der Nothwendigkeit, c. Der disjunktive Schluß | `der_begriff_hat_eine_realität_gewonnen_welche_objektivität_ist` |
+| 181 | Objektivität ist zunächst Mechanismus | Vor's Erste nun ist die Objektivität in ihrer Unmittelbarkeit, | Zweiter Theil, Zweiter Abschnitt. Die Objektivität | `die_objektivität_in_ihrer_unmittelbarkeit_ist_der_mechanismus` |
+| 182 | Mechanismus ist bestimmt zu mechanischer Proceß | Widerspruch ist somit die negative Einheit mehrerer sich in ihr schlechthin abstoßender Objekte,--der mechanische Proceß. | Zweiter Theil, Zweiter Abschnitt, Erstes Kapitel, A. Das mechanische Objekt | `der_widerspruch_der_gleichgültigen_objekte_ist_der_mechanische_proceß` |
+| 183 | mechanischer Proceß hat zu seiner Wahrheit Centrum | objektive Einsseyn der Objekte, welches individuelle Selbstständigkeit,--das Centrum ist. | Zweiter Theil, Zweiter Abschnitt, Erstes Kapitel, B. Der mechanische Proceß, c. Das Produkt des mechanischen Processes | `das_objektive_einsseyn_der_objekte_ist_das_centrum` |
+| 184 | Centrum ist übergegangen in Gesetz des Mechanismus | immanente und objektive Bestimmung übergegangen; diese ist das Gesetz. | Zweiter Theil, Zweiter Abschnitt, Erstes Kapitel, C. Der absolute Mechanismus, a. Das Centrum | `die_ordnung_ist_in_die_immanente_bestimmung_übergegangen_das_gesetz` |
+| 185 | Centrum und Gesetz des Mechanismus sind bestimmt zu Chemismus | So bestimmt sich der freie Mechanismus zum Chemismus. | Zweiter Theil, Zweiter Abschnitt, Erstes Kapitel, C. Der absolute Mechanismus, c. Übergang des Mechanismus | `der_freie_mechanismus_bestimmt_sich_zum_chemismus` |
+| 186 | Chemismus hebt sich auf in Zweck | vollständig befreit, auf welche er sich nur als eine unwesentliche Realität bezieht; dieser objektive freie Begriff ist der Zweck. | Zweiter Theil, Zweiter Abschnitt, Zweites Kapitel, C. Übergang des Chemismus | `der_von_der_äußerlichkeit_befreite_begriff_ist_der_zweck` |
+| 187 | Zweck setzt voraus Mittel | Der Zweck bedarf eines Mittels zu seiner Ausführung, weil er endlich ist; | Zweiter Theil, Zweiter Abschnitt, Drittes Kapitel, B. Das Mittel | `der_zweck_bedarf_eines_mittels_weil_er_endlich_ist` |
+| 188 | Zweck und Mittel haben zu ihrer Wahrheit ausgeführter Zweck | Zweck in dem Mittel erreicht, und im erfüllten Zwecke das Mittel und die Vermittelung erhalten ist, | Zweiter Theil, Zweiter Abschnitt, Drittes Kapitel, C. Der ausgeführte Zweck | `der_zweck_ist_in_dem_mittel_erreicht_und_das_mittel_im_erfüllten_zwecke_erhalten` |
+| 189 | ausgeführter Zweck und Begriff und Objektivität sind bestimmt zu Idee | So ist der Begriff nun die Idee. | Zweiter Theil, Zweiter Abschnitt, Drittes Kapitel, C. Der ausgeführte Zweck | `so_ist_der_begriff_nun_die_idee` |
+| 190 | Idee ist zunächst Leben | erstlich das Leben; | Zweiter Theil, Dritter Abschnitt. Die Idee | `die_idee_ist_erstlich_das_leben` |
+| 191 | Leben hat zur Bestimmtheit lebendiges Individuum | die Einzelnheit zur Form ihrer Existenz. | Zweiter Theil, Dritter Abschnitt. Die Idee | `das_leben_hat_die_einzelnheit_zur_form_seiner_existenz` |
+| 192 | lebendiges Individuum geht über in Lebens-Proceß | Individuums eingeschlossene Proceß des Lebens geht in die Beziehung zur vorausgesetzten Objektivität als solcher dadurch über, | Zweiter Theil, Dritter Abschnitt, Erstes Kapitel, A. Das lebendige Individuum | `der_proceß_des_lebens_geht_in_die_beziehung_zur_vorausgesetzten_objektivität_über` |
+| 193 | Lebens-Proceß ist gesetzt als Gattung | Leben, als Gattung gesetzt. | Zweiter Theil, Dritter Abschnitt, Erstes Kapitel, B. Der Lebens-Proceß | `das_lebendige_hat_sich_als_gattung_gesetzt` |
+| 194 | Gattung hebt sich auf in Erkennen | dieses Lebens ist das Hervorgehen des Geistes. | Zweiter Theil, Dritter Abschnitt, Erstes Kapitel, C. Die Gattung | `der_tod_dieses_lebens_ist_das_hervorgehen_des_geistes` |
+| 195 | Erkennen ist zunächst analytisches Erkennen | Dieß Erkennen ist das Analytische. | Zweiter Theil, Dritter Abschnitt, Zweites Kapitel, A. Die Idee des Wahren | `das_erkennen_als_auffassen_eines_gegebenen_ist_das_analytische` |
+| 196 | analytisches Erkennen geht über in synthetisches Erkennen | Übergange von der Form der Unmittelbarkeit zur Vermittelung, der abstrakten Identität zum Unterschiede. | Zweiter Theil, Dritter Abschnitt, Zweites Kapitel, A. Die Idee des Wahren, a. Das analytische Erkennen | `das_analytische_erkennen_geht_über_zur_vermittelung` |
+| 197 | synthetisches Erkennen geht über in praktische Idee | ist die praktische Idee, das Handeln. | Zweiter Theil, Dritter Abschnitt, Zweites Kapitel, A. Die Idee des Wahren, b. Das synthetische Erkennen | `die_idee_als_an_und_für_sich_bestimmter_begriff_ist_die_praktische_idee` |
+| 198 | synthetisches Erkennen und praktische Idee sind identisch als absolute Idee | Die absolute Idee, wie sich ergeben hat, ist die Identität der theoretischen und der praktischen, | Zweiter Theil, Dritter Abschnitt, Drittes Kapitel. Die absolute Idee | `die_absolute_idee_ist_die_identität_der_theoretischen_und_der_praktischen` |
+| 199 | absolute Idee hat zur Bestimmtheit Methode | somit nicht ein Inhalt als solcher, sondern das Allgemeine seiner Form,--das ist die Methode. | Zweiter Theil, Dritter Abschnitt, Drittes Kapitel. Die absolute Idee | `das_allgemeine_der_form_der_absoluten_idee_ist_die_methode` |
+| 200 | absolute Idee und Methode entlassen sich frei als Natur | ist also hier vielmehr so zu fassen, daß die Idee sich selbst frei entläßt, ihrer absolut sicher und in sich ruhend. | Zweiter Theil, Dritter Abschnitt, Drittes Kapitel. Die absolute Idee | `die_idee_entläßt_sich_selbst_frei_als_natur` |
