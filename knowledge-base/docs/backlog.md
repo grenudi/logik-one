@@ -6,10 +6,10 @@
 ### The rest of Quality: Die Unendlichkeit, Das Fürsichseyn (Eins, Vieles, Repulsion, Attraktion)
 
 Status
-: open
+: done
 
 Note
-: Next. The first slice ends at the first step into das Unendliche. The Anmerkungen were not read for it; they hold much (the remark on the name, on Ding-an-sich) and are to be read for what they add as relations, not as notions of the derivation.
+: Done 2026-12-02: the whole first Abschnitt is written, from Seyn to the passage into Quantität - 35 notions, 37 relations, every wording found in the text. The Anmerkungen were not read into it (item anmerkungen-und-was-nicht-im-gang-steht).
 
 About
 : lehre-vom-seyn

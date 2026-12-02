@@ -4,16 +4,19 @@
 //!   logik tabelle         the notions and the relations as Markdown tables
 //!   logik mermaid         the relations as a diagram
 //!   logik seite           diagram and tables as one page (GANG.md)
+//!   logik daten           notions and relations as data, one JSON object per line
 //!   logik weg NOTION      the steps by which a notion is reached from the beginning
 //!   logik was NOTION      what a notion comes from and what it passes into
 
 use logik::daseyn::*;
+use logik::fuersichseyn::*;
+use logik::quantitaet::*;
 use logik::seyn::*;
 use logik::{Beziehung, Eintrag, bestimmungen, beziehungen, weg_zu};
 
 /// The derivation itself, as a chain of calls. It compiles only in this order: no notion can be
 /// used before the step that arrives at it. Returns the last notion reached.
-fn der_gang() -> Unendliches {
+fn der_gang() -> Quantität {
     let seyn = Seyn::anfang();
     let nichts = das_seyn_das_unbestimmte_unmittelbare_ist_in_der_that_nichts(seyn);
     let seyn = das_nichts_ist_dasselbe_was_das_reine_seyn_ist(nichts);
@@ -51,7 +54,43 @@ fn der_gang() -> Unendliches {
     let endliches = etwas_mit_seiner_immanenten_grenze_ist_das_endliche((etwas, grenze));
     let schranke = die_grenze_des_endlichen_ist_schranke((endliches, grenze));
     let sollen = die_bestimmung_des_endlichen_ist_sollen((endliches, bestimmung));
-    sollen_und_schranke_gehen_über_sich_hinaus_in_das_unendliche((sollen, schranke))
+    let unendliches =
+        sollen_und_schranke_gehen_über_sich_hinaus_in_das_unendliche((sollen, schranke));
+
+    let schlecht_unendliches =
+        das_unendliche_gegen_das_endliche_gesetzt_ist_das_schlecht_unendliche((
+            unendliches,
+            endliches,
+        ));
+    let wechselbestimmung = endliches_und_schlecht_unendliches_bestimmen_sich_wechselseitig((
+        endliches,
+        schlecht_unendliches,
+    ));
+    let progreß =
+        die_wechselbestimmung_tritt_als_der_progreß_ins_unendliche_auf(wechselbestimmung);
+    let wahrhaft_unendliches =
+        endliches_und_schlecht_unendliches_als_momente_eines_processes_sind_das_wahrhafte_unendliche((
+            progreß,
+            endliches,
+            schlecht_unendliches,
+        ));
+    let idealität = die_qualität_der_unendlichkeit_ist_die_idealität(wahrhaft_unendliches);
+
+    let fürsichseyn = die_sich_auf_sich_beziehende_negation_ist_das_fürsichseyn((
+        wahrhaft_unendliches,
+        idealität,
+    ));
+    let seyn_für_eines = das_moment_des_daseyns_im_fürsichseyn_ist_seyn_für_eines(fürsichseyn);
+    let eins =
+        die_momente_des_fürsichseyns_sinken_zusammen_in_das_eins((fürsichseyn, seyn_für_eines));
+    let leeres = die_qualität_des_eins_in_seiner_unmittelbarkeit_ist_das_leere(eins);
+    let repulsion = die_negative_beziehung_des_eins_auf_sich_ist_repulsion(eins);
+    let viele_eins = das_eins_ist_werden_zu_vielen_eins((eins, leeres, repulsion));
+    let attraktion = die_repulsion_geht_in_attraktion_über((repulsion, viele_eins));
+    let eines_eins =
+        repulsion_und_attraktion_haben_ihre_einheit_im_einen_eins((repulsion, attraktion));
+
+    repulsion_und_attraktion_sinken_zusammen_in_die_quantität((eines_eins, repulsion, attraktion))
 }
 
 fn name_von(typ: &str, alle: &[Eintrag]) -> &'static str {
@@ -186,10 +225,11 @@ fn main() {
         ["tabelle"] => tabelle_zeigen(),
         ["mermaid"] => mermaid_zeigen(),
         ["seite"] => seite_zeigen(),
+        ["daten"] => daten_zeigen(),
         ["weg", wort] => weg_zeigen(wort),
         ["was", wort] => was_zeigen(wort),
         _ => {
-            eprintln!("usage: logik [tabelle | mermaid | seite | weg NOTION | was NOTION]");
+            eprintln!("usage: logik [tabelle | mermaid | seite | daten | weg NOTION | was NOTION]");
             std::process::exit(2);
         }
     }
@@ -207,4 +247,50 @@ fn seite_zeigen() {
     mermaid_zeigen();
     println!("```\n");
     tabelle_zeigen();
+}
+
+/// A string as JSON: quotes, backslashes and control characters escaped.
+fn json(s: &str) -> String {
+    let mut aus = String::from("\"");
+    for c in s.chars() {
+        match c {
+            '"' => aus.push_str("\\\""),
+            '\\' => aus.push_str("\\\\"),
+            '\n' => aus.push_str("\\n"),
+            c if (c as u32) < 0x20 => aus.push_str(&format!("\\u{:04x}", c as u32)),
+            c => aus.push(c),
+        }
+    }
+    aus.push('"');
+    aus
+}
+
+/// The notions and the relations as data, one JSON object per line: first every notion
+/// (`"art":"Bestimmung"`), then every relation. For loading into a table and asking there.
+fn daten_zeigen() {
+    for (i, e) in bestimmungen().iter().enumerate() {
+        println!(
+            "{{\"art\":\"Bestimmung\",\"nr\":{},\"typ\":{},\"name\":{},\"heute\":{},\"englisch\":{},\"ort\":{},\"wortlaut\":{}}}",
+            i + 1,
+            json(e.typ),
+            json(e.name),
+            json(e.heute),
+            json(e.englisch),
+            json(e.ort),
+            json(e.wortlaut)
+        );
+    }
+    for (i, b) in beziehungen().iter().enumerate() {
+        let von: Vec<String> = b.quellen().iter().map(|q| json(q)).collect();
+        println!(
+            "{{\"art\":\"Beziehung\",\"nr\":{},\"beziehung\":{},\"von\":[{}],\"nach\":{},\"ort\":{},\"wortlaut\":{},\"funktion\":{}}}",
+            i + 1,
+            json(&format!("{:?}", b.art)),
+            von.join(","),
+            json(b.nach),
+            json(b.ort),
+            json(b.wortlaut),
+            json(b.funktion)
+        );
+    }
 }

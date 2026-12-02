@@ -1,8 +1,9 @@
-//! Erstes Buch, Erster Abschnitt, Zweites Kapitel: Das Daseyn. A. Daseyn als solches. B. Die Endlichkeit.
+//! Erstes Buch, Erster Abschnitt, Zweites Kapitel: Das Daseyn. A. Daseyn als solches. B. Die Endlichkeit. C. Die Unendlichkeit.
 //!
 //! From determinate being through quality to something; something and an other, with what a
 //! thing is in itself and what it is for another; its determination, its constitution and its
-//! limit; the finite, with its barrier and its ought; and the first step into the infinite.
+//! limit; the finite, with its barrier and its ought; the infinite - first as the bad infinite that
+//! alternates with the finite without end, then as the true infinite in which both are moments.
 
 use crate::seyn::{Entstehen, Vergehen, Werden};
 use crate::{bestimmungen, gang};
@@ -104,6 +105,36 @@ bestimmungen! {
         ort: "Zweites Kapitel, B. Die Endlichkeit, c. Die Endlichkeit, 3. Übergang des Endlichen in das Unendliche",
         wortlaut: "Diese Identität mit sich, die Negation der Negation, ist affirmatives Seyn, so das Andere des Endlichen,"
     }
+    /// The bad infinite: the infinite set over against the finite as its other, and so itself finite.
+    SchlechtUnendliches {
+        name: "das Schlecht-Unendliche", heute: "das Schlecht-Unendliche", englisch: "the bad infinite",
+        ort: "Zweites Kapitel, C. Die Unendlichkeit, b. Wechselbestimmung des Endlichen und Unendlichen",
+        wortlaut: "Nur das Schlecht-Unendliche ist das Jenseits, weil es nur die Negation des als real gesetzten Endlichen ist,"
+    }
+    /// Reciprocal determination: each is what it is only in relation to the other.
+    Wechselbestimmung {
+        name: "Wechselbestimmung", heute: "Wechselbestimmung", englisch: "reciprocal determination",
+        ort: "Zweites Kapitel, C. Die Unendlichkeit, b. Wechselbestimmung des Endlichen und Unendlichen",
+        wortlaut: "das Endliche ist endlich nur in der Beziehung auf das Sollen oder auf das Unendliche, und das Unendliche ist nur unendlich in Beziehung auf das Endliche."
+    }
+    /// The progress to infinity: the contradiction not resolved but only ever stated again.
+    UnendlicherProgreß {
+        name: "der Progreß ins Unendliche", heute: "der Progress ins Unendliche", englisch: "the progress to infinity",
+        ort: "Zweites Kapitel, C. Die Unendlichkeit, b. Wechselbestimmung des Endlichen und Unendlichen",
+        wortlaut: "Dieser Progreß ist daher der Widerspruch, der nicht aufgelöst ist, sondern immer nur als vorhanden ausgesprochen wird."
+    }
+    /// The true infinite: the process in which finite and bad infinite are both only moments; a circle, not a line.
+    WahrhaftUnendliches {
+        name: "das wahrhafte Unendliche", heute: "das wahrhafte Unendliche", englisch: "the true infinite",
+        ort: "Zweites Kapitel, C. Die Unendlichkeit, c. Die affirmative Unendlichkeit",
+        wortlaut: "wird deren Bild der Kreis, die sich erreicht habende Linie, die geschlossen und ganz gegenwärtig ist, ohne Anfangspunkt und Ende."
+    }
+    /// Ideality: the finite as it is in the true infinite - distinguished, but not standing by itself: a moment.
+    Idealität {
+        name: "Idealität", heute: "Idealität", englisch: "ideality",
+        ort: "Zweites Kapitel, C. Die Unendlichkeit, c. Die affirmative Unendlichkeit",
+        wortlaut: "ist das Endliche, wie es im wahrhaften Unendlichen ist,—als eine Bestimmung, Inhalt, der unterschieden, aber nicht selbstständig seyend, sondern als Moment ist."
+    }
 }
 
 gang! {
@@ -196,4 +227,29 @@ gang! {
     HebtSichAufZu ["Zweites Kapitel, B. Die Endlichkeit, c. Die Endlichkeit, 3. Übergang des Endlichen in das Unendliche"]
     "jenes Andere ist das Unendliche."
     fn sollen_und_schranke_gehen_über_sich_hinaus_in_das_unendliche((Sollen, Schranke)) -> Unendliches;
+
+    /// The infinite, taken as simply being, has the finite over against it and is itself bounded by it.
+    InQualitativerBeziehung ["Zweites Kapitel, C. Die Unendlichkeit, b. Wechselbestimmung des Endlichen und Unendlichen"]
+    "So das Unendliche gegen das Endliche in qualitativer Beziehung von Anderen zu einander gesetzt, ist es das Schlecht-Unendliche, das Unendliche des Verstandes zu nennen,"
+    fn das_unendliche_gegen_das_endliche_gesetzt_ist_das_schlecht_unendliche((Unendliches, Endliches)) -> SchlechtUnendliches;
+
+    /// Each calls the other forth: beyond the finite the infinite, and in the infinite a new limit.
+    ÜbergehenZwischen ["Zweites Kapitel, C. Die Unendlichkeit, b. Wechselbestimmung des Endlichen und Unendlichen"]
+    "Es ist die Wechselbestimmung des Endlichen und Unendlichen vorhanden;"
+    fn endliches_und_schlecht_unendliches_bestimmen_sich_wechselseitig((Endliches, SchlechtUnendliches)) -> Wechselbestimmung;
+
+    /// That alternation, taken as final, is the "and so on to infinity".
+    TrittAufAls ["Zweites Kapitel, C. Die Unendlichkeit, b. Wechselbestimmung des Endlichen und Unendlichen"]
+    "Diese sich selbst und seine Negation negirende Wechselbestimmung ist es, welche als der Progreß ins Unendliche auftritt,"
+    fn die_wechselbestimmung_tritt_als_der_progreß_ins_unendliche_auf(Wechselbestimmung) -> UnendlicherProgreß;
+
+    /// What is in fact present in that progress: each returns to itself through the other; both are moments of one process.
+    HebtSichAufZu ["Zweites Kapitel, C. Die Unendlichkeit, c. Die affirmative Unendlichkeit"]
+    "und diesen Unterschied seiner von sich selbst zur Affirmation seiner aufzuheben und durch diese Vermittelung als wahrhaft Unendliches zu seyn."
+    fn endliches_und_schlecht_unendliches_als_momente_eines_processes_sind_das_wahrhafte_unendliche((UnendlicherProgreß, Endliches, SchlechtUnendliches)) -> WahrhaftUnendliches;
+
+    /// The quality of that infinity: what is distinguished in it is there only as a moment.
+    BestimmtheitVon ["Zweites Kapitel, C. Die Unendlichkeit, Der Übergang"]
+    "Die Idealität kann die Qualität der Unendlichkeit genannt werden;"
+    fn die_qualität_der_unendlichkeit_ist_die_idealität(WahrhaftUnendliches) -> Idealität;
 }

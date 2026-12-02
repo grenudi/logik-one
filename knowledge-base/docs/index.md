@@ -5,8 +5,8 @@
 - [Backlog](backlog.md): 5
 - [Decisions](decisions.md): 1
 - [Hardware](hardware.md): 0
-- [Research](research.md): 1
-- [Session Log](session_log.md): 1
+- [Research](research.md): 2
+- [Session Log](session_log.md): 2
 - [Sources](sources.md): 0
 - [Subjects](subjects.md): 5
 - [Summaries](summaries.md): 0
