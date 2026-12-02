@@ -1,0 +1,40 @@
+# What holds on main: the crate formats, lints and builds; every quoted wording stands in the German text; the
+# page GANG.md is what the program prints; the knowledge base checks out and its pages are fresh.
+name: check
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  logik:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          components: rustfmt, clippy
+      - name: format
+        run: cargo fmt --check
+      - name: lints
+        run: cargo clippy --all-targets -- -D warnings
+      - name: every wording stands in the text; every notion is reached from Seyn
+        run: cargo test
+      - name: GANG.md is what the program prints
+        run: cargo run -q -- seite | diff - GANG.md
+  knowledge-base:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: tad, from its pinned release
+        run: TAD_DEST="$HOME/.local/bin" ./knowledge-base/bin/install-tad.sh && echo "$HOME/.local/bin" >> "$GITHUB_PATH"
+      - name: every row and every rule
+        run: tad check
+      - name: canonical, and the pages fresh
+        run: |
+          tad canon && tad render
+          git add --intent-to-add . && git diff --exit-code --stat || {
+            echo "data/ or docs/ is not what tad writes: run tad canon && tad render, and commit"; exit 1; }
+      - name: every tracked file has a licence (REUSE.toml), its text present
+        run: sh knowledge-base/bin/check-licences.sh
