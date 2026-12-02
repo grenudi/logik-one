@@ -1,0 +1,10 @@
+[package]
+name = "logik"
+version = "0.1.0"
+edition = "2024"
+license = "0BSD"
+description = "Hegel's Wissenschaft der Logik as Rust: each notion a type, each relation a function, every one checked against the German text"
+repository = "https://github.com/grenudi/logik-one"
+publish = false
+
+[dependencies]
