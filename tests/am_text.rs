@@ -3,14 +3,27 @@
 
 use logik::{bestimmungen, beziehungen, erreichbar_von, weg_zu};
 
-/// The text with every run of whitespace made one space, so a wording may cross a line break.
+/// Both parts of the text, with every run of whitespace made one space, so a wording may cross a
+/// line break. The first part is kept as UTF-8; the second as ISO-8859-1, where every byte is the
+/// character of the same number.
 fn text() -> String {
-    let roh = std::fs::read_to_string(concat!(
+    let erster = std::fs::read_to_string(concat!(
         env!("CARGO_MANIFEST_DIR"),
         "/text/wissenschaft-der-logik-erster-teil-pg6729.txt"
     ))
     .expect("the text of the first part is kept in text/");
-    roh.split_whitespace().collect::<Vec<_>>().join(" ")
+    let zweiter: String = std::fs::read(concat!(
+        env!("CARGO_MANIFEST_DIR"),
+        "/text/wissenschaft-der-logik-zweiter-teil-pg6834.txt"
+    ))
+    .expect("the text of the second part is kept in text/")
+    .iter()
+    .map(|&b| b as char)
+    .collect();
+    format!("{erster} {zweiter}")
+        .split_whitespace()
+        .collect::<Vec<_>>()
+        .join(" ")
 }
 
 fn glatt(s: &str) -> String {
