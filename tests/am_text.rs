@@ -19,6 +19,8 @@ fn text() -> String {
     .expect("the text of the second part is kept in text/")
     .iter()
     .map(|&b| b as char)
+    // the transcription marks emphasis with underscores; they are not part of the text
+    .filter(|&c| c != '_')
     .collect();
     format!("{erster} {zweiter}")
         .split_whitespace()
