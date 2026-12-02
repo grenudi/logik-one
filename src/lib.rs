@@ -13,11 +13,14 @@
 //! step names where it comes from. What it does not prove: that Hegel's arguments hold.
 
 pub mod daseyn;
+pub mod existenz;
 pub mod fuersichseyn;
+pub mod grund;
 pub mod maass;
 pub mod quantitaet;
 pub mod seyn;
 pub mod wesen;
+pub mod wesenheiten;
 
 /// A notion of the Logic, as a type: its name as printed, today's spelling, an English word for
 /// it, the place in the work where it is introduced, and Hegel's wording there.
@@ -98,6 +101,12 @@ pub enum Art {
     GehtZuGrundeIn,
     /// "zu Zuständen herabgesetzt": reduced to.
     HerabgesetztZu,
+    /// "Die Identität zerfällt an ihr selbst in Verschiedenheit": falls apart into.
+    ZerfälltIn,
+    /// "in seinen Grund zurückgegangen": has gone back into.
+    GehtZurückIn,
+    /// "der Grund setzt eine Bedingung voraus": presupposes.
+    SetztVoraus,
 }
 
 impl Art {
@@ -159,6 +168,12 @@ impl Art {
             (Art::GehtZuGrundeIn, true) => "gehen zu Grunde in",
             (Art::HerabgesetztZu, false) => "ist herabgesetzt zu",
             (Art::HerabgesetztZu, true) => "sind herabgesetzt zu",
+            (Art::ZerfälltIn, false) => "zerfällt in",
+            (Art::ZerfälltIn, true) => "zerfallen in",
+            (Art::GehtZurückIn, false) => "geht zurück in",
+            (Art::GehtZurückIn, true) => "gehen zurück in",
+            (Art::SetztVoraus, false) => "setzt voraus",
+            (Art::SetztVoraus, true) => "setzen voraus",
         }
     }
 }
@@ -245,6 +260,9 @@ pub fn bestimmungen() -> Vec<Eintrag> {
         quantitaet::BESTIMMUNGEN,
         maass::BESTIMMUNGEN,
         wesen::BESTIMMUNGEN,
+        wesenheiten::BESTIMMUNGEN,
+        grund::BESTIMMUNGEN,
+        existenz::BESTIMMUNGEN,
     ]
     .concat()
 }
@@ -258,6 +276,9 @@ pub fn beziehungen() -> Vec<Beziehung> {
         quantitaet::BEZIEHUNGEN,
         maass::BEZIEHUNGEN,
         wesen::BEZIEHUNGEN,
+        wesenheiten::BEZIEHUNGEN,
+        grund::BEZIEHUNGEN,
+        existenz::BEZIEHUNGEN,
     ]
     .concat()
 }
