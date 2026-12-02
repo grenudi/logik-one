@@ -8,6 +8,7 @@
 //!   logik weg NOTION      the steps by which a notion is reached from the beginning
 //!   logik was NOTION      what a notion comes from and what it passes into
 
+use logik::begriff::*;
 use logik::daseyn::*;
 use logik::erscheinung::*;
 use logik::existenz::*;
@@ -16,6 +17,7 @@ use logik::grund::*;
 use logik::maass::*;
 use logik::quantitaet::*;
 use logik::seyn::*;
+use logik::substanz::*;
 use logik::verhaeltniss::*;
 use logik::wesen::*;
 use logik::wesenheiten::*;
@@ -24,7 +26,7 @@ use logik::{Beziehung, Eintrag, bestimmungen, beziehungen, weg_zu};
 
 /// The derivation itself, as a chain of calls. It compiles only in this order: no notion can be
 /// used before the step that arrives at it. Returns the last notion reached.
-fn der_gang() -> Wirklichkeit {
+fn der_gang() -> Begriff {
     let seyn = Seyn::anfang();
     let nichts = das_seyn_das_unbestimmte_unmittelbare_ist_in_der_that_nichts(seyn);
     let seyn = das_nichts_ist_dasselbe_was_das_reine_seyn_ist(nichts);
@@ -286,10 +288,68 @@ fn der_gang() -> Wirklichkeit {
         ));
     let äußeres = das_innere_ist_unmittelbar_nur_das_äußere((inneres, äußerung));
 
-    das_wesentliche_verhältniß_hat_sich_zur_wirklichkeit_bestimmt((
+    let wirklichkeit = das_wesentliche_verhältniß_hat_sich_zur_wirklichkeit_bestimmt((
         inneres,
         äußeres,
         wesentliches_verhältniß,
+    ));
+    let absolutes = die_wirklichkeit_ist_zunächst_das_absolute_als_solches(wirklichkeit);
+    let attribut = das_absolute_in_einer_bestimmtheit_ist_attribut(absolutes);
+    let modus = die_form_des_attributs_ist_gesetzt_als_bloße_art_und_weise(attribut);
+    let wirklichkeit =
+        das_absolute_als_sich_für_sich_selbst_manifestiren_ist_wirklichkeit((absolutes, modus));
+
+    let möglichkeit = die_wirklichkeit_enthält_unmittelbar_die_möglichkeit(wirklichkeit);
+    let zufälligkeit = die_einheit_der_möglichkeit_und_wirklichkeit_ist_die_zufälligkeit((
+        wirklichkeit,
+        möglichkeit,
+    ));
+    let nothwendigkeit =
+        die_identität_der_wirklichkeit_und_möglichkeit_einer_in_der_andern_ist_die_nothwendigkeit(
+            (zufälligkeit, wirklichkeit, möglichkeit),
+        );
+    let reale_wirklichkeit =
+        die_nothwendigkeit_die_einen_inhalt_hat_ist_reale_wirklichkeit(nothwendigkeit);
+    let reale_möglichkeit =
+        die_reale_wirklichkeit_hat_die_reale_möglichkeit_an_ihr_selbst(reale_wirklichkeit);
+    let reale_nothwendigkeit =
+        die_sich_aufhebende_reale_möglichkeit_ist_die_reale_nothwendigkeit(reale_möglichkeit);
+    let absolute_nothwendigkeit =
+        die_absolute_nothwendigkeit_ist_die_wahrheit_der_formellen_und_realen((
+            reale_nothwendigkeit,
+            zufälligkeit,
+        ));
+
+    let substanz =
+        die_identität_des_seyns_in_seiner_negation_mit_sich_ist_substanz(absolute_nothwendigkeit);
+    let accidentalität = die_substanz_als_scheinende_totalität_ist_die_accidentalität(substanz);
+    let macht =
+        der_wechsel_der_accidenzen_ist_die_substanz_als_absolute_macht((substanz, accidentalität));
+    let ursache = das_substantialitäts_verhältniß_geht_in_das_kausalitäts_verhältniß_über((
+        substanz, macht,
+    ));
+    let wirkung = die_aufgehobene_substantialität_das_nur_gesetzte_ist_die_wirkung((
+        ursache,
+        accidentalität,
+    ));
+    let endliche_substanz = die_ursache_erlischt_in_ihrer_wirkung((ursache, wirkung));
+    let regreß =
+        die_endliche_kausalität_läuft_in_den_schlecht_unendlichen_progreß_aus(endliche_substanz);
+    let passive_substanz =
+        die_ursache_setzt_sich_die_passive_substanz_voraus((ursache, endliche_substanz));
+    let gegenwirkung =
+        die_passive_substanz_ist_selbst_in_ursache_verkehrt((ursache, passive_substanz));
+    let wechselwirkung =
+        das_ins_unendliche_auslaufende_wirken_wird_zum_in_sich_zurückkehrenden_wechselwirken((
+            ursache,
+            gegenwirkung,
+            regreß,
+        ));
+
+    die_nothwendigkeit_ist_zur_freiheit_erhoben_dieß_ist_der_begriff((
+        wechselwirkung,
+        substanz,
+        absolute_nothwendigkeit,
     ))
 }
 

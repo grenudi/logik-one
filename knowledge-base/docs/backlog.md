@@ -56,10 +56,10 @@ Rank
 ### The doctrine of Essence
 
 Status
-: open
+: done
 
 Note
-: The kinds of relation (enum Art) so far come from the doctrine of Being only.
+: Done 2026-12-03: the doctrine of Essence is written whole, from Schein to the step into the Begriff - 67 notions; 137 notions and 142 relations in all, every wording found in the text. The Anmerkungen were not read into it.
 
 About
 : lehre-vom-wesen

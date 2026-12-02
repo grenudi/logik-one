@@ -1,6 +1,6 @@
 # Der Gang
 
-*Printed by `cargo run -- seite` from the Rust source; not written by hand. 99 notions, 103 relations, from Seyn on.*
+*Printed by `cargo run -- seite` from the Rust source; not written by hand. 137 notions, 142 relations, from Seyn on.*
 
 ```mermaid
 flowchart TD
@@ -103,6 +103,44 @@ flowchart TD
     Bedingung["Bedingung"]
     AbsolutUnbedingtes["das absolut Unbedingte"]
     Existenz["Existenz"]
+    Ding["Ding"]
+    DingAnSich["Ding-an-sich"]
+    Eigenschaft["Eigenschaft"]
+    SelbstständigeMaterien["selbstständige Materien"]
+    DiesesDing["dieses Ding"]
+    Erscheinung["Erscheinung"]
+    GesetzDerErscheinung["Gesetz der Erscheinung"]
+    AnSichSeyendeWelt["an und für sich seyende Welt"]
+    ErscheinendeWelt["erscheinende Welt"]
+    WesentlichesVerhältniß["wesentliches Verhältniß"]
+    Ganzes["das Ganze"]
+    Theile["die Theile"]
+    Kraft["Kraft"]
+    Äußerung["Äußerung"]
+    Inneres["das Innere"]
+    Äußeres["das Äußere"]
+    Wirklichkeit["Wirklichkeit"]
+    Absolutes["das Absolute"]
+    Attribut["Attribut"]
+    Modus["Modus"]
+    Möglichkeit["Möglichkeit"]
+    Zufälligkeit["Zufälligkeit"]
+    Nothwendigkeit["Nothwendigkeit"]
+    RealeWirklichkeit["reale Wirklichkeit"]
+    RealeMöglichkeit["reale Möglichkeit"]
+    RealeNothwendigkeit["reale Nothwendigkeit"]
+    AbsoluteNothwendigkeit["absolute Nothwendigkeit"]
+    Substanz["Substanz"]
+    Accidentalität["Accidentalität"]
+    Macht["Macht"]
+    Ursache["Ursache"]
+    Wirkung["Wirkung"]
+    EndlicheSubstanz["endliche Substanz"]
+    RegreßVonUrsachen["unendlicher Regreß von Ursachen zu Ursachen"]
+    PassiveSubstanz["passive Substanz"]
+    Gegenwirkung["Gegenwirkung"]
+    Wechselwirkung["Wechselwirkung"]
+    Begriff["Begriff"]
     Seyn -->|"ist übergegangen in"| Nichts
     Nichts -->|"ist übergegangen in"| Seyn
     Seyn -->|"hat zu seiner Wahrheit"| Werden
@@ -291,6 +329,77 @@ flowchart TD
     AbsolutUnbedingtes -->|"geht über in"| Existenz
     Bedingung -->|"geht über in"| Existenz
     Grund -->|"geht über in"| Existenz
+    Existenz -->|"ist bestimmt zu"| Ding
+    Existenz -->|"hat an ihm den Unterschied"| DingAnSich
+    Ding -->|"hat an ihm den Unterschied"| DingAnSich
+    DingAnSich -->|"hat zur Bestimmtheit"| Eigenschaft
+    ÄußereReflexion -->|"hat zur Bestimmtheit"| Eigenschaft
+    Ding -->|"geht über in"| SelbstständigeMaterien
+    Eigenschaft -->|"geht über in"| SelbstständigeMaterien
+    Ding -->|"ist bestimmt zu"| DiesesDing
+    SelbstständigeMaterien -->|"ist bestimmt zu"| DiesesDing
+    Schein -->|"hat seine Einheit in"| Erscheinung
+    Existenz -->|"hat seine Einheit in"| Erscheinung
+    DiesesDing -->|"hat seine Einheit in"| Erscheinung
+    Existenz -->|"geht zurück in"| GesetzDerErscheinung
+    Erscheinung -->|"geht zurück in"| GesetzDerErscheinung
+    GesetzDerErscheinung -->|"ist bestimmt zu"| AnSichSeyendeWelt
+    AnSichSeyendeWelt -->|"hat zu seiner negativen Beziehung auf sich"| ErscheinendeWelt
+    Erscheinung -->|"hat zu seiner negativen Beziehung auf sich"| ErscheinendeWelt
+    AnSichSeyendeWelt -->|"hat zu seiner Wahrheit"| WesentlichesVerhältniß
+    ErscheinendeWelt -->|"hat zu seiner Wahrheit"| WesentlichesVerhältniß
+    GesetzDerErscheinung -->|"hat zu seiner Wahrheit"| WesentlichesVerhältniß
+    WesentlichesVerhältniß -->|"ist zunächst"| Ganzes
+    AnSichSeyendeWelt -->|"ist zunächst"| Ganzes
+    Ganzes -->|"setzt voraus"| Theile
+    ErscheinendeWelt -->|"setzt voraus"| Theile
+    Ganzes -->|"hat zu seiner Wahrheit"| Kraft
+    Theile -->|"hat zu seiner Wahrheit"| Kraft
+    Kraft -->|"geht über in"| Äußerung
+    Kraft -->|"ist identisch als"| Inneres
+    Äußerung -->|"ist identisch als"| Inneres
+    Inneres -->|"geht über in"| Äußeres
+    Äußerung -->|"geht über in"| Äußeres
+    Inneres -->|"ist bestimmt zu"| Wirklichkeit
+    Äußeres -->|"ist bestimmt zu"| Wirklichkeit
+    WesentlichesVerhältniß -->|"ist bestimmt zu"| Wirklichkeit
+    Wirklichkeit -->|"ist zunächst"| Absolutes
+    Absolutes -->|"ist bestimmt zu"| Attribut
+    Attribut -->|"ist gesetzt als"| Modus
+    Absolutes -->|"ist bestimmt zu"| Wirklichkeit
+    Modus -->|"ist bestimmt zu"| Wirklichkeit
+    Wirklichkeit -->|"hat an ihm den Unterschied"| Möglichkeit
+    Wirklichkeit -->|"hat seine Einheit in"| Zufälligkeit
+    Möglichkeit -->|"hat seine Einheit in"| Zufälligkeit
+    Zufälligkeit -->|"ist identisch als"| Nothwendigkeit
+    Wirklichkeit -->|"ist identisch als"| Nothwendigkeit
+    Möglichkeit -->|"ist identisch als"| Nothwendigkeit
+    Nothwendigkeit -->|"ist bestimmt zu"| RealeWirklichkeit
+    RealeWirklichkeit -->|"hat an ihm den Unterschied"| RealeMöglichkeit
+    RealeMöglichkeit -->|"hebt sich auf in"| RealeNothwendigkeit
+    RealeNothwendigkeit -->|"hat zu seiner Wahrheit"| AbsoluteNothwendigkeit
+    Zufälligkeit -->|"hat zu seiner Wahrheit"| AbsoluteNothwendigkeit
+    AbsoluteNothwendigkeit -->|"ist bestimmt zu"| Substanz
+    Substanz -->|"hat an ihm den Unterschied"| Accidentalität
+    Substanz -->|"hat seine Einheit in"| Macht
+    Accidentalität -->|"hat seine Einheit in"| Macht
+    Substanz -->|"geht über in"| Ursache
+    Macht -->|"geht über in"| Ursache
+    Ursache -->|"ist gesetzt als"| Wirkung
+    Accidentalität -->|"ist gesetzt als"| Wirkung
+    Ursache -->|"erlischt in"| EndlicheSubstanz
+    Wirkung -->|"erlischt in"| EndlicheSubstanz
+    EndlicheSubstanz -->|"verfällt in"| RegreßVonUrsachen
+    Ursache -->|"setzt voraus"| PassiveSubstanz
+    EndlicheSubstanz -->|"setzt voraus"| PassiveSubstanz
+    Ursache -->|"ist bestimmt zu"| Gegenwirkung
+    PassiveSubstanz -->|"ist bestimmt zu"| Gegenwirkung
+    Ursache -->|"hat zu seiner Wahrheit"| Wechselwirkung
+    Gegenwirkung -->|"hat zu seiner Wahrheit"| Wechselwirkung
+    RegreßVonUrsachen -->|"hat zu seiner Wahrheit"| Wechselwirkung
+    Wechselwirkung -->|"ist erhoben zu"| Begriff
+    Substanz -->|"ist erhoben zu"| Begriff
+    AbsoluteNothwendigkeit -->|"ist erhoben zu"| Begriff
 ```
 
 | Bestimmung | heute | English | Ort | Wortlaut |
@@ -394,6 +503,44 @@ flowchart TD
 | **Bedingung** | Bedingung | the condition | Erster Abschnitt, Drittes Kapitel, C. Die Bedingung, a. Das relativ Unbedingte | Die Bedingung ist also erstens ein unmittelbares, mannigfaltiges Daseyn. |
 | **das absolut Unbedingte** | das absolut Unbedingte | the absolutely unconditioned | Erster Abschnitt, Drittes Kapitel, C. Die Bedingung, c. Hervorgang der Sache in die Existenz | Das absolut Unbedingte ist der absolute mit seiner Bedingung identische Grund; |
 | **Existenz** | Existenz | existence | Erster Abschnitt, Drittes Kapitel, C. Die Bedingung, c. Hervorgang der Sache in die Existenz | Wenn alle Bedingungen einer Sache vorhanden sind, so tritt sie in die Existenz. |
+| **Ding** | Ding | the thing | Zweiter Abschnitt, Erstes Kapitel, A. Das Ding und seine Eigenschaften | Das existirende Etwas ist aber unterschieden von dem seyenden Etwas. |
+| **Ding-an-sich** | Ding an sich | the thing in itself | Zweiter Abschnitt, Erstes Kapitel, A. Das Ding und seine Eigenschaften, a. Ding an sich und Existenz | Das Ding an sich ist das Existirende als das durch die aufgehobene Vermittelung vorhandene, wesentliche Unmittelbare. |
+| **Eigenschaft** | Eigenschaft | the property | Zweiter Abschnitt, Erstes Kapitel, A. Das Ding und seine Eigenschaften, b. Die Eigenschaft | die Eigenschaft ist nur vorhanden als eine Weise des Verhaltens zu einander; |
+| **selbstständige Materien** | selbständige Materien | the independent matters | Zweiter Abschnitt, Erstes Kapitel, B. Das Bestehen des Dings aus Materien | Das Ding besteht aus selbstständigen Materien, die gegen ihre Beziehung im Dinge gleichgültig sind. |
+| **dieses Ding** | dieses Ding | this thing | Zweiter Abschnitt, Erstes Kapitel, B. Das Bestehen des Dings aus Materien | Das Diese macht also so die vollkommene Bestimmtheit des Dinges aus, daß sie zugleich eine äußerliche ist. |
+| **Erscheinung** | Erscheinung | appearance | Zweiter Abschnitt, Zweites Kapitel. Die Erscheinung | oder die Existenz als wesentliche Existenz ist Erscheinung. |
+| **Gesetz der Erscheinung** | Gesetz der Erscheinung | the law of appearance | Zweiter Abschnitt, Zweites Kapitel, A. Das Gesetz der Erscheinung | das Reich der Gesetze ist das ruhige Abbild der existirenden oder erscheinenden Welt. |
+| **an und für sich seyende Welt** | an und für sich seiende Welt | the world in and for itself | Zweiter Abschnitt, Zweites Kapitel, B. Die erscheinende und die an-sich-seynede Welt | Diese an und für sich seyende Welt heißt auch die übersinnliche Welt; |
+| **erscheinende Welt** | erscheinende Welt | the appearing world | Zweiter Abschnitt, Zweites Kapitel, B. Die erscheinende und die an-sich-seynede Welt | daß die an und für sich seyende Welt die verkehrte der erscheinenden ist. |
+| **wesentliches Verhältniß** | wesentliches Verhältnis | the essential relation | Zweiter Abschnitt, Drittes Kapitel. Das wesentliche Verhältniß | Die Wahrheit der Erscheinung ist das wesentliche Verhältniß. |
+| **das Ganze** | das Ganze | the whole | Zweiter Abschnitt, Drittes Kapitel, A. Das Verhältniß des Ganzen und der Theile | Das Ganze ist das Selbstständige, die Theile sind nur Momente dieser Einheit; |
+| **die Theile** | die Teile | the parts | Zweiter Abschnitt, Drittes Kapitel, A. Das Verhältniß des Ganzen und der Theile | ohne Ganzes giebt es keine Theile. |
+| **Kraft** | Kraft | force | Zweiter Abschnitt, Drittes Kapitel, B. Das Verhältniß der Kraft und ihrer Äußerung, a. Das Bedingtseyn der Kraft | Die Kraft ist so der sich von sich selbst abstoßende Widerspruch; sie ist thätig; |
+| **Äußerung** | Äußerung | expression | Zweiter Abschnitt, Drittes Kapitel, B. Das Verhältniß der Kraft und ihrer Äußerung, b. Die Sollicitation der Kraft | Die Äußerung ist Reaktion in dem Sinne, daß sie die Äußerlichkeit als ihr eigenes Moment setzt, |
+| **das Innere** | das Innere | the inner | Zweiter Abschnitt, Drittes Kapitel, C. Verhältniß des Äußern und Innern | Das Innere ist als die Form der reflektirten Unmittelbarkeit oder des Wesens, gegen das Äußere als die Form des Seyns bestimmt, |
+| **das Äußere** | das Äußere | the outer | Zweiter Abschnitt, Drittes Kapitel, C. Verhältniß des Äußern und Innern | das Äußere aber als die Form der in Anderes reflektirten Unmittelbarkeit, oder der Unwesentlichkeit. |
+| **Wirklichkeit** | Wirklichkeit | actuality | Zweiter Abschnitt. Die Erscheinung | die vollkommene Durchdringung beider ist die Wirklichkeit. |
+| **das Absolute** | das Absolute | the absolute | Dritter Abschnitt, Erstes Kapitel, A. Die Auslegung des Absoluten | Das Absolute selbst ist die absolute Einheit beider; |
+| **Attribut** | Attribut | the attribute | Dritter Abschnitt, Erstes Kapitel, B. Das absolute Attribut | Das Attribut ist das nur relative Absolute, |
+| **Modus** | Modus | the mode | Dritter Abschnitt, Erstes Kapitel, C. Der Modus des Absoluten | Die wahrhafte Bedeutung des Modus ist daher, daß er die reflektirende eigene Bewegung des Absoluten ist; |
+| **Möglichkeit** | Möglichkeit | possibility | Dritter Abschnitt, Zweites Kapitel, A. Zufälligkeit oder formelle Wirklichkeit, Möglichkeit und Nothwendigkeit | Diese Möglichkeit ist die in sich reflektirte Wirklichkeit. |
+| **Zufälligkeit** | Zufälligkeit | contingency | Dritter Abschnitt, Zweites Kapitel, A. Zufälligkeit oder formelle Wirklichkeit, Möglichkeit und Nothwendigkeit | Das Zufällige hat also darum keinen Grund, weil es zufällig ist; und ebenso wohl hat es einen Grund, darum weil es zufällig ist. |
+| **Nothwendigkeit** | Notwendigkeit | necessity | Dritter Abschnitt, Zweites Kapitel, A. Zufälligkeit oder formelle Wirklichkeit, Möglichkeit und Nothwendigkeit | Das Nothwendige ist ein Wirkliches; so ist es als unmittelbares, Grundloses; |
+| **reale Wirklichkeit** | reale Wirklichkeit | real actuality | Dritter Abschnitt, Zweites Kapitel, B. Relative Nothwendigkeit oder reale Wirklichkeit, Möglichkeit und Nothwendigkeit | Was wirklich ist, kann wirken; seine Wirklichkeit giebt Etwas kund durch das, was es hervorbringt. |
+| **reale Möglichkeit** | reale Möglichkeit | real possibility | Dritter Abschnitt, Zweites Kapitel, B. Relative Nothwendigkeit oder reale Wirklichkeit, Möglichkeit und Nothwendigkeit | Die reale Möglichkeit einer Sache ist daher die daseyende Mannigfaltigkeit von Umständen, die sich auf sie beziehen. |
+| **reale Nothwendigkeit** | reale Notwendigkeit | real necessity | Dritter Abschnitt, Zweites Kapitel, B. Relative Nothwendigkeit oder reale Wirklichkeit, Möglichkeit und Nothwendigkeit | Was daher real möglich ist, das kann nicht mehr anders seyn; |
+| **absolute Nothwendigkeit** | absolute Notwendigkeit | absolute necessity | Dritter Abschnitt, Zweites Kapitel, C. Absolute Nothwendigkeit | Das schlechthin Nothwendige ist nur, weil es ist; es hat sonst keine Bedingung, noch Grund. |
+| **Substanz** | Substanz | substance | Dritter Abschnitt, Drittes Kapitel, A. Das Verhältniß der Substantialität | Dieses Seyn ist die Substanz; als die letzte Einheit des Wesens und Seyns, ist sie das Seyn in allem Seyn; |
+| **Accidentalität** | Akzidentalität | accidentality | Dritter Abschnitt, Drittes Kapitel, A. Das Verhältniß der Substantialität | Die Accidenzen als solche,—und es sind mehrere, indem die Mehrheit eine der Bestimmungen des Seyns ist,—haben keine Macht über einander. |
+| **Macht** | Macht | power | Dritter Abschnitt, Drittes Kapitel, A. Das Verhältniß der Substantialität | als schaffende, durch die Möglichkeit, in die sie das Wirkliche zurückführt, als zerstörende Macht. |
+| **Ursache** | Ursache | cause | Dritter Abschnitt, Drittes Kapitel, B. Das Kausalitäts-Verhältniß, a. Die formelle Kausalität | Die Ursache ist das Ursprüngliche gegen die Wirkung. |
+| **Wirkung** | Wirkung | effect | Dritter Abschnitt, Drittes Kapitel, B. Das Kausalitäts-Verhältniß, a. Die formelle Kausalität | Die Wirkung enthält daher überhaupt nichts, was nicht die Ursache enthält. |
+| **endliche Substanz** | endliche Substanz | the finite substance | Dritter Abschnitt, Drittes Kapitel, B. Das Kausalitäts-Verhältniß, b. Das bestimmte Kausalitätsverhältniß | Aber dieses Ding ist nicht nur Substrat, sondern auch Substanz, |
+| **unendlicher Regreß von Ursachen zu Ursachen** | unendlicher Regress von Ursachen zu Ursachen | the infinite regress of causes | Dritter Abschnitt, Drittes Kapitel, B. Das Kausalitäts-Verhältniß, b. Das bestimmte Kausalitätsverhältniß | Diese Vereinigung der entgegengesetzten Bestimmungen als im seyenden Substrat macht den unendlichen Regreß von Ursachen zu Ursachen aus. |
+| **passive Substanz** | passive Substanz | the passive substance | Dritter Abschnitt, Drittes Kapitel, B. Das Kausalitäts-Verhältniß, c. Wirkung und Gegenwirkung | Passiv ist das Unmittelbare, oder Ansichseyende, das nicht auch für sich ist; |
+| **Gegenwirkung** | Gegenwirkung | reaction | Dritter Abschnitt, Drittes Kapitel, B. Das Kausalitäts-Verhältniß, c. Wirkung und Gegenwirkung | Zweitens geht die Gegenwirkung gegen die erste wirkende Ursache. |
+| **Wechselwirkung** | Wechselwirkung | reciprocity | Dritter Abschnitt, Drittes Kapitel, C. Die Wechselwirkung | Die Wechselwirkung ist daher nur die Kausalität selbst; |
+| **Begriff** | Begriff | the concept | Dritter Abschnitt, Drittes Kapitel, C. Die Wechselwirkung | Hierdurch ist die Kausalität zu ihrem absoluten Begriffe zurückgekehrt, und zugleich zum Begriffe selbst gekommen. |
 
 | Nr. | Beziehung | Wortlaut | Ort | Funktion |
 |---|---|---|---|---|
@@ -500,3 +647,42 @@ flowchart TD
 | 101 | vollständiger Grund setzt voraus Bedingung | Das Unmittelbare, auf das der Grund sich als auf seine wesentliche Voraussetzung bezieht, ist die Bedingung; | Erster Abschnitt, Drittes Kapitel, C. Die Bedingung, a. Das relativ Unbedingte | `der_grund_setzt_eine_bedingung_voraus` |
 | 102 | Bedingung und vollständiger Grund haben ihre Einheit in das absolut Unbedingte | Diese, der eine Inhalt und Formeinheit beider, ist das wahrhaft Unbedingte; die Sache an sich selbst. | Erster Abschnitt, Drittes Kapitel, C. Die Bedingung, b. Das absolute Unbedingte | `bedingung_und_grund_haben_ihre_einheit_im_wahrhaft_unbedingten` |
 | 103 | das absolut Unbedingte und Bedingung und Grund gehen über in Existenz | Diese durch Grund und Bedingung vermittelte, und durch das Aufheben der Vermittelung mit sich identische Unmittelbarkeit ist die Existenz. | Erster Abschnitt, Drittes Kapitel, C. Die Bedingung, c. Hervorgang der Sache in die Existenz | `die_sache_tritt_aus_dem_grunde_hervor_in_die_existenz` |
+| 104 | Existenz ist bestimmt zu Ding | So ist das existirende Etwas ein Ding. | Zweiter Abschnitt, Erstes Kapitel, A. Das Ding und seine Eigenschaften | `das_existirende_etwas_ist_ein_ding` |
+| 105 | Existenz und Ding haben an ihnen den Unterschied Ding-an-sich | den Unterschied von Ding-an-sich, und von äußerlicher Existenz. | Zweiter Abschnitt, Erstes Kapitel, A. Das Ding und seine Eigenschaften | `die_existenz_enthält_den_unterschied_von_ding_an_sich_und_äußerlicher_existenz` |
+| 106 | Ding-an-sich und äußere Reflexion haben zur Bestimmtheit Eigenschaft | Diese Bestimmtheit des Dings-an-sich ist die Eigenschaft des Dings. | Zweiter Abschnitt, Erstes Kapitel, A. Das Ding und seine Eigenschaften, a. Ding an sich und Existenz | `die_bestimmtheit_des_dings_an_sich_ist_die_eigenschaft` |
+| 107 | Ding und Eigenschaft gehen über in selbstständige Materien | Der Übergang der Eigenschaft in eine Materie oder in einen selbstständigen Stoff | Zweiter Abschnitt, Erstes Kapitel, B. Das Bestehen des Dings aus Materien | `die_eigenschaft_geht_über_in_selbstständige_materien` |
+| 108 | Ding und selbstständige Materien sind bestimmt zu dieses Ding | Das Ding als dieses ist diese ihre bloß quantitative Beziehung, eine bloße Sammlung, das Auch derselben. | Zweiter Abschnitt, Erstes Kapitel, B. Das Bestehen des Dings aus Materien | `das_ding_als_dieses_ist_das_auch_seiner_materien` |
+| 109 | Schein und Existenz und dieses Ding haben ihre Einheit in Erscheinung | Die Erscheinung ist daher Einheit des Scheins und der Existenz. | Zweiter Abschnitt, Zweites Kapitel. Die Erscheinung | `die_erscheinung_ist_einheit_des_scheins_und_der_existenz` |
+| 110 | Existenz und Erscheinung gehen zurück in Gesetz der Erscheinung | Die Existenz geht in das Gesetz als in ihren Grund zurück; | Zweiter Abschnitt, Zweites Kapitel, A. Das Gesetz der Erscheinung | `die_existenz_geht_in_das_gesetz_als_in_ihren_grund_zurück` |
+| 111 | Gesetz der Erscheinung ist bestimmt zu an und für sich seyende Welt | So ist die in sich reflektirte Erscheinung nun eine Welt, die sich als an und für sich seyende über der erscheinenden Welt aufthut. | Zweiter Abschnitt, Zweites Kapitel, B. Die erscheinende und die an-sich-seynede Welt | `die_in_sich_reflektirte_erscheinung_ist_eine_an_und_für_sich_seyende_welt` |
+| 112 | an und für sich seyende Welt und Erscheinung haben zu ihrer negativen Beziehung auf sich erscheinende Welt | Sie enthält den Gegensatz, und stößt sich ab in sich als die wesentliche Welt, und in sich als die Welt des Andersseyns oder die Welt der Erscheinung. | Zweiter Abschnitt, Zweites Kapitel, B. Die erscheinende und die an-sich-seynede Welt | `die_an_und_für_sich_seyende_welt_stößt_sich_ab_in_die_welt_der_erscheinung` |
+| 113 | an und für sich seyende Welt und erscheinende Welt und Gesetz der Erscheinung haben zu ihrer Wahrheit wesentliches Verhältniß | So ist das Gesetz wesentliches Verhältniß. | Zweiter Abschnitt, Zweites Kapitel, C. Auflösung der Erscheinung | `das_gesetz_ist_wesentliches_verhältniß` |
+| 114 | wesentliches Verhältniß und an und für sich seyende Welt sind zunächst das Ganze | Das wesentliche Verhältniß ist daher unmittelbar das Verhältniß des Ganzen und der Theile; | Zweiter Abschnitt, Drittes Kapitel. Das wesentliche Verhältniß | `das_wesentliche_verhältniß_ist_unmittelbar_das_des_ganzen_und_der_theile` |
+| 115 | das Ganze und erscheinende Welt setzen voraus die Theile | daß auch es nur ist, insofern es die Theile zur Voraussetzung hat. | Zweiter Abschnitt, Drittes Kapitel, A. Das Verhältniß des Ganzen und der Theile | `das_ganze_ist_nur_insofern_es_die_theile_zur_voraussetzung_hat` |
+| 116 | das Ganze und die Theile haben zu ihrer Wahrheit Kraft | Die Kraft ist die negative Einheit, in welche sich der Widerspruch des Ganzen und der Theile aufgelöst hat, die Wahrheit jenes ersten Verhältnisses. | Zweiter Abschnitt, Drittes Kapitel, B. Das Verhältniß der Kraft und ihrer Äußerung | `die_wahrheit_des_ganzen_und_der_theile_ist_die_kraft` |
+| 117 | Kraft geht über in Äußerung | jene, die Kraft, geht in ihre Äußerung, über, | Zweiter Abschnitt, Drittes Kapitel, B. Das Verhältniß der Kraft und ihrer Äußerung | `die_kraft_geht_in_ihre_äußerung_über` |
+| 118 | Kraft und Äußerung sind identisch als das Innere | oder die Kraft äußert dieß, daß ihre Äußerlichkeit identisch ist mit ihrer Innerlichkeit. | Zweiter Abschnitt, Drittes Kapitel, B. Das Verhältniß der Kraft und ihrer Äußerung, c. Die Unendlichkeit der Kraft | `die_kraft_äußert_daß_ihre_äußerlichkeit_identisch_ist_mit_ihrer_innerlichkeit` |
+| 119 | das Innere und Äußerung gehen über in das Äußere | So ist das Innere unmittelbar nur das Äußere, | Zweiter Abschnitt, Drittes Kapitel, C. Verhältniß des Äußern und Innern | `das_innere_ist_unmittelbar_nur_das_äußere` |
+| 120 | das Innere und das Äußere und wesentliches Verhältniß sind bestimmt zu Wirklichkeit | Das wesentliche Verhältniß hat sich in dieser Identität der Erscheinung mit dem Innern oder dem Wesen zur Wirklichkeit bestimmt. | Zweiter Abschnitt, Drittes Kapitel, C. Verhältniß des Äußern und Innern | `das_wesentliche_verhältniß_hat_sich_zur_wirklichkeit_bestimmt` |
+| 121 | Wirklichkeit ist zunächst das Absolute | Diese Wirklichkeit aber ist zunächst das Absolute als solches; | Dritter Abschnitt. Die Wirklichkeit | `die_wirklichkeit_ist_zunächst_das_absolute_als_solches` |
+| 122 | das Absolute ist bestimmt zu Attribut | Es ist daher nicht das Absolut-Absolute, sondern das Absolute in einer Bestimmtheit, oder es ist Attribut. | Dritter Abschnitt, Erstes Kapitel, A. Die Auslegung des Absoluten | `das_absolute_in_einer_bestimmtheit_ist_attribut` |
+| 123 | Attribut ist gesetzt als Modus | ist zugleich gesetzt, ein an sich selbst Nichtiges, ein äußerlicher Schein, oder bloße Art und Weise zu seyn. | Dritter Abschnitt, Erstes Kapitel, B. Das absolute Attribut | `die_form_des_attributs_ist_gesetzt_als_bloße_art_und_weise` |
+| 124 | das Absolute und Modus sind bestimmt zu Wirklichkeit | ist nur als absolutes sich für sich selbst Manifestiren; es ist so Wirklichkeit. | Dritter Abschnitt, Erstes Kapitel, C. Der Modus des Absoluten | `das_absolute_als_sich_für_sich_selbst_manifestiren_ist_wirklichkeit` |
+| 125 | Wirklichkeit hat an ihm den Unterschied Möglichkeit | so enthält sie unmittelbar das Ansichseyn oder die Möglichkeit. | Dritter Abschnitt, Zweites Kapitel, A. Zufälligkeit oder formelle Wirklichkeit, Möglichkeit und Nothwendigkeit | `die_wirklichkeit_enthält_unmittelbar_die_möglichkeit` |
+| 126 | Wirklichkeit und Möglichkeit haben ihre Einheit in Zufälligkeit | Diese Einheit der Möglichkeit und Wirklichkeit ist die Zufälligkeit. | Dritter Abschnitt, Zweites Kapitel, A. Zufälligkeit oder formelle Wirklichkeit, Möglichkeit und Nothwendigkeit | `die_einheit_der_möglichkeit_und_wirklichkeit_ist_die_zufälligkeit` |
+| 127 | Zufälligkeit und Wirklichkeit und Möglichkeit sind identisch als Nothwendigkeit | und diese Identität derselben einer in der andern ist die Nothwendigkeit. | Dritter Abschnitt, Zweites Kapitel, A. Zufälligkeit oder formelle Wirklichkeit, Möglichkeit und Nothwendigkeit | `die_identität_der_wirklichkeit_und_möglichkeit_einer_in_der_andern_ist_die_nothwendigkeit` |
+| 128 | Nothwendigkeit ist bestimmt zu reale Wirklichkeit | Diese Wirklichkeit ist reale Wirklichkeit. | Dritter Abschnitt, Zweites Kapitel, B. Relative Nothwendigkeit oder reale Wirklichkeit, Möglichkeit und Nothwendigkeit | `die_nothwendigkeit_die_einen_inhalt_hat_ist_reale_wirklichkeit` |
+| 129 | reale Wirklichkeit hat an ihm den Unterschied reale Möglichkeit | Die reale Wirklichkeit hat nun gleichfalls die Möglichkeit unmittelbar an ihr selbst. | Dritter Abschnitt, Zweites Kapitel, B. Relative Nothwendigkeit oder reale Wirklichkeit, Möglichkeit und Nothwendigkeit | `die_reale_wirklichkeit_hat_die_reale_möglichkeit_an_ihr_selbst` |
+| 130 | reale Möglichkeit hebt sich auf in reale Nothwendigkeit | Die Negation der realen Möglichkeit ist somit ihre Identität mit sich: | Dritter Abschnitt, Zweites Kapitel, B. Relative Nothwendigkeit oder reale Wirklichkeit, Möglichkeit und Nothwendigkeit | `die_sich_aufhebende_reale_möglichkeit_ist_die_reale_nothwendigkeit` |
+| 131 | reale Nothwendigkeit und Zufälligkeit haben zu ihrer Wahrheit absolute Nothwendigkeit | Die absolute Nothwendigkeit ist also die Wahrheit, in welche Wirklichkeit und Möglichkeit überhaupt, so wie die formelle und reale Nothwendigkeit zurückgeht. | Dritter Abschnitt, Zweites Kapitel, C. Absolute Nothwendigkeit | `die_absolute_nothwendigkeit_ist_die_wahrheit_der_formellen_und_realen` |
+| 132 | absolute Nothwendigkeit ist bestimmt zu Substanz | Diese Identität des Seyns in seiner Negation mit sich selbst, ist sie nun Substanz. | Dritter Abschnitt, Zweites Kapitel, C. Absolute Nothwendigkeit | `die_identität_des_seyns_in_seiner_negation_mit_sich_ist_substanz` |
+| 133 | Substanz hat an ihm den Unterschied Accidentalität | so ist es scheinende Totalität, die Accidentalität. | Dritter Abschnitt, Drittes Kapitel, A. Das Verhältniß der Substantialität | `die_substanz_als_scheinende_totalität_ist_die_accidentalität` |
+| 134 | Substanz und Accidentalität haben ihre Einheit in Macht | ist die absolute Formeinheit der Accidentalität, die Substanz als die absolute Macht. | Dritter Abschnitt, Drittes Kapitel, A. Das Verhältniß der Substantialität | `der_wechsel_der_accidenzen_ist_die_substanz_als_absolute_macht` |
+| 135 | Substanz und Macht gehen über in Ursache | So geht das Substantialitäts-Verhältniß in das Kausalitäts-Verhältniß über. | Dritter Abschnitt, Drittes Kapitel, A. Das Verhältniß der Substantialität | `das_substantialitäts_verhältniß_geht_in_das_kausalitäts_verhältniß_über` |
+| 136 | Ursache und Accidentalität sind gesetzt als Wirkung | Dieses ist somit überhaupt die aufgehobene Substantialität, das nur Gesetzte, die Wirkung; | Dritter Abschnitt, Drittes Kapitel, B. Das Kausalitäts-Verhältniß | `die_aufgehobene_substantialität_das_nur_gesetzte_ist_die_wirkung` |
+| 137 | Ursache und Wirkung erlöschen in endliche Substanz | Die Ursache erlischt in ihrer Wirkung; | Dritter Abschnitt, Drittes Kapitel, B. Das Kausalitäts-Verhältniß, a. Die formelle Kausalität | `die_ursache_erlischt_in_ihrer_wirkung` |
+| 138 | endliche Substanz verfällt in unendlicher Regreß von Ursachen zu Ursachen | ihre Wirkung wieder von sich abstößt und so fort in das Schlecht-Unendliche. | Dritter Abschnitt, Drittes Kapitel, B. Das Kausalitäts-Verhältniß, b. Das bestimmte Kausalitätsverhältniß | `die_endliche_kausalität_läuft_in_den_schlecht_unendlichen_progreß_aus` |
+| 139 | Ursache und endliche Substanz setzen voraus passive Substanz | Das Substrat ist die passive Substanz, die sie sich vorausgesetzt hat. | Dritter Abschnitt, Drittes Kapitel, B. Das Kausalitäts-Verhältniß, c. Wirkung und Gegenwirkung | `die_ursache_setzt_sich_die_passive_substanz_voraus` |
+| 140 | Ursache und passive Substanz sind bestimmt zu Gegenwirkung | Hierdurch, daß die passive Substanz nun selbst in Ursache verkehrt ist, wird erstlich die Wirkung in ihr aufgehoben; darin besteht ihre Gegenwirkung überhaupt. | Dritter Abschnitt, Drittes Kapitel, B. Das Kausalitäts-Verhältniß, c. Wirkung und Gegenwirkung | `die_passive_substanz_ist_selbst_in_ursache_verkehrt` |
+| 141 | Ursache und Gegenwirkung und unendlicher Regreß von Ursachen zu Ursachen haben zu ihrer Wahrheit Wechselwirkung | wodurch das in der endlichen Kausalität in den schlecht-unendlichen Progreß auslaufende Wirken umgebogen, und zu einem in sich zurückkehrenden, einem unendlichen Wechselwirken wird. | Dritter Abschnitt, Drittes Kapitel, B. Das Kausalitäts-Verhältniß, c. Wirkung und Gegenwirkung | `das_ins_unendliche_auslaufende_wirken_wird_zum_in_sich_zurückkehrenden_wechselwirken` |
+| 142 | Wechselwirkung und Substanz und absolute Nothwendigkeit sind erhoben zu Begriff | Dieß ist der Begriff, das Reich der Subjektivität oder der Freiheit. | Dritter Abschnitt, Drittes Kapitel, C. Die Wechselwirkung | `die_nothwendigkeit_ist_zur_freiheit_erhoben_dieß_ist_der_begriff` |
