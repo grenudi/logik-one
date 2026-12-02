@@ -13,6 +13,8 @@
 //! step names where it comes from. What it does not prove: that Hegel's arguments hold.
 
 pub mod daseyn;
+pub mod fuersichseyn;
+pub mod quantitaet;
 pub mod seyn;
 
 /// A notion of the Logic, as a type: its name as printed, today's spelling, an English word for
@@ -74,6 +76,14 @@ pub enum Art {
     SchließtZusammenUndScheidet,
     /// "gesetzt als der Widerspruch seiner selbst": the same, posited with its contradiction.
     GesetztAls,
+    /// "in qualitativer Beziehung von Anderen zu einander gesetzt": set over against its other, as an other.
+    InQualitativerBeziehung,
+    /// "welche als ... auftritt": comes on the scene as.
+    TrittAufAls,
+    /// "die negative Beziehung des Eins auf sich": its negative relation to itself.
+    NegativeBeziehungAufSich,
+    /// "in ihm Einheit der ... überhaupt": the unity of the two.
+    EinheitVon,
 }
 
 impl Art {
@@ -113,6 +123,16 @@ impl Art {
             }
             (Art::GesetztAls, false) => "als Widerspruch seiner selbst gesetzt ist",
             (Art::GesetztAls, true) => "als Widerspruch gesetzt sind",
+            (Art::InQualitativerBeziehung, false) => "gegen sein Anderes gesetzt ist",
+            (Art::InQualitativerBeziehung, true) => {
+                "in qualitativer Beziehung zueinander gesetzt sind"
+            }
+            (Art::TrittAufAls, false) => "tritt auf als",
+            (Art::TrittAufAls, true) => "treten auf als",
+            (Art::NegativeBeziehungAufSich, false) => "hat zu seiner negativen Beziehung auf sich",
+            (Art::NegativeBeziehungAufSich, true) => "haben zu ihrer negativen Beziehung auf sich",
+            (Art::EinheitVon, false) => "hat seine Einheit in",
+            (Art::EinheitVon, true) => "haben ihre Einheit in",
         }
     }
 }
@@ -192,12 +212,24 @@ pub const ANFANG: &str = "Seyn";
 
 /// Every notion written down so far, in the order of the text.
 pub fn bestimmungen() -> Vec<Eintrag> {
-    [seyn::BESTIMMUNGEN, daseyn::BESTIMMUNGEN].concat()
+    [
+        seyn::BESTIMMUNGEN,
+        daseyn::BESTIMMUNGEN,
+        fuersichseyn::BESTIMMUNGEN,
+        quantitaet::BESTIMMUNGEN,
+    ]
+    .concat()
 }
 
 /// Every relation written down so far, in the order of the text.
 pub fn beziehungen() -> Vec<Beziehung> {
-    [seyn::BEZIEHUNGEN, daseyn::BEZIEHUNGEN].concat()
+    [
+        seyn::BEZIEHUNGEN,
+        daseyn::BEZIEHUNGEN,
+        fuersichseyn::BEZIEHUNGEN,
+        quantitaet::BEZIEHUNGEN,
+    ]
+    .concat()
 }
 
 /// The notions reachable from `anfang` by following relations forward, in the order reached.

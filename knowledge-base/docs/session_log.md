@@ -19,3 +19,24 @@ Rejected
 
 About
 : lehre-vom-seyn
+
+---
+
+
+<a id="2026-12-02-quality-to-the-end"></a>
+### Quality to the end: the infinite, Fürsichseyn, the passage into Quantität
+
+Entry date
+: 2026-12-02
+
+Done
+: Read in the original, main text: C. Die Unendlichkeit and Drittes Kapitel, Das Fürsichseyn. Written down: 14 more notions and 14 more relations (35 and 37 in all), four more kinds of relation; modules fuersichseyn.rs and quantitaet.rs (so far only Quantität as what Quality passes into). The binary gained daten: the notions and relations as JSON lines. All 72 wordings stand in the text.
+
+Considered
+: Das Ideelle as a notion beside Idealität: one notion, Idealität, with his sentence on the ideal as its wording. Ausschließen as a notion of its own: left as the way repulsion is determined among existing ones.
+
+Rejected
+: Reading the Anmerkungen into the derivation: they are not steps; they wait for their own place.
+
+About
+: lehre-vom-seyn

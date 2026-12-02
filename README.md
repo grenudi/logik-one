@@ -14,8 +14,8 @@ let werden = die_wahrheit_des_seyns_und_des_nichts_ist_das_werden((seyn, nichts)
 
 ## How far it is
 
-The first slice: from *Seyn* to the first step into *das Unendliche* - 21 notions, 23 relations (Erstes Buch,
-Erster Abschnitt, Erstes Kapitel and Zweites Kapitel A-B; the main text, without the Anmerkungen). The whole of
+The whole of Quality: from *Seyn* to the passage into *Quantität* - 35 notions, 37 relations (Erstes Buch,
+Erster Abschnitt: Seyn, Daseyn, Fürsichseyn; the main text, without the Anmerkungen). The whole of
 it as one page, diagram and tables: [GANG.md](GANG.md). The rest of the work is on the backlog
 (`tad q next`).
 
@@ -27,6 +27,7 @@ cargo run -- was Etwas     # what a notion comes from and what it passes into
 cargo run -- weg Grenze    # the steps by which a notion is reached from Seyn
 cargo run -- tabelle       # notions and relations as Markdown tables
 cargo run -- mermaid       # the relations as a diagram
+cargo run -- daten         # notions and relations as data, one JSON object per line
 cargo test                 # every wording stands in the text; every notion is reached from Seyn
 ```
 
@@ -41,7 +42,7 @@ of which sentence states a relation is a reader's judgment - each is there to be
 | Here | What it is |
 |---|---|
 | `src/lib.rs` | the vocabulary: what a notion and a relation are, the kinds of relation, the two macros that declare them |
-| `src/seyn.rs`, `src/daseyn.rs` | the Logic itself, one module per stretch of the text |
+| `src/seyn.rs`, `src/daseyn.rs`, `src/fuersichseyn.rs`, `src/quantitaet.rs` | the Logic itself, one module per stretch of the text |
 | `src/main.rs` | the derivation as a chain of calls, and the questions it answers |
 | `tests/am_text.rs` | the checks against the German text |
 | `text/` | the German text, both volumes, as downloaded from Project Gutenberg (ebooks 6729 and 6834) |

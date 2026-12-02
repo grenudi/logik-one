@@ -1,6 +1,6 @@
 # Der Gang
 
-*Printed by `cargo run -- seite` from the Rust source; not written by hand. 21 notions, 23 relations, from Seyn on.*
+*Printed by `cargo run -- seite` from the Rust source; not written by hand. 35 notions, 37 relations, from Seyn on.*
 
 ```mermaid
 flowchart TD
@@ -25,6 +25,20 @@ flowchart TD
     Schranke["Schranke"]
     Sollen["Sollen"]
     Unendliches["das Unendliche"]
+    SchlechtUnendliches["das Schlecht-Unendliche"]
+    Wechselbestimmung["Wechselbestimmung"]
+    UnendlicherProgreß["der Progreß ins Unendliche"]
+    WahrhaftUnendliches["das wahrhafte Unendliche"]
+    Idealität["Idealität"]
+    Fürsichseyn["Fürsichseyn"]
+    SeynFürEines["Seyn-für-Eines"]
+    Eins["Eins"]
+    Leeres["das Leere"]
+    Repulsion["Repulsion"]
+    VieleEins["viele Eins"]
+    Attraktion["Attraktion"]
+    EinesEins["das Eine Eins"]
+    Quantität["Quantität"]
     Seyn -->|"ist übergegangen in"| Nichts
     Nichts -->|"ist übergegangen in"| Seyn
     Seyn -->|"hat zu seiner Wahrheit"| Werden
@@ -62,6 +76,32 @@ flowchart TD
     Bestimmung -->|"hat zum Moment"| Sollen
     Sollen -->|"hebt sich auf in"| Unendliches
     Schranke -->|"hebt sich auf in"| Unendliches
+    Unendliches -->|"gegen sein Anderes gesetzt ist"| SchlechtUnendliches
+    Endliches -->|"gegen sein Anderes gesetzt ist"| SchlechtUnendliches
+    Endliches -->|"geht über als"| Wechselbestimmung
+    SchlechtUnendliches -->|"geht über als"| Wechselbestimmung
+    Wechselbestimmung -->|"tritt auf als"| UnendlicherProgreß
+    UnendlicherProgreß -->|"hebt sich auf in"| WahrhaftUnendliches
+    Endliches -->|"hebt sich auf in"| WahrhaftUnendliches
+    SchlechtUnendliches -->|"hebt sich auf in"| WahrhaftUnendliches
+    WahrhaftUnendliches -->|"hat zur Bestimmtheit"| Idealität
+    WahrhaftUnendliches -->|"geht über in"| Fürsichseyn
+    Idealität -->|"geht über in"| Fürsichseyn
+    Fürsichseyn -->|"hat zum Moment"| SeynFürEines
+    Fürsichseyn -->|"hebt sich auf in"| Eins
+    SeynFürEines -->|"hebt sich auf in"| Eins
+    Eins -->|"hat zur Bestimmtheit"| Leeres
+    Eins -->|"hat zu seiner negativen Beziehung auf sich"| Repulsion
+    Eins -->|"geht über in"| VieleEins
+    Leeres -->|"geht über in"| VieleEins
+    Repulsion -->|"geht über in"| VieleEins
+    Repulsion -->|"geht über in"| Attraktion
+    VieleEins -->|"geht über in"| Attraktion
+    Repulsion -->|"hat seine Einheit in"| EinesEins
+    Attraktion -->|"hat seine Einheit in"| EinesEins
+    EinesEins -->|"hebt sich auf in"| Quantität
+    Repulsion -->|"hebt sich auf in"| Quantität
+    Attraktion -->|"hebt sich auf in"| Quantität
 ```
 
 | Bestimmung | heute | English | Ort | Wortlaut |
@@ -87,6 +127,20 @@ flowchart TD
 | **Schranke** | Schranke | barrier | Zweites Kapitel, B. Die Endlichkeit, c. Die Endlichkeit, 2. Die Schranke und das Sollen | ist nicht nur Grenze als solche, sondern Schranke. |
 | **Sollen** | Sollen | the ought | Zweites Kapitel, B. Die Endlichkeit, c. Die Endlichkeit, 2. Die Schranke und das Sollen | Was seyn soll, ist und ist zugleich nicht. |
 | **das Unendliche** | das Unendliche | the infinite | Zweites Kapitel, B. Die Endlichkeit, c. Die Endlichkeit, 3. Übergang des Endlichen in das Unendliche | Diese Identität mit sich, die Negation der Negation, ist affirmatives Seyn, so das Andere des Endlichen, |
+| **das Schlecht-Unendliche** | das Schlecht-Unendliche | the bad infinite | Zweites Kapitel, C. Die Unendlichkeit, b. Wechselbestimmung des Endlichen und Unendlichen | Nur das Schlecht-Unendliche ist das Jenseits, weil es nur die Negation des als real gesetzten Endlichen ist, |
+| **Wechselbestimmung** | Wechselbestimmung | reciprocal determination | Zweites Kapitel, C. Die Unendlichkeit, b. Wechselbestimmung des Endlichen und Unendlichen | das Endliche ist endlich nur in der Beziehung auf das Sollen oder auf das Unendliche, und das Unendliche ist nur unendlich in Beziehung auf das Endliche. |
+| **der Progreß ins Unendliche** | der Progress ins Unendliche | the progress to infinity | Zweites Kapitel, C. Die Unendlichkeit, b. Wechselbestimmung des Endlichen und Unendlichen | Dieser Progreß ist daher der Widerspruch, der nicht aufgelöst ist, sondern immer nur als vorhanden ausgesprochen wird. |
+| **das wahrhafte Unendliche** | das wahrhafte Unendliche | the true infinite | Zweites Kapitel, C. Die Unendlichkeit, c. Die affirmative Unendlichkeit | wird deren Bild der Kreis, die sich erreicht habende Linie, die geschlossen und ganz gegenwärtig ist, ohne Anfangspunkt und Ende. |
+| **Idealität** | Idealität | ideality | Zweites Kapitel, C. Die Unendlichkeit, c. Die affirmative Unendlichkeit | ist das Endliche, wie es im wahrhaften Unendlichen ist,—als eine Bestimmung, Inhalt, der unterschieden, aber nicht selbstständig seyend, sondern als Moment ist. |
+| **Fürsichseyn** | Fürsichsein | being-for-itself | Drittes Kapitel. Das Fürsichseyn | Im Fürsichseyn ist das qualitative Seyn vollendet; es ist das unendliche Seyn. |
+| **Seyn-für-Eines** | Sein-für-Eines | being-for-one | Drittes Kapitel, A. Das Fürsichseyn als solches, b. Seyn-für-eines | Dieß Moment drückt aus, wie das Endliche in seiner Einheit mit dem Unendlichen oder als Ideelles ist. |
+| **Eins** | Eins | the one | Drittes Kapitel, B. Eins und Vieles | Das Eins ist die einfache Beziehung des Fürsichseyns auf sich selbst, |
+| **das Leere** | das Leere | the void | Drittes Kapitel, B. Eins und Vieles, a. Das Eins an ihm selbst | So dieß Nichts gesetzt, als in Einem ist das Nichts als Leeres. |
+| **Repulsion** | Repulsion | repulsion | Drittes Kapitel, C. Repulsion und Attraktion, b. Das Eine Eins der Attraktion | Die Repulsion ist die Selbstzersplitterung des Eins zunächst in Viele, |
+| **viele Eins** | viele Eins | the many ones | Drittes Kapitel, B. Eins und Vieles, c. Viele Eins. Repulsion | Die Vielheit der Eins ist die Unendlichkeit, als unbefangen sich hervorbringender Widerspruch. |
+| **Attraktion** | Attraktion | attraction | Drittes Kapitel, C. Repulsion und Attraktion, a. Ausschließen des Eins | Dieß sich in-Ein-Eines-setzen der vielen Eins ist die Attraktion. |
+| **das Eine Eins** | das Eine Eins | the one one | Drittes Kapitel, C. Repulsion und Attraktion, b. Das Eine Eins der Attraktion | Das Eine Eins aber ist die realisirte, an dem Eins gesetzte Idealität; |
+| **Quantität** | Quantität | quantity | Drittes Kapitel. Das Fürsichseyn | die Qualität, die sich im Fürsichseyn auf ihre Spitze trieb, in Quantität übergeht. |
 
 | Nr. | Beziehung | Wortlaut | Ort | Funktion |
 |---|---|---|---|---|
@@ -113,3 +167,17 @@ flowchart TD
 | 21 | das Endliche und Grenze haben zum Moment Schranke | jene ist in dieser Beziehung Sollen, diese ist Schranke. | Zweites Kapitel, B. Die Endlichkeit, c. Die Endlichkeit, 2. Die Schranke und das Sollen | `die_grenze_des_endlichen_ist_schranke` |
 | 22 | das Endliche und Bestimmung haben zum Moment Sollen | Beide sind so Momente des Endlichen, somit beide selbst endlich, sowohl das Sollen, als die Schranke. | Zweites Kapitel, B. Die Endlichkeit, c. Die Endlichkeit, 2. Die Schranke und das Sollen | `die_bestimmung_des_endlichen_ist_sollen` |
 | 23 | Sollen und Schranke heben sich auf in das Unendliche | jenes Andere ist das Unendliche. | Zweites Kapitel, B. Die Endlichkeit, c. Die Endlichkeit, 3. Übergang des Endlichen in das Unendliche | `sollen_und_schranke_gehen_über_sich_hinaus_in_das_unendliche` |
+| 24 | das Unendliche und das Endliche in qualitativer Beziehung zueinander gesetzt sind das Schlecht-Unendliche | So das Unendliche gegen das Endliche in qualitativer Beziehung von Anderen zu einander gesetzt, ist es das Schlecht-Unendliche, das Unendliche des Verstandes zu nennen, | Zweites Kapitel, C. Die Unendlichkeit, b. Wechselbestimmung des Endlichen und Unendlichen | `das_unendliche_gegen_das_endliche_gesetzt_ist_das_schlecht_unendliche` |
+| 25 | das Endliche und das Schlecht-Unendliche gehen ineinander über als Wechselbestimmung | Es ist die Wechselbestimmung des Endlichen und Unendlichen vorhanden; | Zweites Kapitel, C. Die Unendlichkeit, b. Wechselbestimmung des Endlichen und Unendlichen | `endliches_und_schlecht_unendliches_bestimmen_sich_wechselseitig` |
+| 26 | Wechselbestimmung tritt auf als der Progreß ins Unendliche | Diese sich selbst und seine Negation negirende Wechselbestimmung ist es, welche als der Progreß ins Unendliche auftritt, | Zweites Kapitel, C. Die Unendlichkeit, b. Wechselbestimmung des Endlichen und Unendlichen | `die_wechselbestimmung_tritt_als_der_progreß_ins_unendliche_auf` |
+| 27 | der Progreß ins Unendliche und das Endliche und das Schlecht-Unendliche heben sich auf in das wahrhafte Unendliche | und diesen Unterschied seiner von sich selbst zur Affirmation seiner aufzuheben und durch diese Vermittelung als wahrhaft Unendliches zu seyn. | Zweites Kapitel, C. Die Unendlichkeit, c. Die affirmative Unendlichkeit | `endliches_und_schlecht_unendliches_als_momente_eines_processes_sind_das_wahrhafte_unendliche` |
+| 28 | das wahrhafte Unendliche hat zur Bestimmtheit Idealität | Die Idealität kann die Qualität der Unendlichkeit genannt werden; | Zweites Kapitel, C. Die Unendlichkeit, Der Übergang | `die_qualität_der_unendlichkeit_ist_die_idealität` |
+| 29 | das wahrhafte Unendliche und Idealität gehen über in Fürsichseyn | ist sie das Daseyn, welches Fürsichseyn genannt wird. | Zweites Kapitel, C. Die Unendlichkeit, Der Übergang | `die_sich_auf_sich_beziehende_negation_ist_das_fürsichseyn` |
+| 30 | Fürsichseyn hat zum Moment Seyn-für-Eines | das Moment des Daseyns ist im Fürsichseyn als Seyn-für-Eines vorhanden. | Drittes Kapitel, A. Das Fürsichseyn als solches, a. Daseyn und Fürsichseyn | `das_moment_des_daseyns_im_fürsichseyn_ist_seyn_für_eines` |
+| 31 | Fürsichseyn und Seyn-für-Eines heben sich auf in Eins | die ganz abstrakte Grenze seiner selbst,—das Eins. | Drittes Kapitel, A. Das Fürsichseyn als solches, c. Eins | `die_momente_des_fürsichseyns_sinken_zusammen_in_das_eins` |
+| 32 | Eins hat zur Bestimmtheit das Leere | Das Leere ist so die Qualität des Eins in seiner Unmittelbarkeit. | Drittes Kapitel, B. Eins und Vieles, a. Das Eins an ihm selbst | `die_qualität_des_eins_in_seiner_unmittelbarkeit_ist_das_leere` |
+| 33 | Eins hat zu seiner negativen Beziehung auf sich Repulsion | Die negative Beziehung des Eins auf sich ist Repulsion. | Drittes Kapitel, B. Eins und Vieles, c. Viele Eins. Repulsion | `die_negative_beziehung_des_eins_auf_sich_ist_repulsion` |
+| 34 | Eins und das Leere und Repulsion gehen über in viele Eins | Das Eins ist somit Werden zu vielen Eins. | Drittes Kapitel, B. Eins und Vieles, c. Viele Eins. Repulsion | `das_eins_ist_werden_zu_vielen_eins` |
+| 35 | Repulsion und viele Eins gehen über in Attraktion | Die Repulsion geht in Attraktion über, die vielen Eins in Ein Eins. | Drittes Kapitel, C. Repulsion und Attraktion, b. Das Eine Eins der Attraktion | `die_repulsion_geht_in_attraktion_über` |
+| 36 | Repulsion und Attraktion haben ihre Einheit in das Eine Eins | Es ist so in ihm Einheit der Repulsion und Attraktion überhaupt. | Drittes Kapitel, C. Repulsion und Attraktion, b. Das Eine Eins der Attraktion | `repulsion_und_attraktion_haben_ihre_einheit_im_einen_eins` |
+| 37 | das Eine Eins und Repulsion und Attraktion heben sich auf in Quantität | Seyn nach der Bestimmung, die es nunmehr erhalten, ist die Quantität. | Drittes Kapitel, C. Repulsion und Attraktion, c. Die Beziehung der Repulsion und Attraktion | `repulsion_und_attraktion_sinken_zusammen_in_die_quantität` |
