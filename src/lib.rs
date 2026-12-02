@@ -19,9 +19,12 @@ pub mod existenz;
 pub mod fuersichseyn;
 pub mod grund;
 pub mod maass;
+pub mod objektivitaet;
 pub mod quantitaet;
+pub mod schluss;
 pub mod seyn;
 pub mod substanz;
+pub mod urtheil;
 pub mod verhaeltniss;
 pub mod wesen;
 pub mod wesenheiten;
@@ -281,6 +284,9 @@ pub fn bestimmungen() -> Vec<Eintrag> {
         wirklichkeit::BESTIMMUNGEN,
         substanz::BESTIMMUNGEN,
         begriff::BESTIMMUNGEN,
+        urtheil::BESTIMMUNGEN,
+        schluss::BESTIMMUNGEN,
+        objektivitaet::BESTIMMUNGEN,
     ]
     .concat()
 }
@@ -302,6 +308,9 @@ pub fn beziehungen() -> Vec<Beziehung> {
         wirklichkeit::BEZIEHUNGEN,
         substanz::BEZIEHUNGEN,
         begriff::BEZIEHUNGEN,
+        urtheil::BEZIEHUNGEN,
+        schluss::BEZIEHUNGEN,
+        objektivitaet::BEZIEHUNGEN,
     ]
     .concat()
 }

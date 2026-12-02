@@ -15,9 +15,12 @@ use logik::existenz::*;
 use logik::fuersichseyn::*;
 use logik::grund::*;
 use logik::maass::*;
+use logik::objektivitaet::*;
 use logik::quantitaet::*;
+use logik::schluss::*;
 use logik::seyn::*;
 use logik::substanz::*;
+use logik::urtheil::*;
 use logik::verhaeltniss::*;
 use logik::wesen::*;
 use logik::wesenheiten::*;
@@ -26,7 +29,7 @@ use logik::{Beziehung, Eintrag, bestimmungen, beziehungen, weg_zu};
 
 /// The derivation itself, as a chain of calls. It compiles only in this order: no notion can be
 /// used before the step that arrives at it. Returns the last notion reached.
-fn der_gang() -> Begriff {
+fn der_gang() -> Objektivität {
     let seyn = Seyn::anfang();
     let nichts = das_seyn_das_unbestimmte_unmittelbare_ist_in_der_that_nichts(seyn);
     let seyn = das_nichts_ist_dasselbe_was_das_reine_seyn_ist(nichts);
@@ -346,10 +349,44 @@ fn der_gang() -> Begriff {
             regreß,
         ));
 
-    die_nothwendigkeit_ist_zur_freiheit_erhoben_dieß_ist_der_begriff((
+    let begriff = die_nothwendigkeit_ist_zur_freiheit_erhoben_dieß_ist_der_begriff((
         wechselwirkung,
         substanz,
         absolute_nothwendigkeit,
+    ));
+    let allgemeines = der_begriff_ist_zuerst_reiner_begriff_oder_die_allgemeinheit(begriff);
+    let besonderes = das_allgemeine_bestimmt_sich_so_ist_es_selbst_das_besondere(allgemeines);
+    let einzelnes =
+        die_einzelnheit_ist_schon_durch_die_besonderheit_gesetzt((allgemeines, besonderes));
+
+    let urtheil = als_einzelnheit_ist_der_begriff_als_urtheil_gesetzt((begriff, einzelnes));
+    let urtheil_des_daseyns = das_erste_urtheil_ist_ein_urtheil_des_daseyns(urtheil);
+    let urtheil_der_reflexion =
+        das_urtheil_des_daseyns_ist_in_das_urtheil_der_reflexion_übergegangen(urtheil_des_daseyns);
+    let urtheil_der_nothwendigkeit =
+        der_an_und_für_sich_seyende_zusammenhang_ist_die_grundlage_des_urtheils_der_nothwendigkeit(
+            urtheil_der_reflexion,
+        );
+    let urtheil_des_begriffs =
+        das_urtheil_der_nothwendigkeit_hat_sich_zum_urtheil_des_begriffs_erhoben(
+            urtheil_der_nothwendigkeit,
+        );
+
+    let schluß = durch_die_erfüllung_der_kopula_ist_das_urtheil_zum_schlusse_geworden((
+        urtheil_des_begriffs,
+        begriff,
+    ));
+    let schluß_des_daseyns = der_schluß_wie_er_unmittelbar_ist_ist_der_schluß_des_daseyns(schluß);
+    let schluß_der_reflexion =
+        die_mitte_ist_gesetzt_als_die_totalität_der_bestimmungen(schluß_des_daseyns);
+    let schluß_der_nothwendigkeit =
+        der_schluß_der_reflexion_ist_in_den_schluß_der_nothwendigkeit_übergegangen(
+            schluß_der_reflexion,
+        );
+
+    der_begriff_hat_eine_realität_gewonnen_welche_objektivität_ist((
+        schluß_der_nothwendigkeit,
+        begriff,
     ))
 }
 
