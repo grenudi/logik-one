@@ -2,11 +2,11 @@
 
 # Index
 
-- [Backlog](backlog.md): 6
+- [Backlog](backlog.md): 7
 - [Decisions](decisions.md): 1
 - [Hardware](hardware.md): 0
-- [Research](research.md): 4
-- [Session Log](session_log.md): 6
+- [Research](research.md): 5
+- [Session Log](session_log.md): 7
 - [Sources](sources.md): 0
 - [Subjects](subjects.md): 5
 - [Summaries](summaries.md): 0

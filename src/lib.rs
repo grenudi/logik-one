@@ -18,6 +18,7 @@ pub mod erscheinung;
 pub mod existenz;
 pub mod fuersichseyn;
 pub mod grund;
+pub mod idee;
 pub mod maass;
 pub mod objektivitaet;
 pub mod quantitaet;
@@ -119,6 +120,8 @@ pub enum Art {
     ErlischtIn,
     /// "die Nothwendigkeit zur Freiheit erhoben ist": is raised to.
     ErhobenZu,
+    /// "daß die Idee sich selbst frei entläßt": freely releases itself as.
+    EntlässtSichIn,
 }
 
 impl Art {
@@ -190,6 +193,8 @@ impl Art {
             (Art::ErlischtIn, true) => "erlöschen in",
             (Art::ErhobenZu, false) => "ist erhoben zu",
             (Art::ErhobenZu, true) => "sind erhoben zu",
+            (Art::EntlässtSichIn, false) => "entläßt sich frei als",
+            (Art::EntlässtSichIn, true) => "entlassen sich frei als",
         }
     }
 }
@@ -287,6 +292,7 @@ pub fn bestimmungen() -> Vec<Eintrag> {
         urtheil::BESTIMMUNGEN,
         schluss::BESTIMMUNGEN,
         objektivitaet::BESTIMMUNGEN,
+        idee::BESTIMMUNGEN,
     ]
     .concat()
 }
@@ -311,6 +317,7 @@ pub fn beziehungen() -> Vec<Beziehung> {
         urtheil::BEZIEHUNGEN,
         schluss::BEZIEHUNGEN,
         objektivitaet::BEZIEHUNGEN,
+        idee::BEZIEHUNGEN,
     ]
     .concat()
 }
