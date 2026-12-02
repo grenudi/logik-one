@@ -3,6 +3,7 @@
 //! The beginning: pure being, which is nothing; nothing, which is the same as being; and their
 //! truth, becoming, with its two directions.
 
+use crate::idee::{AbsoluteIdee, Methode};
 use crate::{bestimmungen, gang};
 
 bestimmungen! {
@@ -73,4 +74,9 @@ gang! {
     MomentVon ["Erstes Kapitel, C. Werden, 2. Momente des Werdens"]
     "Dieß Entstehen ist die andere Richtung; Nichts geht in Seyn über,"
     fn das_werden_vom_nichts_anfangend_ist_entstehen(Werden) -> Entstehen;
+
+    /// The end winds back into the beginning: pure being, now as fulfilled being, the concept that comprehends itself.
+    GehtZurückIn ["Zweiter Theil, Dritter Abschnitt, Drittes Kapitel. Die absolute Idee"]
+    "So ist denn auch die Logik in der absoluten Idee zu dieser einfachen Einheit zurückgegangen, welche ihr Anfang ist;"
+    fn die_logik_ist_in_der_absoluten_idee_zu_ihrem_anfang_zurückgegangen((AbsoluteIdee, Methode)) -> Seyn;
 }

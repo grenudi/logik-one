@@ -81,10 +81,10 @@ Rank
 ### The doctrine of the Concept
 
 Status
-: open
+: done
 
 Note
-: The second volume's text needs its own reader (Latin-1) and has transcription slips.
+: Done 2026-12-03 at the level of the main notions: Begriff, Urtheil, Schluß, Objektivität, Idee, to the return into Seyn - 33 notions. Only the chapter Der Begriff was read whole; the rest at the opening and close of each part. What is left is in urtheil-und-schluss-formen and begriff-zeile-fuer-zeile.
 
 About
 : lehre-vom-begriff
@@ -141,3 +141,19 @@ Opened
 
 Proof
 : cargo test passes with each form a notion with its wording and each step between forms a relation
+
+
+<a id="begriff-zeile-fuer-zeile"></a>
+### Read Objektivität and Idee line by line and add what the first pass left as names: definition, division, theorem, the moments of the method
+
+Status
+: open
+
+About
+: lehre-vom-begriff
+
+Opened
+: 2026-12-02
+
+Proof
+: cargo test passes with these as notions with their wordings; the module comments no longer say read at the opening and close

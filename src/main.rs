@@ -14,6 +14,7 @@ use logik::erscheinung::*;
 use logik::existenz::*;
 use logik::fuersichseyn::*;
 use logik::grund::*;
+use logik::idee::*;
 use logik::maass::*;
 use logik::objektivitaet::*;
 use logik::quantitaet::*;
@@ -29,7 +30,7 @@ use logik::{Beziehung, Eintrag, bestimmungen, beziehungen, weg_zu};
 
 /// The derivation itself, as a chain of calls. It compiles only in this order: no notion can be
 /// used before the step that arrives at it. Returns the last notion reached.
-fn der_gang() -> Objektivität {
+fn der_gang() -> Seyn {
     let seyn = Seyn::anfang();
     let nichts = das_seyn_das_unbestimmte_unmittelbare_ist_in_der_that_nichts(seyn);
     let seyn = das_nichts_ist_dasselbe_was_das_reine_seyn_ist(nichts);
@@ -384,10 +385,46 @@ fn der_gang() -> Objektivität {
             schluß_der_reflexion,
         );
 
-    der_begriff_hat_eine_realität_gewonnen_welche_objektivität_ist((
+    let objektivität = der_begriff_hat_eine_realität_gewonnen_welche_objektivität_ist((
         schluß_der_nothwendigkeit,
         begriff,
-    ))
+    ));
+    let mechanismus = die_objektivität_in_ihrer_unmittelbarkeit_ist_der_mechanismus(objektivität);
+    let mechanischer_proceß =
+        der_widerspruch_der_gleichgültigen_objekte_ist_der_mechanische_proceß(mechanismus);
+    let centrum = das_objektive_einsseyn_der_objekte_ist_das_centrum(mechanischer_proceß);
+    let gesetz_des_mechanismus =
+        die_ordnung_ist_in_die_immanente_bestimmung_übergegangen_das_gesetz(centrum);
+    let chemismus =
+        der_freie_mechanismus_bestimmt_sich_zum_chemismus((centrum, gesetz_des_mechanismus));
+    let zweck = der_von_der_äußerlichkeit_befreite_begriff_ist_der_zweck(chemismus);
+    let mittel = der_zweck_bedarf_eines_mittels_weil_er_endlich_ist(zweck);
+    let ausgeführter_zweck =
+        der_zweck_ist_in_dem_mittel_erreicht_und_das_mittel_im_erfüllten_zwecke_erhalten((
+            zweck, mittel,
+        ));
+
+    let idee = so_ist_der_begriff_nun_die_idee((ausgeführter_zweck, begriff, objektivität));
+    let leben = die_idee_ist_erstlich_das_leben(idee);
+    let individuum = das_leben_hat_die_einzelnheit_zur_form_seiner_existenz(leben);
+    let lebens_proceß =
+        der_proceß_des_lebens_geht_in_die_beziehung_zur_vorausgesetzten_objektivität_über(
+            individuum,
+        );
+    let gattung = das_lebendige_hat_sich_als_gattung_gesetzt(lebens_proceß);
+    let erkennen = der_tod_dieses_lebens_ist_das_hervorgehen_des_geistes(gattung);
+    let analytisches = das_erkennen_als_auffassen_eines_gegebenen_ist_das_analytische(erkennen);
+    let synthetisches = das_analytische_erkennen_geht_über_zur_vermittelung(analytisches);
+    let praktische_idee =
+        die_idee_als_an_und_für_sich_bestimmter_begriff_ist_die_praktische_idee(synthetisches);
+    let absolute_idee = die_absolute_idee_ist_die_identität_der_theoretischen_und_der_praktischen(
+        (synthetisches, praktische_idee),
+    );
+    let methode = das_allgemeine_der_form_der_absoluten_idee_ist_die_methode(absolute_idee);
+    let _natur = die_idee_entläßt_sich_selbst_frei_als_natur((absolute_idee, methode));
+
+    // the end winds back into the beginning
+    die_logik_ist_in_der_absoluten_idee_zu_ihrem_anfang_zurückgegangen((absolute_idee, methode))
 }
 
 fn name_von(typ: &str, alle: &[Eintrag]) -> &'static str {

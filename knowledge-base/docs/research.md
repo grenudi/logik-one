@@ -114,3 +114,40 @@ Found
 
 About
 : lehre-vom-wesen
+
+
+<a id="was-der-begriff-zu-den-notionen-von-one-sagt"></a>
+### was-der-begriff-zu-den-notionen-von-one-sagt
+
+Date
+: 2026-12-02
+
+Brief
+: The Logic puts time at its own end, in nature; and Hegel rejects holding the concept by a calculus
+
+Question
+: What does the doctrine of the Concept say to the notions of one, to the author's doubt about time, and to writing the Logic as code?
+
+Found
+: Read 2026-12-03 in the German text of the second part (text/wissenschaft-der-logik-zweiter-teil-pg6834.txt): the chapter Der Begriff whole; Urtheil, Schluß, Objektivität and Idee at the opening and close of each part. What it says to the notions of one and to the author's questions, each with his wording:
+
+1. On writing the Logic as a calculus - against this very repository. "Es ist vergeblich, ihn durch Raumfiguren und algebraische Zeichen zum Behufe des äußerlichen Auges und eine begrifflosen, mechanischen Behandlungsweise, eines Calculs, festhalten zu wollen." Numbers and spatial relations are "das letzte und schlechteste Medium"; man has language, "das der Vernunft eigenthümliche Bezeichnungsmittel". Of teaching logic mechanically by a calculus: "wohl das Schlimmste, was von einer Erfindung über die Darstellung der logischen Wissenschaft gesagt werden kann." So by his own word this code is not the concept; it is bookkeeping of what he says follows from what, and it keeps his language as the names.
+
+2. Time. The Logic says where time begins: at its own end. The Idea "sich selbst frei entläßt" as nature, "die absolut für sich selbst ohne Subjektivität seyende Äußerlichkeit des Raums und der Zeit". Within it, essence is "zeitlos vergangene" being and the method "kann aber in einer zeitlichen Entwickelung es nicht anticipiren". So the author's doubt is answered by the text itself: ageing of records, drift, staleness are not in the Logic and by its own account belong to what comes after it (nature, spirit). Build-up that turns into a change of kind is in it (Measure); a clock is not.
+
+3. Universal, particular, individual. The universal is not what several have in common - that is "die niedrigste Vorstellung" of it; it "bleibt ... darin, was es ist" in its determination. The genus is "unverändert in ihren Arten". Abstraction climbs to "die immer inhaltsloser werdende Oberfläche"; the individual is "die Tiefe, in der der Begriff sich selbst erfaßt". A "this" of mere existence "ist ... nur Dieses, insofern es monstrirt wird" - pointed at from outside.
+
+4. Judging a thing. The judgment of the concept measures a thing against what it ought to be ("gut, schlecht, wahr schön, richtig"), and its ground is how the thing is made: "das Haus so und so beschaffen ist gut". Every actual thing is "in sich gebrochen ... in ihr Sollen und ihr Seyn".
+
+5. Mechanism - also of the mind. "welche Beziehung zwischen den Verbunden Statt findet, diese Beziehung ihnen eine fremde ist"; "nichts weiter als Zusammensetzung, Vermischung, Haufen"; "ein mechanisches Gedächtniß, die Gewohnheit". A uniformity is "wohl eine Regel, aber nicht Gesetz".
+
+6. Chemism. "ein chemisches Objekt nicht aus ihm selbst begreiflich, und das Seyn des Einen ist das Seyn des Andern."
+
+7. Purpose and means. While a purpose only shapes an object from outside, "käme nur ein zweckmäßiges Mittel heraus" and so on without end; its truth is that the purpose is reached in the means and the means kept in the fulfilled purpose.
+
+8. Knowing. Analytic cognition "ist nur das Auffassen dessen, was ist" and holds itself back so the given can show itself; synthetic cognition grasps "die Mannigfaltigkeit von Bestimmungen in ihrer Einheit" and aims at necessity, but its matter stays given, so the concept "nicht sich selbst erkennt" in it.
+
+9. Method. The beginning is "ein Aufgenommenes, Vorgefundenes"; going forward and grounding backward "in einander fällt und dasselbe ist"; the science is "ein Kreis von Kreisen". An overview given in advance is "mehr nicht als ein Bild der Vorstellung"; truth is "nur im ausgebreiteten Verlauf und im Ende".
+
+About
+: lehre-vom-begriff

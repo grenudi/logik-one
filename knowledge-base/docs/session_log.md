@@ -115,3 +115,21 @@ Considered
 
 About
 : lehre-vom-begriff
+
+---
+
+
+<a id="2026-12-03-objektivitaet-und-idee"></a>
+### Objectivity and the Idea; the circle closed
+
+Entry date
+: 2026-12-02
+
+Done
+: Wrote src/objektivitaet.rs (Mechanismus, Centrum, Gesetz, Chemismus, Zweck, Mittel: 9 notions) and src/idee.rs (Leben, Gattung, Erkennen analytic and synthetic, praktische Idee, absolute Idee, Methode, Natur: 12 notions); a last step in src/seyn.rs, by which the Logic goes back in the absolute Idea to Seyn, so der_gang now returns Seyn. One kind of relation added (entläßt sich frei als). 170 notions, 176 relations; every wording found in the text. These two sections were read at the opening and close of each part, not line by line.
+
+Considered
+: Natur is written as a notion though the Logic only names it as where it ends; it is what the last step arrives at.
+
+About
+: lehre-vom-begriff
