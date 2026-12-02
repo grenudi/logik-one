@@ -14,9 +14,10 @@ let werden = die_wahrheit_des_seyns_und_des_nichts_ist_das_werden((seyn, nichts)
 
 ## How far it is
 
-The whole objective logic: the doctrine of Being (Quality, Quantity, Measure) and the doctrine of Essence
-(Reflexion, Erscheinung, Wirklichkeit), from *Seyn* to the step into the *Begriff* - 137 notions, 142
-relations (the main text of the first part, without the Anmerkungen). The whole of
+The whole objective logic - the doctrine of Being (Quality, Quantity, Measure) and the doctrine of Essence
+(Reflexion, Erscheinung, Wirklichkeit) - and the first section of the doctrine of the Concept (Begriff,
+Urtheil, Schluß), from *Seyn* to the step into *Objektivität*: 150 notions, 155 relations (the main text,
+without the Anmerkungen; of judgment and syllogism the kinds, not yet each of their forms). The whole of
 it as one page, diagram and tables: [GANG.md](GANG.md). The rest of the work is on the backlog
 (`tad q next`).
 

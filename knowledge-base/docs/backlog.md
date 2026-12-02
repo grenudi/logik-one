@@ -125,3 +125,19 @@ Proof
 
 Rank
 : 5
+
+
+<a id="urtheil-und-schluss-formen"></a>
+### The twelve forms of judgment and nine of syllogism as notions, read line by line
+
+Status
+: open
+
+About
+: lehre-vom-begriff
+
+Opened
+: 2026-12-02
+
+Proof
+: cargo test passes with each form a notion with its wording and each step between forms a relation

@@ -97,3 +97,21 @@ Considered
 
 About
 : lehre-vom-wesen
+
+---
+
+
+<a id="2026-12-03-begriff-subjektivitaet"></a>
+### The Concept, first section: Begriff, Urtheil, Schluß
+
+Entry date
+: 2026-12-02
+
+Done
+: The tests now read both parts of the text (the second is ISO-8859-1; its emphasis underscores are left out). Read Zweiter Theil, Erster Abschnitt and wrote it down: src/begriff.rs (Allgemeines, Besonderes, Einzelnes), src/urtheil.rs (judgment and its four kinds), src/schluss.rs (syllogism and its three kinds), src/objektivitaet.rs (Objektivität only). der_gang returns Objektivität. 150 notions, 155 relations; every wording found in the text. The chapter on the concept was read whole; judgment and syllogism were read at the opening and close of each form, and their twelve and nine forms are named in the module comments, not yet notions.
+
+Considered
+: Hegel says in these chapters that the concept cannot be held fast by algebraic signs or a calculus, and calls teaching logic mechanically by a calculus the worst that can be said of such an invention. The module comment of src/begriff.rs says so and says what this code is instead: bookkeeping of what he says follows from what.
+
+About
+: lehre-vom-begriff

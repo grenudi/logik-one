@@ -1,6 +1,6 @@
 # Der Gang
 
-*Printed by `cargo run -- seite` from the Rust source; not written by hand. 137 notions, 142 relations, from Seyn on.*
+*Printed by `cargo run -- seite` from the Rust source; not written by hand. 150 notions, 155 relations, from Seyn on.*
 
 ```mermaid
 flowchart TD
@@ -141,6 +141,19 @@ flowchart TD
     Gegenwirkung["Gegenwirkung"]
     Wechselwirkung["Wechselwirkung"]
     Begriff["Begriff"]
+    Allgemeines["das Allgemeine"]
+    Besonderes["das Besondere"]
+    Einzelnes["das Einzelne"]
+    Urtheil["Urtheil"]
+    UrtheilDesDaseyns["Urtheil des Daseyns"]
+    UrtheilDerReflexion["Urtheil der Reflexion"]
+    UrtheilDerNothwendigkeit["Urtheil der Nothwendigkeit"]
+    UrtheilDesBegriffs["Urtheil des Begriffs"]
+    Schluß["Schluß"]
+    SchlußDesDaseyns["Schluß des Daseyns"]
+    SchlußDerReflexion["Schluß der Reflexion"]
+    SchlußDerNothwendigkeit["Schluß der Nothwendigkeit"]
+    Objektivität["Objektivität"]
     Seyn -->|"ist übergegangen in"| Nichts
     Nichts -->|"ist übergegangen in"| Seyn
     Seyn -->|"hat zu seiner Wahrheit"| Werden
@@ -400,6 +413,23 @@ flowchart TD
     Wechselwirkung -->|"ist erhoben zu"| Begriff
     Substanz -->|"ist erhoben zu"| Begriff
     AbsoluteNothwendigkeit -->|"ist erhoben zu"| Begriff
+    Begriff -->|"ist zunächst"| Allgemeines
+    Allgemeines -->|"ist bestimmt zu"| Besonderes
+    Allgemeines -->|"ist aufgehoben in"| Einzelnes
+    Besonderes -->|"ist aufgehoben in"| Einzelnes
+    Begriff -->|"ist gesetzt als"| Urtheil
+    Einzelnes -->|"ist gesetzt als"| Urtheil
+    Urtheil -->|"ist zunächst"| UrtheilDesDaseyns
+    UrtheilDesDaseyns -->|"ist übergegangen in"| UrtheilDerReflexion
+    UrtheilDerReflexion -->|"geht über in"| UrtheilDerNothwendigkeit
+    UrtheilDerNothwendigkeit -->|"ist erhoben zu"| UrtheilDesBegriffs
+    UrtheilDesBegriffs -->|"ist übergegangen in"| Schluß
+    Begriff -->|"ist übergegangen in"| Schluß
+    Schluß -->|"ist zunächst"| SchlußDesDaseyns
+    SchlußDesDaseyns -->|"ist gesetzt als"| SchlußDerReflexion
+    SchlußDerReflexion -->|"ist übergegangen in"| SchlußDerNothwendigkeit
+    SchlußDerNothwendigkeit -->|"hebt sich auf in"| Objektivität
+    Begriff -->|"hebt sich auf in"| Objektivität
 ```
 
 | Bestimmung | heute | English | Ort | Wortlaut |
@@ -541,6 +571,19 @@ flowchart TD
 | **Gegenwirkung** | Gegenwirkung | reaction | Dritter Abschnitt, Drittes Kapitel, B. Das Kausalitäts-Verhältniß, c. Wirkung und Gegenwirkung | Zweitens geht die Gegenwirkung gegen die erste wirkende Ursache. |
 | **Wechselwirkung** | Wechselwirkung | reciprocity | Dritter Abschnitt, Drittes Kapitel, C. Die Wechselwirkung | Die Wechselwirkung ist daher nur die Kausalität selbst; |
 | **Begriff** | Begriff | the concept | Dritter Abschnitt, Drittes Kapitel, C. Die Wechselwirkung | Hierdurch ist die Kausalität zu ihrem absoluten Begriffe zurückgekehrt, und zugleich zum Begriffe selbst gekommen. |
+| **das Allgemeine** | das Allgemeine | the universal | Zweiter Theil, Erster Abschnitt, Erstes Kapitel, A. Der allgemeine Begriff | Das Allgemeine ist daher die freie Macht; |
+| **das Besondere** | das Besondere | the particular | Zweiter Theil, Erster Abschnitt, Erstes Kapitel, B. Der besondere Begriff | Das Besondere ist das Allgemeine selbst, aber es ist dessen Unterschied oder Beziehung auf ein Anderes, |
+| **das Einzelne** | das Einzelne | the individual | Zweiter Theil, Erster Abschnitt, Erstes Kapitel, C. Das Einzelne | Das Einzelne also ist als sich auf sich beziehende Negativität unmittelbare Identität des Negativen mit sich; |
+| **Urtheil** | Urteil | judgment | Zweiter Theil, Erster Abschnitt, Zweites Kapitel. Das Urtheil | Das Urtheil ist die am Begriffe selbst gesetzte Bestimmtheit desselben. |
+| **Urtheil des Daseyns** | Urteil des Daseins | the judgment of existence | Zweiter Theil, Erster Abschnitt, Zweites Kapitel, A. Das Urtheil des Daseyns | das auch das qualitative genannt werden kann, |
+| **Urtheil der Reflexion** | Urteil der Reflexion | the judgment of reflection | Zweiter Theil, Erster Abschnitt, Zweites Kapitel, B. Das Urtheil der Reflexion | Im Reflexions-Urtheil ist eigentlich erst ein bestimmter Inhalt, d. h. ein Inhalt überhaupt vorhanden; |
+| **Urtheil der Nothwendigkeit** | Urteil der Notwendigkeit | the judgment of necessity | Zweiter Theil, Erster Abschnitt, Zweites Kapitel, C. Das Urtheil der Nowthwendigkeit, a. Das kategorische Urtheil | Die Gattung theilt sich, oder stößt sich wesentlich in Arten ab; |
+| **Urtheil des Begriffs** | Urteil des Begriffs | the judgment of the concept | Zweiter Theil, Erster Abschnitt, Zweites Kapitel, D. Das Urtheil des Begriffs | --Solches Urtheil enthält daher erst eine wahrhafte Beurtheilung; |
+| **Schluß** | Schluss | the syllogism | Zweiter Theil, Erster Abschnitt, Drittes Kapitel. Der Schluß | Der Schluß ist somit der vollständig gesetzte Begriff; er ist daher das Vernünftige. |
+| **Schluß des Daseyns** | Schluss des Daseins | the syllogism of existence | Zweiter Theil, Erster Abschnitt, Drittes Kapitel, A. Der Schluß des Daseyns | Der erste Schluß ist daher der eigentlich formelle. |
+| **Schluß der Reflexion** | Schluss der Reflexion | the syllogism of reflection | Zweiter Theil, Erster Abschnitt, Drittes Kapitel, B. Der Schluß der Reflexion | indem die Mitte als die Totalität der Bestimmungen gesetzt ist; |
+| **Schluß der Nothwendigkeit** | Schluss der Notwendigkeit | the syllogism of necessity | Zweiter Theil, Erster Abschnitt, Drittes Kapitel, C. Der Schluß der Nothwendigkeit | die allgemeine Natur der Sache, die Gattung. |
+| **Objektivität** | Objektivität | objectivity | Zweiter Theil, Erster Abschnitt, Drittes Kapitel, C. Der Schluß der Nothwendigkeit, c. Der disjunktive Schluß | daher eine Sache, die an und für sich ist,--die Objektivität. |
 
 | Nr. | Beziehung | Wortlaut | Ort | Funktion |
 |---|---|---|---|---|
@@ -686,3 +729,16 @@ flowchart TD
 | 140 | Ursache und passive Substanz sind bestimmt zu Gegenwirkung | Hierdurch, daß die passive Substanz nun selbst in Ursache verkehrt ist, wird erstlich die Wirkung in ihr aufgehoben; darin besteht ihre Gegenwirkung überhaupt. | Dritter Abschnitt, Drittes Kapitel, B. Das Kausalitäts-Verhältniß, c. Wirkung und Gegenwirkung | `die_passive_substanz_ist_selbst_in_ursache_verkehrt` |
 | 141 | Ursache und Gegenwirkung und unendlicher Regreß von Ursachen zu Ursachen haben zu ihrer Wahrheit Wechselwirkung | wodurch das in der endlichen Kausalität in den schlecht-unendlichen Progreß auslaufende Wirken umgebogen, und zu einem in sich zurückkehrenden, einem unendlichen Wechselwirken wird. | Dritter Abschnitt, Drittes Kapitel, B. Das Kausalitäts-Verhältniß, c. Wirkung und Gegenwirkung | `das_ins_unendliche_auslaufende_wirken_wird_zum_in_sich_zurückkehrenden_wechselwirken` |
 | 142 | Wechselwirkung und Substanz und absolute Nothwendigkeit sind erhoben zu Begriff | Dieß ist der Begriff, das Reich der Subjektivität oder der Freiheit. | Dritter Abschnitt, Drittes Kapitel, C. Die Wechselwirkung | `die_nothwendigkeit_ist_zur_freiheit_erhoben_dieß_ist_der_begriff` |
+| 143 | Begriff ist zunächst das Allgemeine | Zuerst ist er reiner Begriff, oder die Bestimmung der Allgemeinheit. | Zweiter Theil, Erster Abschnitt, Erstes Kapitel. Der Begriff | `der_begriff_ist_zuerst_reiner_begriff_oder_die_allgemeinheit` |
+| 144 | das Allgemeine ist bestimmt zu das Besondere | bestimmt sich, so ist es selbst das Besondere; | Zweiter Theil, Erster Abschnitt, Erstes Kapitel, B. Der besondere Begriff | `das_allgemeine_bestimmt_sich_so_ist_es_selbst_das_besondere` |
+| 145 | das Allgemeine und das Besondere sind aufgehoben in das Einzelne | Die Einzelnheit ist, wie sich ergeben, schon durch die Besonderheit gesetzt; | Zweiter Theil, Erster Abschnitt, Erstes Kapitel, C. Das Einzelne | `die_einzelnheit_ist_schon_durch_die_besonderheit_gesetzt` |
+| 146 | Begriff und das Einzelne sind gesetzt als Urtheil | oder als Einzelnheit ist er als Urtheil gesetzt. | Zweiter Theil, Erster Abschnitt, Erstes Kapitel, C. Das Einzelne | `als_einzelnheit_ist_der_begriff_als_urtheil_gesetzt` |
+| 147 | Urtheil ist zunächst Urtheil des Daseyns | Diese Unmittelbarkeit macht das erste Urtheil zu einem Urtheile des Daseyns, | Zweiter Theil, Erster Abschnitt, Zweites Kapitel, A. Das Urtheil des Daseyns | `das_erste_urtheil_ist_ein_urtheil_des_daseyns` |
+| 148 | Urtheil des Daseyns ist übergegangen in Urtheil der Reflexion | Das Urtheil des Daseyns ist in das Urtheil der Reflexion übergegangen. | Zweiter Theil, Erster Abschnitt, Zweites Kapitel, A. Das Urtheil des Daseyns, c. Unendliches Urtheil | `das_urtheil_des_daseyns_ist_in_das_urtheil_der_reflexion_übergegangen` |
+| 149 | Urtheil der Reflexion geht über in Urtheil der Nothwendigkeit | --Dieser an und für sich seyende Zusammenhang macht die Grundlage eines neuen Urtheils aus;--des Urtheils der Nothwendigkeit. | Zweiter Theil, Erster Abschnitt, Zweites Kapitel, B. Das Urtheil der Reflexion, c. Das universelle Urtheil | `der_an_und_für_sich_seyende_zusammenhang_ist_die_grundlage_des_urtheils_der_nothwendigkeit` |
+| 150 | Urtheil der Nothwendigkeit ist erhoben zu Urtheil des Begriffs | das bloße Urtheil der Nothwendigkeit hat sich damit zum Urtheil des Begriffs erhoben. | Zweiter Theil, Erster Abschnitt, Zweites Kapitel, C. Das Urtheil der Nowthwendigkeit, c. Das disjunktive Urtheil | `das_urtheil_der_nothwendigkeit_hat_sich_zum_urtheil_des_begriffs_erhoben` |
+| 151 | Urtheil des Begriffs und Begriff sind übergegangen in Schluß | Erfüllung der Kopula ist das Urtheil zum Schlusse geworden. | Zweiter Theil, Erster Abschnitt, Zweites Kapitel, D. Das Urtheil des Begriffs, c. Das apodiktische Urtheil | `durch_die_erfüllung_der_kopula_ist_das_urtheil_zum_schlusse_geworden` |
+| 152 | Schluß ist zunächst Schluß des Daseyns | 1. Der Schluß, wie er unmittelbar ist, hat zu seinen Momenten die Begriffsbestimmungen als unmittelbare. | Zweiter Theil, Erster Abschnitt, Drittes Kapitel, A. Der Schluß des Daseyns | `der_schluß_wie_er_unmittelbar_ist_ist_der_schluß_des_daseyns` |
+| 153 | Schluß des Daseyns ist gesetzt als Schluß der Reflexion | Nunmehr ist sie gesetzt als die Totalität der Bestimmungen; | Zweiter Theil, Erster Abschnitt, Drittes Kapitel, B. Der Schluß der Reflexion | `die_mitte_ist_gesetzt_als_die_totalität_der_bestimmungen` |
+| 154 | Schluß der Reflexion ist übergegangen in Schluß der Nothwendigkeit | der Reflexion in den Schluß der Nothwendigkeit übergegangen. | Zweiter Theil, Erster Abschnitt, Drittes Kapitel, B. Der Schluß der Reflexion, c. Der Schluß der Analogie | `der_schluß_der_reflexion_ist_in_den_schluß_der_nothwendigkeit_übergegangen` |
+| 155 | Schluß der Nothwendigkeit und Begriff heben sich auf in Objektivität | Damit ist der Begriff überhaupt realisirt worden; bestimmter hat er eine solche Realität gewonnen, welche Objektivität ist. | Zweiter Theil, Erster Abschnitt, Drittes Kapitel, C. Der Schluß der Nothwendigkeit, c. Der disjunktive Schluß | `der_begriff_hat_eine_realität_gewonnen_welche_objektivität_ist` |
