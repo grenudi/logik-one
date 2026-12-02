@@ -10,7 +10,7 @@
 //! at the opening and close of each part, not line by line.
 
 use crate::begriff::Begriff;
-use crate::schluss::SchlußDerNothwendigkeit;
+use crate::schluss::DisjunktiverSchluß;
 use crate::{bestimmungen, gang};
 
 bestimmungen! {
@@ -74,7 +74,7 @@ gang! {
     /// Categorical, hypothetical, disjunctive: the formalism of syllogising, and with it the subjectivity of the concept, has cancelled itself.
     HebtSichAufZu ["Zweiter Theil, Erster Abschnitt, Drittes Kapitel, C. Der Schluß der Nothwendigkeit, c. Der disjunktive Schluß"]
     "Damit ist der Begriff überhaupt realisirt worden; bestimmter hat er eine solche Realität gewonnen, welche Objektivität ist."
-    fn der_begriff_hat_eine_realität_gewonnen_welche_objektivität_ist((SchlußDerNothwendigkeit, Begriff)) -> Objektivität;
+    fn der_begriff_hat_eine_realität_gewonnen_welche_objektivität_ist((DisjunktiverSchluß, Begriff)) -> Objektivität;
 
     /// Its moments stand outside one another as objects, in independent indifference.
     IstZunächst ["Zweiter Theil, Zweiter Abschnitt. Die Objektivität"]

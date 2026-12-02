@@ -133,3 +133,18 @@ Considered
 
 About
 : lehre-vom-begriff
+
+---
+
+
+<a id="2026-12-03-formen-des-urtheils-und-schlusses"></a>
+### The forms of judgment and syllogism as notions
+
+Entry date
+: 2026-12-02
+
+Done
+: Rewrote src/urtheil.rs and src/schluss.rs: Subjekt, Prädikat, Kopula; the twelve forms of judgment and the nine of syllogism, each a notion with its wording, chained in the order of the text, each kind reached from the last form of the kind before. 194 notions, 200 relations; every wording found in the text. Read line by line: the general part of the judgment and the judgment of Daseyn to the negative judgment. The other forms were read at their opening and close.
+
+About
+: lehre-vom-begriff

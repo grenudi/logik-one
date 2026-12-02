@@ -361,34 +361,75 @@ fn der_gang() -> Seyn {
         die_einzelnheit_ist_schon_durch_die_besonderheit_gesetzt((allgemeines, besonderes));
 
     let urtheil = als_einzelnheit_ist_der_begriff_als_urtheil_gesetzt((begriff, einzelnes));
-    let urtheil_des_daseyns = das_erste_urtheil_ist_ein_urtheil_des_daseyns(urtheil);
+    let subjekt = das_urtheil_enthält_die_beiden_selbstständigen_subjekt_und_prädikat(urtheil);
+    let prädikat = was_das_subjekt_ist_drückt_erst_das_prädikat_aus((urtheil, subjekt));
+    let kopula = die_kopula_drückt_aus_daß_das_subjekt_das_prädikat_ist((subjekt, prädikat));
+
+    let urtheil_des_daseyns = das_erste_urtheil_ist_ein_urtheil_des_daseyns((urtheil, kopula));
+    let positives =
+        das_urtheil_das_noch_keine_negation_enthält_wird_das_positive_genannt(urtheil_des_daseyns);
+    let negatives = das_positive_urtheil_hat_seine_wahrheit_in_dem_negativen(positives);
+    let unendliches = der_ganze_umfang_des_prädikats_negirt_ist_das_unendliche_urtheil(negatives);
+
     let urtheil_der_reflexion =
-        das_urtheil_des_daseyns_ist_in_das_urtheil_der_reflexion_übergegangen(urtheil_des_daseyns);
+        das_urtheil_des_daseyns_ist_in_das_urtheil_der_reflexion_übergegangen(unendliches);
+    let singulares = das_unmittelbare_reflexions_urtheil_ist_das_singulare(urtheil_der_reflexion);
+    let partikulares = das_singuläre_urtheil_hat_seine_wahrheit_im_partikularen(singulares);
+    let universelles = das_partikulare_urtheil_ist_in_das_universelle_übergegangen(partikulares);
+
     let urtheil_der_nothwendigkeit =
         der_an_und_für_sich_seyende_zusammenhang_ist_die_grundlage_des_urtheils_der_nothwendigkeit(
-            urtheil_der_reflexion,
+            universelles,
         );
+    let kategorisches =
+        das_erste_urtheil_der_nothwendigkeit_ist_das_kategorische(urtheil_der_nothwendigkeit);
+    let hypothetisches =
+        das_kategorische_urtheil_ist_in_das_hypothetische_übergegangen(kategorisches);
+    let disjunktives = das_hypothetische_urtheil_ist_so_das_disjunktive(hypothetisches);
+
     let urtheil_des_begriffs =
-        das_urtheil_der_nothwendigkeit_hat_sich_zum_urtheil_des_begriffs_erhoben(
-            urtheil_der_nothwendigkeit,
-        );
+        das_urtheil_der_nothwendigkeit_hat_sich_zum_urtheil_des_begriffs_erhoben(disjunktives);
+    let assertorisches =
+        das_urtheil_des_begriffs_ist_zuerst_das_assertorische(urtheil_des_begriffs);
+    let problematisches = das_assertorische_urtheil_ist_wesentlich_problematisch(assertorisches);
+    let apodiktisches =
+        die_sache_mit_ihrer_beschaffenheit_gesetzt_ist_das_urtheil_apodiktisch(problematisches);
 
     let schluß = durch_die_erfüllung_der_kopula_ist_das_urtheil_zum_schlusse_geworden((
-        urtheil_des_begriffs,
+        apodiktisches,
         begriff,
     ));
     let schluß_des_daseyns = der_schluß_wie_er_unmittelbar_ist_ist_der_schluß_des_daseyns(schluß);
-    let schluß_der_reflexion =
-        die_mitte_ist_gesetzt_als_die_totalität_der_bestimmungen(schluß_des_daseyns);
-    let schluß_der_nothwendigkeit =
-        der_schluß_der_reflexion_ist_in_den_schluß_der_nothwendigkeit_übergegangen(
-            schluß_der_reflexion,
+    let erste_figur = e_b_a_ist_das_allgemeine_schema_des_bestimmten_schlusses(schluß_des_daseyns);
+    let zweite_figur = in_wahrheit_ist_das_einzelne_die_mitte(erste_figur);
+    let dritte_figur =
+        die_mitte_als_abstrakte_allgemeinheit_gesetzt_ist_eine_andere_form_des_schlusses(
+            zweite_figur,
         );
 
-    let objektivität = der_begriff_hat_eine_realität_gewonnen_welche_objektivität_ist((
-        schluß_der_nothwendigkeit,
-        begriff,
-    ));
+    let schluß_der_reflexion =
+        der_schluß_des_daseyns_ist_in_den_schluß_der_reflexion_übergegangen((
+            erste_figur,
+            zweite_figur,
+            dritte_figur,
+        ));
+    let allheit = der_erste_schluß_der_reflexion_ist_der_schluß_der_allheit(schluß_der_reflexion);
+    let induktion =
+        der_obersatz_ist_durch_die_einzelnheit_als_allheit_vermittelt_der_schluß_der_induktion(
+            allheit,
+        );
+    let analogie = die_wahrheit_des_schlusses_der_induktion_ist_der_schluß_der_analogie(induktion);
+
+    let schluß_der_nothwendigkeit =
+        der_schluß_der_reflexion_ist_in_den_schluß_der_nothwendigkeit_übergegangen(analogie);
+    let kategorischer =
+        der_schluß_der_nothwendigkeit_ist_zunächst_der_kategorische(schluß_der_nothwendigkeit);
+    let hypothetischer =
+        der_schluß_der_nothwendigkeit_hat_sich_zum_hypothetischen_bestimmt(kategorischer);
+    let disjunktiver = der_schluß_ist_in_dieser_bestimmung_der_disjunktive(hypothetischer);
+
+    let objektivität =
+        der_begriff_hat_eine_realität_gewonnen_welche_objektivität_ist((disjunktiver, begriff));
     let mechanismus = die_objektivität_in_ihrer_unmittelbarkeit_ist_der_mechanismus(objektivität);
     let mechanischer_proceß =
         der_widerspruch_der_gleichgültigen_objekte_ist_der_mechanische_proceß(mechanismus);
