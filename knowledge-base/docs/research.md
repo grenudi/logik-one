@@ -38,3 +38,40 @@ Found
 
 About
 : lehre-vom-seyn
+
+
+<a id="was-quantitaet-und-maass-zu-den-notionen-von-one-sagen"></a>
+### was-quantitaet-und-maass-zu-den-notionen-von-one-sagen
+
+Date
+: 2026-12-02
+
+Brief
+: Measure treats slow build-up turning into a change of what a thing is, and state; age of a record is still not found
+
+Question
+: What do Quantity and Measure say to the notions of one, and to the author's doubt about drift and build-up in records?
+
+Found
+: Read 2026-12-03 in the German main text (text/wissenschaft-der-logik-erster-teil-pg6729.txt), Zweiter Abschnitt Die Größe and Dritter Abschnitt Das Maaß, without the Anmerkungen. What it says to the notions of one, each with his wording:
+
+1. A size that does not matter and a size that does. Quantity is determinateness indifferent to being: "eine Grenze, die eben so sehr keine ist". Measure is the size that belongs to what a thing is: "Alles, was da ist, hat ein Maaß"; changed beyond it the thing perishes ("zu Grunde ginge").
+
+2. Slow build-up that nobody watches. This is in the Logic, in Measure: a change that seems only one of amount turns over into a change of quality ("eine als bloß quantitativ erscheinende Veränderung auch in eine qualitative umschlägt"), with the heap and the bald head as the old examples, and the purse: the outlays, each insignificant, add up "und die Summe das qualitativ Ganze ausmacht, so daß am Ende ... der Beutel leer ist". The quantum is "die Seite, an der ein Daseyn unverdächtig angegriffen und zu Grunde gerichtet wird". Gradualness explains nothing of it: "die Allmähligkeit betrifft bloß das Äußerliche der Veränderung"; the passage is "ein Sprung". So the author's doubt is partly answered: accumulation until a thing is no longer what it was is treated. What is still not found here: that a record or a memory has an age and goes stale against what it records - knowledge as such is not a subject of the doctrine of Being.
+
+3. State. A thing that stays the same through its changes of measure is the substrate ("eine und dieselbe Sache, welche als Grundlage in ihren Unterscheidungen und als perennirend gesetzt ist"), and the measures are reduced to its states: "Die Veränderung ist nur Änderung eines Zustandes und das Übergehende ist als darin dasselbe bleibend gesetzt." This is the first place where "state" is a notion of the derivation.
+
+4. A thing known only by its relations to others. The independent measure has its exponent "nur in der Vergleichung mit andern"; what it specifically is shows as "eine Reihe von specifischem Verhalten zu Andern" - a row of ratios, not one value. One ratio does not express it.
+
+5. The yardstick is a convention. A general measure is "nicht an sich, sondern durch Übereinkommen ein Allgemeines"; "Es ist daher thöricht, von einem natürlichen Maaßstab der Dinge zu sprechen."
+
+6. The same value in two forms. Extensive and intensive magnitude are "eine und dieselbe Bestimmtheit des Quantums": the amount inside it, or outside it. The degree is what it is only through the others on its scale.
+
+7. The endless "and so on" again, now in quantity: the progress is "nur der Ausdruck dieses Widerspruchs, nicht die Auflösung desselben"; its truth is the ratio, in which the quantum has its determinateness in another quantum.
+
+8. Method: "die Nothwendigkeit des doppelten Übergangs" - a totality is posited only when the one passes into the other and the other back; he calls this of great importance for the whole method.
+
+Also seen, on the edition of the transcription: at "Die Veränderung ist nach dieser Seite" the text carries the transcriber's note "['Seice' bei Henning/A.R.]", so it was made from or compared with Henning's edition (the Werke edition); which printing is still not established.
+
+About
+: lehre-vom-seyn

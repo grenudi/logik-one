@@ -1,6 +1,6 @@
 # Der Gang
 
-*Printed by `cargo run -- seite` from the Rust source; not written by hand. 35 notions, 37 relations, from Seyn on.*
+*Printed by `cargo run -- seite` from the Rust source; not written by hand. 70 notions, 74 relations, from Seyn on.*
 
 ```mermaid
 flowchart TD
@@ -39,6 +39,41 @@ flowchart TD
     Attraktion["Attraktion"]
     EinesEins["das Eine Eins"]
     Quantität["Quantität"]
+    Kontinuität["Kontinuität"]
+    Diskretion["Diskretion"]
+    KontinuirlicheGröße["kontinuirliche Größe"]
+    DiskreteGröße["diskrete Größe"]
+    Quantum["Quantum"]
+    Zahl["Zahl"]
+    Anzahl["Anzahl"]
+    Einheit["Einheit"]
+    ExtensiveGröße["extensive Größe"]
+    Grad["Grad"]
+    SchlechteQuantitativeUnendlichkeit["schlechte quantitative Unendlichkeit"]
+    QuantitativerUnendlicherProgreß["quantitativer unendlicher Progreß"]
+    QuantitativesVerhältniß["quantitatives Verhältniß"]
+    DirektesVerhältniß["direktes Verhältniß"]
+    Exponent["Exponent"]
+    UmgekehrtesVerhältniß["umgekehrtes Verhältniß"]
+    Potenzenverhältniß["Potenzenverhältniß"]
+    Maaß["Maaß"]
+    SpecifischesQuantum["specifisches Quantum"]
+    Regel["Regel"]
+    SpecificirendesMaaß["specificirendes Maaß"]
+    RealisirtesMaaß["realisirtes Maaß"]
+    FürsichseynImMaaße["Fürsichseyn im Maaße"]
+    RealesMaaß["reales Maaß"]
+    SelbstständigesMaaß["selbstständiges Maaß"]
+    ReiheVonMaaßverhältnissen["Reihe von Maaßverhältnissen"]
+    Wahlverwandtschaft["Wahlverwandtschaft"]
+    Knotenlinie["Knotenlinie"]
+    Sprung["Sprung"]
+    Maaßloses["das Maaßlose"]
+    Substrat["Substrat"]
+    Zustand["Zustand"]
+    AbsoluteIndifferenz["absolute Indifferenz"]
+    UmgekehrtesVerhältnißDerFaktoren["umgekehrtes Verhältniß der Faktoren"]
+    Wesen["Wesen"]
     Seyn -->|"ist übergegangen in"| Nichts
     Nichts -->|"ist übergegangen in"| Seyn
     Seyn -->|"hat zu seiner Wahrheit"| Werden
@@ -102,6 +137,76 @@ flowchart TD
     EinesEins -->|"hebt sich auf in"| Quantität
     Repulsion -->|"hebt sich auf in"| Quantität
     Attraktion -->|"hebt sich auf in"| Quantität
+    Quantität -->|"hat zum Moment"| Kontinuität
+    Attraktion -->|"hat zum Moment"| Kontinuität
+    Quantität -->|"hat zum Moment"| Diskretion
+    Repulsion -->|"hat zum Moment"| Diskretion
+    Kontinuität -->|"hat zum Moment"| Diskretion
+    Kontinuität -->|"hat seine Einheit in"| Quantität
+    Diskretion -->|"hat seine Einheit in"| Quantität
+    Quantität -->|"ist gesetzt als"| KontinuirlicheGröße
+    Kontinuität -->|"ist gesetzt als"| KontinuirlicheGröße
+    Quantität -->|"ist gesetzt als"| DiskreteGröße
+    Diskretion -->|"ist gesetzt als"| DiskreteGröße
+    Eins -->|"ist gesetzt als"| DiskreteGröße
+    KontinuirlicheGröße -->|"geht über in"| Quantum
+    DiskreteGröße -->|"geht über in"| Quantum
+    Quantum -->|"ist gesetzt als"| Zahl
+    Eins -->|"ist gesetzt als"| Zahl
+    Zahl -->|"hat zum Moment"| Anzahl
+    Diskretion -->|"hat zum Moment"| Anzahl
+    Zahl -->|"hat zum Moment"| Einheit
+    Kontinuität -->|"hat zum Moment"| Einheit
+    Zahl -->|"ist gesetzt als"| ExtensiveGröße
+    Anzahl -->|"ist gesetzt als"| ExtensiveGröße
+    ExtensiveGröße -->|"geht über in"| Grad
+    Grad -->|"geht über in"| ExtensiveGröße
+    Grad -->|"hat zu seinem Negativen"| SchlechteQuantitativeUnendlichkeit
+    Grad -->|"verfällt in"| QuantitativerUnendlicherProgreß
+    SchlechteQuantitativeUnendlichkeit -->|"verfällt in"| QuantitativerUnendlicherProgreß
+    QuantitativerUnendlicherProgreß -->|"hat zu seiner Wahrheit"| QuantitativesVerhältniß
+    Grad -->|"hat zu seiner Wahrheit"| QuantitativesVerhältniß
+    SchlechteQuantitativeUnendlichkeit -->|"hat zu seiner Wahrheit"| QuantitativesVerhältniß
+    QuantitativesVerhältniß -->|"ist zunächst"| DirektesVerhältniß
+    DirektesVerhältniß -->|"hat zur Bestimmtheit"| Exponent
+    Einheit -->|"hat zur Bestimmtheit"| Exponent
+    Anzahl -->|"hat zur Bestimmtheit"| Exponent
+    DirektesVerhältniß -->|"hebt sich auf in"| UmgekehrtesVerhältniß
+    Exponent -->|"hebt sich auf in"| UmgekehrtesVerhältniß
+    UmgekehrtesVerhältniß -->|"ist bestimmt zu"| Potenzenverhältniß
+    Exponent -->|"ist bestimmt zu"| Potenzenverhältniß
+    Potenzenverhältniß -->|"hat zu seiner Wahrheit"| Maaß
+    Qualität -->|"hat zu seiner Wahrheit"| Maaß
+    Quantität -->|"hat zu seiner Wahrheit"| Maaß
+    Maaß -->|"ist zunächst"| SpecifischesQuantum
+    SpecifischesQuantum -->|"ist zunächst"| Regel
+    Regel -->|"ist bestimmt zu"| SpecificirendesMaaß
+    SpecifischesQuantum -->|"ist bestimmt zu"| SpecificirendesMaaß
+    SpecificirendesMaaß -->|"ist bestimmt zu"| RealisirtesMaaß
+    Potenzenverhältniß -->|"ist bestimmt zu"| RealisirtesMaaß
+    RealisirtesMaaß -->|"hat seine Einheit in"| FürsichseynImMaaße
+    DirektesVerhältniß -->|"hat seine Einheit in"| FürsichseynImMaaße
+    Exponent -->|"hat seine Einheit in"| FürsichseynImMaaße
+    FürsichseynImMaaße -->|"ist bestimmt zu"| RealesMaaß
+    RealesMaaß -->|"ist zunächst"| SelbstständigesMaaß
+    SelbstständigesMaaß -->|"geht über in"| ReiheVonMaaßverhältnissen
+    ReiheVonMaaßverhältnissen -->|"ist aufgehoben in"| Wahlverwandtschaft
+    Wahlverwandtschaft -->|"hat zu seiner negativen Beziehung auf sich"| Knotenlinie
+    Knotenlinie -->|"geht über als"| Sprung
+    Knotenlinie -->|"geht zu Grunde in"| Maaßloses
+    Sprung -->|"geht zu Grunde in"| Maaßloses
+    Knotenlinie -->|"ist aufgehoben in"| Substrat
+    Maaßloses -->|"ist aufgehoben in"| Substrat
+    SelbstständigesMaaß -->|"ist herabgesetzt zu"| Zustand
+    Substrat -->|"ist herabgesetzt zu"| Zustand
+    Maaß -->|"hebt sich auf in"| AbsoluteIndifferenz
+    Substrat -->|"hebt sich auf in"| AbsoluteIndifferenz
+    Zustand -->|"hebt sich auf in"| AbsoluteIndifferenz
+    AbsoluteIndifferenz -->|"ist gesetzt als"| UmgekehrtesVerhältnißDerFaktoren
+    UmgekehrtesVerhältniß -->|"ist gesetzt als"| UmgekehrtesVerhältnißDerFaktoren
+    Seyn -->|"hat zu seiner Wahrheit"| Wesen
+    AbsoluteIndifferenz -->|"hat zu seiner Wahrheit"| Wesen
+    UmgekehrtesVerhältnißDerFaktoren -->|"hat zu seiner Wahrheit"| Wesen
 ```
 
 | Bestimmung | heute | English | Ort | Wortlaut |
@@ -141,6 +246,41 @@ flowchart TD
 | **Attraktion** | Attraktion | attraction | Drittes Kapitel, C. Repulsion und Attraktion, a. Ausschließen des Eins | Dieß sich in-Ein-Eines-setzen der vielen Eins ist die Attraktion. |
 | **das Eine Eins** | das Eine Eins | the one one | Drittes Kapitel, C. Repulsion und Attraktion, b. Das Eine Eins der Attraktion | Das Eine Eins aber ist die realisirte, an dem Eins gesetzte Idealität; |
 | **Quantität** | Quantität | quantity | Drittes Kapitel. Das Fürsichseyn | die Qualität, die sich im Fürsichseyn auf ihre Spitze trieb, in Quantität übergeht. |
+| **Kontinuität** | Kontinuität | continuity | Zweiter Abschnitt, Erstes Kapitel, A. Die reine Quantität | Die Kontinuität ist also einfache, sich selbst gleiche Beziehung auf sich, |
+| **Diskretion** | Diskretion | discreteness | Zweiter Abschnitt, Erstes Kapitel, A. Die reine Quantität | Die Diskretion ist daher ihrer Seits zusammenfliessende Diskretion, |
+| **kontinuirliche Größe** | kontinuierliche Größe | continuous magnitude | Zweiter Abschnitt, Erstes Kapitel, B. Kontinuirliche und diskrete Größe | die kontinuirliche Größe ist dieß Außereinanderseyn, als sich ohne Negation fortsetzend, |
+| **diskrete Größe** | diskrete Größe | discrete magnitude | Zweiter Abschnitt, Erstes Kapitel, B. Kontinuirliche und diskrete Größe | Die diskrete Größe ist also das Außereinander des vielen Eins, als des Gleichen, |
+| **Quantum** | Quantum | quantum | Zweiter Abschnitt, Erstes Kapitel, C. Begrenzung der Quantität | Die reale diskrete Quantität ist so eine Quantität, oder Quantum,—die Quantität als ein Daseyn und Etwas. |
+| **Zahl** | Zahl | number | Zweiter Abschnitt, Zweites Kapitel. Quantum | ist in seiner vollkommenen Bestimmtheit die Zahl. |
+| **Anzahl** | Anzahl | amount | Zweiter Abschnitt, Zweites Kapitel, A. Die Zahl | die von ihr umschlossenen Eins sind eine bestimmte Menge, —die Anzahl, |
+| **Einheit** | Einheit | unit | Zweiter Abschnitt, Zweites Kapitel, A. Die Zahl | Dadurch ist es erstlich kontinuirlich, es ist Einheit; |
+| **extensive Größe** | extensive Größe | extensive magnitude | Zweiter Abschnitt, Zweites Kapitel, B. Extensives und intensives Quantum, a. Unterschied derselben | Diese ist unmittelbar extensives Quantum, |
+| **Grad** | Grad | degree | Zweiter Abschnitt, Zweites Kapitel, B. Extensives und intensives Quantum, a. Unterschied derselben | In dieser einfachen Bestimmung der Grenze ist es intensive Größe; |
+| **schlechte quantitative Unendlichkeit** | schlechte quantitative Unendlichkeit | the bad quantitative infinity | Zweiter Abschnitt, Zweites Kapitel, C. Die quantitative Unendlichkeit, b. Der quantitative unendliche Progreß | ist als die schlechte quantitative Unendlichkeit zu bezeichnen. |
+| **quantitativer unendlicher Progreß** | quantitativer unendlicher Progress | the quantitative infinite progress | Zweiter Abschnitt, Zweites Kapitel, C. Die quantitative Unendlichkeit, b. Der quantitative unendliche Progreß | Der unendliche Progreß ist nun nur der Ausdruck dieses Widerspruchs, nicht die Auflösung desselben, |
+| **quantitatives Verhältniß** | quantitatives Verhältnis | the quantitative ratio | Zweiter Abschnitt. Die Größe (Quantität) | Drittens, das Quantum in qualitativer Form ist das quantitative Verhältniß. |
+| **direktes Verhältniß** | direktes Verhältnis | the direct ratio | Zweiter Abschnitt, Drittes Kapitel. Das quantitative Verhältniß | 1. das direkte Verhältniß. In demselben tritt das Qualitative noch nicht als solches für sich heraus; |
+| **Exponent** | Exponent | the exponent | Zweiter Abschnitt, Drittes Kapitel, A. Das direkte Verhältniß | Der Exponent ist dieser Unterschied als einfache Bestimmtheit |
+| **umgekehrtes Verhältniß** | umgekehrtes Verhältnis | the inverse ratio | Zweiter Abschnitt, Drittes Kapitel, B. Das umgekehrte Verhältniß | Das Verhältniß, wie es sich nun ergeben, ist das aufgehobene direkte Verhältniß; |
+| **Potenzenverhältniß** | Potenzenverhältnis | the ratio of powers | Zweiter Abschnitt, Drittes Kapitel, C. Potenzverhältniß | Die Potenz ist eine Menge von Einheiten, deren jede diese Menge selbst ist. |
+| **Maaß** | Maß | measure | Dritter Abschnitt. Das Maaß | Im Maaße sind, abstrakt ausgedrückt, Qualität und Quantität vereinigt. |
+| **specifisches Quantum** | spezifisches Quantum | the specific quantum | Dritter Abschnitt, Erstes Kapitel. Die specifische Quantität | Die qualitative Quantität ist zunächst ein unmittelbares specifisches Quantum; |
+| **Regel** | Regel | the rule | Dritter Abschnitt, Erstes Kapitel, B. Specificirendes Maaß | erstlich eine Regel, ein Maaß äußerlich gegen das bloße Quantum; |
+| **specificirendes Maaß** | spezifizierendes Maß | the specifying measure | Dritter Abschnitt, Erstes Kapitel, B. Specificirendes Maaß, b. Das specificirende Maaß | Das Maaß ist specifisches Bestimmen der äußerlichen Größe, |
+| **realisirtes Maaß** | realisiertes Maß | the realised measure | Dritter Abschnitt, Erstes Kapitel, B. Specificirendes Maaß, c. Verhältniß beider Seiten als Qualitäten | Das Maaß ist so das immanente quantitative Verhalten zweier Qualitäten zu einander. |
+| **Fürsichseyn im Maaße** | Fürsichsein im Maße | being-for-itself in measure | Dritter Abschnitt, Erstes Kapitel, C. Das Fürsichseyn im Maaße | Diese negative Einheit ist reales Fürsichseyn, die Kategorie eines Etwas, als Einheit von Qualitäten, die im Maaßverhältnisse sind; |
+| **reales Maaß** | reales Maß | real measure | Dritter Abschnitt, Zweites Kapitel. Das reale Maaß | Das Maaß ist bestimmt zu einer Beziehung von Maaßen, welche die Qualität unterschiedener selbstständiger Etwas, geläufiger: Dinge ausmachen. |
+| **selbstständiges Maaß** | selbständiges Maß | the independent measure | Dritter Abschnitt, Zweites Kapitel, A. Das Verhältniß selbstständiger Maaße | Die Maaße heißen nun nicht mehr bloß unmittelbare, sondern selbstständige, |
+| **Reihe von Maaßverhältnissen** | Reihe von Maßverhältnissen | the series of ratios of measure | Dritter Abschnitt, Zweites Kapitel, A. Das Verhältniß selbstständiger Maaße, b. Das Maaß als Reihe von Maaßverhältnissen | als eine Reihe von specifischem Verhalten zu Andern. |
+| **Wahlverwandtschaft** | Wahlverwandtschaft | elective affinity | Dritter Abschnitt, Zweites Kapitel, B. Knotenlinie von Maaßverhältnissen | Für diese fürsichseyende Einheit, die Wahlverwandtschaft, |
+| **Knotenlinie** | Knotenlinie | the nodal line | Dritter Abschnitt, Zweites Kapitel, B. Knotenlinie von Maaßverhältnissen | Sie bilden auf solche Weise eine Knotenlinie von Maaßen auf einer Skale des Mehr und Weniger. |
+| **Sprung** | Sprung | the leap | Dritter Abschnitt, Zweites Kapitel, B. Knotenlinie von Maaßverhältnissen | Aber die Allmähligkeit betrifft bloß das Äußerliche der Veränderung, nicht das Qualitative derselben; |
+| **das Maaßlose** | das Maßlose | the measureless | Dritter Abschnitt, Zweites Kapitel, C. Das Maaßlose | Das abstrakte Maaßlose ist das Quantum überhaupt als in sich bestimmungslos, |
+| **Substrat** | Substrat | the substrate | Dritter Abschnitt, Zweites Kapitel, C. Das Maaßlose | Diese so sich in ihrem Wechsel der Maaße in sich selbst kontinuirende Einheit ist die wahrhaft bestehenbleibende, selbstständige Materie, Sache. |
+| **Zustand** | Zustand | state | Dritter Abschnitt, Zweites Kapitel, C. Das Maaßlose | Die Veränderung ist nur Änderung eines Zustandes und das Übergehende ist als darin dasselbe bleibend gesetzt. |
+| **absolute Indifferenz** | absolute Indifferenz | absolute indifference | Dritter Abschnitt, Drittes Kapitel, A. Die absolute Indifferenz | die Indifferenz aber, welche die absolute genannt werden kann, |
+| **umgekehrtes Verhältniß der Faktoren** | umgekehrtes Verhältnis der Faktoren | the inverse ratio of the factors | Dritter Abschnitt, Drittes Kapitel, B. Die Indifferenz als umgekehrtes Verhältniß ihrer Faktoren | Von dem frühern formellen umgekehrten Verhältnisse ist dieses dadurch unterschieden, daß hier das Ganze ein reales Substrat, |
+| **Wesen** | Wesen | essence | Zweites Buch. Das Wesen | Die Wahrheit des Seyns ist das Wesen. |
 
 | Nr. | Beziehung | Wortlaut | Ort | Funktion |
 |---|---|---|---|---|
@@ -181,3 +321,40 @@ flowchart TD
 | 35 | Repulsion und viele Eins gehen über in Attraktion | Die Repulsion geht in Attraktion über, die vielen Eins in Ein Eins. | Drittes Kapitel, C. Repulsion und Attraktion, b. Das Eine Eins der Attraktion | `die_repulsion_geht_in_attraktion_über` |
 | 36 | Repulsion und Attraktion haben ihre Einheit in das Eine Eins | Es ist so in ihm Einheit der Repulsion und Attraktion überhaupt. | Drittes Kapitel, C. Repulsion und Attraktion, b. Das Eine Eins der Attraktion | `repulsion_und_attraktion_haben_ihre_einheit_im_einen_eins` |
 | 37 | das Eine Eins und Repulsion und Attraktion heben sich auf in Quantität | Seyn nach der Bestimmung, die es nunmehr erhalten, ist die Quantität. | Drittes Kapitel, C. Repulsion und Attraktion, c. Die Beziehung der Repulsion und Attraktion | `repulsion_und_attraktion_sinken_zusammen_in_die_quantität` |
+| 38 | Quantität und Attraktion haben zum Moment Kontinuität | Die Attraktion ist auf diese Weise als das Moment der Kontinuität in der Quantität. | Zweiter Abschnitt, Erstes Kapitel, A. Die reine Quantität | `die_attraktion_ist_in_der_quantität_das_moment_der_kontinuität` |
+| 39 | Quantität und Repulsion und Kontinuität haben zum Moment Diskretion | Unmittelbar hat daher die Größe in der Kontinuität das Moment der Diskretion, | Zweiter Abschnitt, Erstes Kapitel, A. Die reine Quantität | `die_repulsion_ist_in_der_quantität_das_moment_der_diskretion` |
+| 40 | Kontinuität und Diskretion haben ihre Einheit in Quantität | Die Quantität ist die Einheit dieser Momente, der Kontinuität und Diskretion, | Zweiter Abschnitt, Erstes Kapitel, A. Die reine Quantität | `die_quantität_ist_die_einheit_der_kontinuität_und_diskretion` |
+| 41 | Quantität und Kontinuität sind gesetzt als kontinuirliche Größe | so gesetzt ist sie nicht mehr nur Moment, sondern ganze Quantität; kontinuirliche Größe. | Zweiter Abschnitt, Erstes Kapitel, B. Kontinuirliche und diskrete Größe | `die_kontinuität_als_einheit_des_diskreten_gesetzt_ist_kontinuirliche_größe` |
+| 42 | Quantität und Diskretion und Eins sind gesetzt als diskrete Größe | Sie ist also in der ihr immanenten Bestimmtheit zu setzen, diese ist das Eins. Die Quantität ist diskrete Größe. | Zweiter Abschnitt, Erstes Kapitel, B. Kontinuirliche und diskrete Größe | `die_quantität_in_ihrer_immanenten_bestimmtheit_dem_eins_gesetzt_ist_diskrete_größe` |
+| 43 | kontinuirliche Größe und diskrete Größe gehen über in Quantum | beide gehen darein über, Quanta zu seyn. | Zweiter Abschnitt, Erstes Kapitel, C. Begrenzung der Quantität | `kontinuirliche_und_diskrete_größe_gehen_darein_über_quanta_zu_seyn` |
+| 44 | Quantum und Eins sind gesetzt als Zahl | Das Quantum in diesen Bestimmungen vollständig gesetzt, ist die Zahl. | Zweiter Abschnitt, Zweites Kapitel, A. Die Zahl | `das_quantum_vollständig_gesetzt_ist_die_zahl` |
+| 45 | Zahl und Diskretion haben zum Moment Anzahl | Anzahl und Einheit machen die Momente der Zahl aus. | Zweiter Abschnitt, Zweites Kapitel, A. Die Zahl | `die_diskretion_wie_sie_in_der_zahl_ist_ist_die_anzahl` |
+| 46 | Zahl und Kontinuität haben zum Moment Einheit | zu welcher als der Diskretion, wie sie in der Zahl ist, das andere die Einheit, die Kontinuität derselben, ist. | Zweiter Abschnitt, Zweites Kapitel, A. Die Zahl | `die_kontinuität_wie_sie_in_der_zahl_ist_ist_die_einheit` |
+| 47 | Zahl und Anzahl sind gesetzt als extensive Größe | Das Quantum so mit seiner Grenze, die ein Vielfaches an ihr selbst ist, ist extensive Größe. | Zweiter Abschnitt, Zweites Kapitel, B. Extensives und intensives Quantum, a. Unterschied derselben | `das_quantum_mit_seiner_grenze_als_vielfachem_ist_extensive_größe` |
+| 48 | extensive Größe geht über in Grad | Die extensive Größe geht in intensive Größe über, | Zweiter Abschnitt, Zweites Kapitel, B. Extensives und intensives Quantum, b. Identität der extensiven und intensiven Größe | `die_extensive_größe_geht_in_intensive_größe_über` |
+| 49 | Grad geht über in extensive Größe | so ist die intensive Größe eben so wesentlich extensive Größe. | Zweiter Abschnitt, Zweites Kapitel, B. Extensives und intensives Quantum, b. Identität der extensiven und intensiven Größe | `die_intensive_größe_ist_eben_so_wesentlich_extensive_größe` |
+| 50 | Grad hat zu seinem Negativen schlechte quantitative Unendlichkeit | Dieß sein Außersichseyn ist zunächst das abstrakte Nichtseyn des Quantums überhaupt, die schlechte Unendlichkeit. | Zweiter Abschnitt, Zweites Kapitel, C. Die quantitative Unendlichkeit, c. Die Unendlichkeit des Quantums | `das_außersichseyn_des_quantums_ist_zunächst_die_schlechte_unendlichkeit` |
+| 51 | Grad und schlechte quantitative Unendlichkeit verfallen in quantitativer unendlicher Progreß | es verfällt als dieß Andersseyn des Andersseyn in den unendlichen Progreß. | Zweiter Abschnitt. Die Größe (Quantität) | `das_quantum_schickt_sich_über_sich_hinaus_und_verfällt_in_den_unendlichen_progreß` |
+| 52 | quantitativer unendlicher Progreß und Grad und schlechte quantitative Unendlichkeit haben zu ihrer Wahrheit quantitatives Verhältniß | Dieses so in seiner Äußerlichkeit als gleichgültige Grenze auf sich bezogen, hiermit qualitativ gesetzt, ist das quantitative Verhältniß. | Zweiter Abschnitt, Zweites Kapitel, C. Die quantitative Unendlichkeit, c. Die Unendlichkeit des Quantums | `das_quantum_in_seiner_äußerlichkeit_auf_sich_bezogen_ist_das_quantitative_verhältniß` |
+| 53 | quantitatives Verhältniß ist zunächst direktes Verhältniß | Im Verhältnisse, welches als unmittelbar das direkte ist, liegt die Bestimmtheit des einen Quantums gegenseitig in der Bestimmtheit des andern. | Zweiter Abschnitt, Drittes Kapitel, A. Das direkte Verhältniß | `das_verhältniß_als_unmittelbar_ist_das_direkte_verhältniß` |
+| 54 | direktes Verhältniß und Einheit und Anzahl haben zur Bestimmtheit Exponent | Es ist nur Eine Bestimmtheit oder Grenze beider, die selbst Quantum ist, der Exponent des Verhältnisses. | Zweiter Abschnitt, Drittes Kapitel, A. Das direkte Verhältniß | `die_eine_bestimmtheit_beider_seiten_ist_der_exponent` |
+| 55 | direktes Verhältniß und Exponent heben sich auf in umgekehrtes Verhältniß | nach dieser Bestimmtheit ist es das umgekehrte Verhältniß. | Zweiter Abschnitt, Drittes Kapitel, A. Das direkte Verhältniß | `das_direkte_verhältniß_hebt_sich_auf_in_das_umgekehrte_verhältniß` |
+| 56 | umgekehrtes Verhältniß und Exponent sind bestimmt zu Potenzenverhältniß | Das Verhältniß ist hiermit zum Potenzenverhältniß bestimmt. | Zweiter Abschnitt, Drittes Kapitel, B. Das umgekehrte Verhältniß | `das_umgekehrte_verhältniß_ist_zum_potenzenverhältniß_bestimmt` |
+| 57 | Potenzenverhältniß und Qualität und Quantität haben zu ihrer Wahrheit Maaß | ist die Wahrheit des Quantums, Maaß zu seyn. | Zweiter Abschnitt, Drittes Kapitel, C. Potenzverhältniß | `die_wahrheit_des_quantums_ist_maaß_zu_seyn` |
+| 58 | Maaß ist zunächst specifisches Quantum | Zunächst ist es als unmittelbares Maaß, ein unmittelbares, daher als irgend ein bestimmtes, Quantum; | Dritter Abschnitt, Erstes Kapitel, A. Das specifische Quantum | `das_maaß_ist_zunächst_ein_unmittelbares_specifisches_quantum` |
+| 59 | specifisches Quantum ist zunächst Regel | Die Regel oder der Maaßstab, von dem schon gesprochen worden, ist zunächst als eine an sich bestimmte Größe, | Dritter Abschnitt, Erstes Kapitel, B. Specificirendes Maaß, a. Die Regel | `das_maaß_äußerlich_gegen_das_bloße_quantum_ist_die_regel` |
+| 60 | Regel und specifisches Quantum sind bestimmt zu specificirendes Maaß | Aber das Maaß ist nicht nur äußerliche Regel, sondern als specifisches ist es dieß, sich an sich selbst zu seinem Andern zu verhalten, das ein Quantum ist. | Dritter Abschnitt, Erstes Kapitel, B. Specificirendes Maaß, a. Die Regel | `das_maaß_ist_nicht_nur_äußerliche_regel_sondern_specificirendes_maaß` |
+| 61 | specificirendes Maaß und Potenzenverhältniß sind bestimmt zu realisirtes Maaß | in welcher beide Seiten als qualitativ bestimmte Quanta sich zu einander verhalten, was das realisirte Maaß genannt werden kann. | Dritter Abschnitt, Erstes Kapitel, B. Specificirendes Maaß, c. Verhältniß beider Seiten als Qualitäten | `beide_seiten_als_qualitativ_bestimmte_quanta_sind_das_realisirte_maaß` |
+| 62 | realisirtes Maaß und direktes Verhältniß und Exponent haben ihre Einheit in Fürsichseyn im Maaße | daß seine beiden Seiten Maaße, unterschieden als unmittelbares, äußerliches, und als in sich specificirtes, sind, und es die Einheit derselben ist. | Dritter Abschnitt, Erstes Kapitel, C. Das Fürsichseyn im Maaße | `das_specificirte_und_das_unmittelbare_maaß_haben_ihre_einheit_im_fürsichseyn_des_maaßes` |
+| 63 | Fürsichseyn im Maaße ist bestimmt zu reales Maaß | Indem die Seiten, welche nun das Maaßverhältniß ausmachen, selbst Maaße, aber zugleich reelle Etwas sind, | Dritter Abschnitt, Zweites Kapitel. Das reale Maaß | `das_maaß_ist_bestimmt_zu_einer_beziehung_von_maaßen` |
+| 64 | reales Maaß ist zunächst selbstständiges Maaß | erstens ein selbstständiges Maaß einer Körperlichkeit, das sich zu andern verhält | Dritter Abschnitt, Zweites Kapitel. Das reale Maaß | `das_reale_maaß_ist_erstens_ein_selbstständiges_maaß` |
+| 65 | selbstständiges Maaß geht über in Reihe von Maaßverhältnissen | geht in specifische Bestimmtheit, die eine Reihe von Maaßen ist, über. | Dritter Abschnitt, Zweites Kapitel. Das reale Maaß | `die_specifische_selbstständigkeit_geht_in_eine_reihe_von_maaßen_über` |
+| 66 | Reihe von Maaßverhältnissen ist aufgehoben in Wahlverwandtschaft | Dadurch ist die Verwandtschaft eines Selbstständigen zu den Mehrern der andern Seite nicht mehr eine indifferente Beziehung, sondern eine Wahlverwandtschaft. | Dritter Abschnitt, Zweites Kapitel, A. Das Verhältniß selbstständiger Maaße, b. Das Maaß als Reihe von Maaßverhältnissen | `die_verwandtschaft_zu_den_mehrern_ist_als_ausschließende_wahlverwandtschaft` |
+| 67 | Wahlverwandtschaft hat zu seiner negativen Beziehung auf sich Knotenlinie | Das ausschließende Maaß nach dieser nähern Bestimmung nun, in seinem Fürsichseyn sich äußerlich, stößt sich von sich selbst ab, | Dritter Abschnitt, Zweites Kapitel, B. Knotenlinie von Maaßverhältnissen | `das_ausschließende_maaß_stößt_sich_von_sich_selbst_ab_zur_knotenlinie` |
+| 68 | Knotenlinie geht über als Sprung | ist der Übergang ein Sprung; | Dritter Abschnitt, Zweites Kapitel, B. Knotenlinie von Maaßverhältnissen | `der_übergang_von_einer_qualität_in_die_andere_ist_ein_sprung` |
+| 69 | Knotenlinie und Sprung gehen zu Grunde in das Maaßlose | Das Maaß geht damit im Maaßlosen zu Grunde. | Dritter Abschnitt. Das Maaß | `das_maaß_geht_im_maaßlosen_zu_grunde` |
+| 70 | Knotenlinie und das Maaßlose sind aufgehoben in Substrat | daß demselben ein solches Substrat zu Grunde liegt, welches ihre Einheit sey. | Dritter Abschnitt, Zweites Kapitel, C. Das Maaßlose | `dem_wechsel_der_maaße_liegt_ein_substrat_zu_grunde` |
+| 71 | selbstständiges Maaß und Substrat sind herabgesetzt zu Zustand | Damit sind die Maaße und die damit gesetzten Selbstständigkeiten zu Zuständen herabgesetzt. | Dritter Abschnitt, Zweites Kapitel, C. Das Maaßlose | `die_maaße_sind_zu_zuständen_herabgesetzt` |
+| 72 | Maaß und Substrat und Zustand heben sich auf in absolute Indifferenz | Die Bestimmtheit ist an ihr nur noch als Zustand d. i. als ein qualitatives Äußerliches, das die Indifferenz zum Substrate hat. | Dritter Abschnitt, Drittes Kapitel, A. Die absolute Indifferenz | `alle_bestimmtheiten_des_seyns_heben_sich_auf_in_die_absolute_indifferenz` |
+| 73 | absolute Indifferenz und umgekehrtes Verhältniß sind gesetzt als umgekehrtes Verhältniß der Faktoren | Sie sind darnach im umgekehrten Verhältnisse zu einander. | Dritter Abschnitt, Drittes Kapitel, B. Die Indifferenz als umgekehrtes Verhältniß ihrer Faktoren | `die_unterschiede_an_der_indifferenz_sind_im_umgekehrten_verhältnisse` |
+| 74 | Seyn und absolute Indifferenz und umgekehrtes Verhältniß der Faktoren haben zu ihrer Wahrheit Wesen | so ist das Seyn zum Wesen bestimmt, | Dritter Abschnitt, Drittes Kapitel, C. Übergang in das Wesen | `das_seyn_ist_zum_wesen_bestimmt` |

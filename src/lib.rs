@@ -14,8 +14,10 @@
 
 pub mod daseyn;
 pub mod fuersichseyn;
+pub mod maass;
 pub mod quantitaet;
 pub mod seyn;
+pub mod wesen;
 
 /// A notion of the Logic, as a type: its name as printed, today's spelling, an English word for
 /// it, the place in the work where it is introduced, and Hegel's wording there.
@@ -75,7 +77,7 @@ pub enum Art {
     /// "die sie ... zusammenschließt und ebenso von einander ... abscheidet": joins and divides the two.
     SchließtZusammenUndScheidet,
     /// "gesetzt als der Widerspruch seiner selbst": the same, posited with its contradiction.
-    GesetztAls,
+    GesetztAlsWiderspruch,
     /// "in qualitativer Beziehung von Anderen zu einander gesetzt": set over against its other, as an other.
     InQualitativerBeziehung,
     /// "welche als ... auftritt": comes on the scene as.
@@ -84,6 +86,18 @@ pub enum Art {
     NegativeBeziehungAufSich,
     /// "in ihm Einheit der ... überhaupt": the unity of the two.
     EinheitVon,
+    /// "so gesetzt ist sie nicht mehr nur Moment, sondern ganze Quantität": the same, posited as.
+    IstGesetztAls,
+    /// "es verfällt ... in den unendlichen Progreß": falls into.
+    VerfälltIn,
+    /// "ist zunächst ...": what a notion is at first, as an immediate.
+    IstZunächst,
+    /// "Das Verhältniß ist hiermit zum Potenzenverhältniß bestimmt": is determined to.
+    IstBestimmtZu,
+    /// "Das Maaß geht damit im Maaßlosen zu Grunde": perishes in.
+    GehtZuGrundeIn,
+    /// "zu Zuständen herabgesetzt": reduced to.
+    HerabgesetztZu,
 }
 
 impl Art {
@@ -121,8 +135,8 @@ impl Art {
             (Art::SchließtZusammenUndScheidet, true) => {
                 "werden zusammengeschlossen und geschieden durch"
             }
-            (Art::GesetztAls, false) => "als Widerspruch seiner selbst gesetzt ist",
-            (Art::GesetztAls, true) => "als Widerspruch gesetzt sind",
+            (Art::GesetztAlsWiderspruch, false) => "als Widerspruch seiner selbst gesetzt ist",
+            (Art::GesetztAlsWiderspruch, true) => "als Widerspruch gesetzt sind",
             (Art::InQualitativerBeziehung, false) => "gegen sein Anderes gesetzt ist",
             (Art::InQualitativerBeziehung, true) => {
                 "in qualitativer Beziehung zueinander gesetzt sind"
@@ -133,6 +147,18 @@ impl Art {
             (Art::NegativeBeziehungAufSich, true) => "haben zu ihrer negativen Beziehung auf sich",
             (Art::EinheitVon, false) => "hat seine Einheit in",
             (Art::EinheitVon, true) => "haben ihre Einheit in",
+            (Art::IstGesetztAls, false) => "ist gesetzt als",
+            (Art::IstGesetztAls, true) => "sind gesetzt als",
+            (Art::VerfälltIn, false) => "verfällt in",
+            (Art::VerfälltIn, true) => "verfallen in",
+            (Art::IstZunächst, false) => "ist zunächst",
+            (Art::IstZunächst, true) => "sind zunächst",
+            (Art::IstBestimmtZu, false) => "ist bestimmt zu",
+            (Art::IstBestimmtZu, true) => "sind bestimmt zu",
+            (Art::GehtZuGrundeIn, false) => "geht zu Grunde in",
+            (Art::GehtZuGrundeIn, true) => "gehen zu Grunde in",
+            (Art::HerabgesetztZu, false) => "ist herabgesetzt zu",
+            (Art::HerabgesetztZu, true) => "sind herabgesetzt zu",
         }
     }
 }
@@ -217,6 +243,8 @@ pub fn bestimmungen() -> Vec<Eintrag> {
         daseyn::BESTIMMUNGEN,
         fuersichseyn::BESTIMMUNGEN,
         quantitaet::BESTIMMUNGEN,
+        maass::BESTIMMUNGEN,
+        wesen::BESTIMMUNGEN,
     ]
     .concat()
 }
@@ -228,6 +256,8 @@ pub fn beziehungen() -> Vec<Beziehung> {
         daseyn::BEZIEHUNGEN,
         fuersichseyn::BEZIEHUNGEN,
         quantitaet::BEZIEHUNGEN,
+        maass::BEZIEHUNGEN,
+        wesen::BEZIEHUNGEN,
     ]
     .concat()
 }

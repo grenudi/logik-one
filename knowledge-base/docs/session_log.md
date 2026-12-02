@@ -40,3 +40,24 @@ Rejected
 
 About
 : lehre-vom-seyn
+
+---
+
+
+<a id="2026-12-03-quantity-and-measure"></a>
+### Quantity and Measure, to the passage into Essence
+
+Entry date
+: 2026-12-02
+
+Done
+: Read Zweiter Abschnitt (Die Größe) and Dritter Abschnitt (Das Maaß) in the German main text and wrote them down: src/quantitaet.rs (18 notions: Kontinuität, Diskretion, kontinuirliche and diskrete Größe, Quantum, Zahl, Anzahl, Einheit, extensive Größe, Grad, the bad quantitative infinity, the infinite progress, the ratio, direct, inverse, of powers, Exponent), new src/maass.rs (17 notions from Maaß to the absolute Indifferenz) and new src/wesen.rs (Wesen only, as what Being arrives at). der_gang now returns Wesen. Six kinds of relation added in his words (ist gesetzt als, verfällt in, ist zunächst, ist bestimmt zu, geht zu Grunde in, ist herabgesetzt zu); GesetztAls renamed GesetztAlsWiderspruch, which is what it says. 70 notions, 74 relations; cargo test finds every wording in the text; fmt and clippy clean; GANG.md printed anew.
+
+Considered
+: Whether the qualitative Etwas that enters with the identity of extensive and intensive magnitude, the Veränderung des Quantums, and the Verbindung zweier Maaße should be notions of their own; they are said in the comments of the steps that carry them.
+
+Rejected
+: Reading the long Anmerkungen on the mathematical infinite and on chemistry into the derivation: they are not steps of it (item anmerkungen-und-was-nicht-im-gang-steht).
+
+About
+: lehre-vom-seyn

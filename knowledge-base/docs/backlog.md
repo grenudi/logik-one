@@ -31,10 +31,10 @@ Rank
 ### Quantity and Measure, to the passage into Essence
 
 Status
-: open
+: done
 
 Note
-: The nodal line of measure relations is here.
+: Done 2026-12-03: Quantity and Measure are written, to the passage into Wesen - the doctrine of Being whole, 70 notions, 74 relations, every wording found in the text. The Anmerkungen were not read into it.
 
 About
 : lehre-vom-seyn
