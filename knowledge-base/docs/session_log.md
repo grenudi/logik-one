@@ -61,3 +61,21 @@ Rejected
 
 About
 : lehre-vom-seyn
+
+---
+
+
+<a id="2026-12-03-wesen-erster-abschnitt"></a>
+### Essence, first section: Schein to Grund
+
+Entry date
+: 2026-12-02
+
+Done
+: Read Zweites Buch, Erster Abschnitt in the German main text and wrote it down: src/wesen.rs (Schein, Reflexion: 10 notions), src/wesenheiten.rs (Identität to Widerspruch: 9), src/grund.rs (Grund to the absolutely unconditioned: 10), src/existenz.rs (Existenz only, as what the matter steps forth into). Three kinds of relation added in his words (zerfällt in, geht zurück in, setzt voraus). 99 notions, 103 relations; every wording found in the text.
+
+Rejected
+: The Anmerkungen on the laws of thought and on explaining from grounds: not steps of the derivation.
+
+About
+: lehre-vom-wesen

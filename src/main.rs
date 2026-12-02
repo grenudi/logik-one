@@ -9,16 +9,19 @@
 //!   logik was NOTION      what a notion comes from and what it passes into
 
 use logik::daseyn::*;
+use logik::existenz::*;
 use logik::fuersichseyn::*;
+use logik::grund::*;
 use logik::maass::*;
 use logik::quantitaet::*;
 use logik::seyn::*;
 use logik::wesen::*;
+use logik::wesenheiten::*;
 use logik::{Beziehung, Eintrag, bestimmungen, beziehungen, weg_zu};
 
 /// The derivation itself, as a chain of calls. It compiles only in this order: no notion can be
 /// used before the step that arrives at it. Returns the last notion reached.
-fn der_gang() -> Wesen {
+fn der_gang() -> Existenz {
     let seyn = Seyn::anfang();
     let nichts = das_seyn_das_unbestimmte_unmittelbare_ist_in_der_that_nichts(seyn);
     let seyn = das_nichts_ist_dasselbe_was_das_reine_seyn_ist(nichts);
@@ -184,7 +187,63 @@ fn der_gang() -> Wesen {
         umgekehrtes,
     ));
 
-    das_seyn_ist_zum_wesen_bestimmt((seyn, indifferenz, faktoren))
+    let wesen = das_seyn_ist_zum_wesen_bestimmt((seyn, indifferenz, faktoren));
+    let wesentliches = das_wesen_als_unmittelbares_genommen_ist_nur_das_wesentliche(wesen);
+    let unwesentliches =
+        das_unmittelbare_seyn_ist_zunächst_das_unwesentliche((seyn, wesentliches));
+    let schein = das_unwesentliche_ist_nur_schein(unwesentliches);
+    let reflexion = das_scheinen_des_wesens_in_ihm_selbst_ist_die_reflexion((wesen, schein));
+    let setzende = die_reflexion_ist_erstlich_setzende_reflexion(reflexion);
+    let gesetztseyn = die_unmittelbarkeit_nur_als_rückkehr_ist_das_gesetztseyn(setzende);
+    let äußere =
+        die_reflexion_die_von_dem_unmittelbaren_als_ihrem_andern_anfängt_ist_äußere_reflexion((
+            setzende,
+            gesetztseyn,
+        ));
+    let bestimmende = die_äußere_reflexion_ist_ebenso_sehr_immanente_und_so_bestimmende_reflexion(
+        (setzende, äußere),
+    );
+    let reflexionsbestimmung =
+        das_gesetztseyn_als_in_sich_reflektirt_ist_reflexionsbestimmung((bestimmende, gesetztseyn));
+
+    let identität =
+        das_wesen_ist_zuerst_einfache_identität_mit_sich((wesen, reflexionsbestimmung));
+    let unterschied = der_unterschied_ist_das_wesentliche_moment_der_identität(identität);
+    let verschiedenheit =
+        die_identität_zerfällt_an_ihr_selbst_in_verschiedenheit((identität, unterschied));
+    let gleichheit =
+        die_äußerliche_identität_ist_die_gleichheit((verschiedenheit, identität, äußere));
+    let ungleichheit =
+        der_äußerliche_unterschied_ist_die_ungleichheit((verschiedenheit, unterschied, äußere));
+    let gegensatz =
+        die_verschiedenheit_deren_seiten_nur_momente_einer_negativen_einheit_sind_ist_der_gegensatz(
+            (verschiedenheit, gleichheit, ungleichheit),
+        );
+    let positives = die_in_sich_reflektirte_gleichheit_ist_das_positive((gegensatz, gleichheit));
+    let negatives =
+        die_in_sich_reflektirte_ungleichheit_ist_das_negative((gegensatz, ungleichheit));
+    let widerspruch =
+        das_positive_und_negative_sind_der_gesetzte_widerspruch((positives, negatives));
+
+    let grund = der_aufgelöste_widerspruch_ist_der_grund((widerspruch, positives, negatives));
+    let begründetes =
+        die_bestimmtheit_des_wesens_als_grund_ist_die_gedoppelte_des_grundes_und_des_begründeten(
+            grund,
+        );
+    let form = grund_und_begründetes_machen_die_form_aus_gegen_das_wesen((grund, begründetes));
+    let materie = das_wesen_wird_zur_materie((wesen, form));
+    let inhalt = die_einheit_der_form_und_der_materie_ist_der_inhalt((form, materie));
+    let formeller =
+        der_bestimmte_grund_in_seiner_reinen_form_ist_der_formelle_grund((grund, inhalt));
+    let realer = der_formelle_grund_geht_in_den_realen_über(formeller);
+    let vollständiger = die_vollständige_grundbeziehung_enthält_den_formellen_und_realen_grund((
+        formeller, realer,
+    ));
+    let bedingung = der_grund_setzt_eine_bedingung_voraus(vollständiger);
+    let unbedingtes =
+        bedingung_und_grund_haben_ihre_einheit_im_wahrhaft_unbedingten((bedingung, vollständiger));
+
+    die_sache_tritt_aus_dem_grunde_hervor_in_die_existenz((unbedingtes, bedingung, grund))
 }
 
 fn name_von(typ: &str, alle: &[Eintrag]) -> &'static str {

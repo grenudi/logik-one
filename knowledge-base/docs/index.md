@@ -6,10 +6,10 @@
 - [Decisions](decisions.md): 1
 - [Hardware](hardware.md): 0
 - [Research](research.md): 3
-- [Session Log](session_log.md): 3
+- [Session Log](session_log.md): 4
 - [Sources](sources.md): 0
 - [Subjects](subjects.md): 5
 - [Summaries](summaries.md): 0
-- [Turns](turns.md): 3
+- [Turns](turns.md): 4
 - [Upstream Items](upstream_items.md): 0
 - [Upstreams](upstreams.md): 0
