@@ -12,15 +12,20 @@
 //! What compiling proves: the bookkeeping - that nothing is used before it was reached, that every
 //! step names where it comes from. What it does not prove: that Hegel's arguments hold.
 
+pub mod begriff;
 pub mod daseyn;
+pub mod erscheinung;
 pub mod existenz;
 pub mod fuersichseyn;
 pub mod grund;
 pub mod maass;
 pub mod quantitaet;
 pub mod seyn;
+pub mod substanz;
+pub mod verhaeltniss;
 pub mod wesen;
 pub mod wesenheiten;
+pub mod wirklichkeit;
 
 /// A notion of the Logic, as a type: its name as printed, today's spelling, an English word for
 /// it, the place in the work where it is introduced, and Hegel's wording there.
@@ -107,6 +112,10 @@ pub enum Art {
     GehtZurückIn,
     /// "der Grund setzt eine Bedingung voraus": presupposes.
     SetztVoraus,
+    /// "Die Ursache erlischt in ihrer Wirkung": is extinguished in.
+    ErlischtIn,
+    /// "die Nothwendigkeit zur Freiheit erhoben ist": is raised to.
+    ErhobenZu,
 }
 
 impl Art {
@@ -174,6 +183,10 @@ impl Art {
             (Art::GehtZurückIn, true) => "gehen zurück in",
             (Art::SetztVoraus, false) => "setzt voraus",
             (Art::SetztVoraus, true) => "setzen voraus",
+            (Art::ErlischtIn, false) => "erlischt in",
+            (Art::ErlischtIn, true) => "erlöschen in",
+            (Art::ErhobenZu, false) => "ist erhoben zu",
+            (Art::ErhobenZu, true) => "sind erhoben zu",
         }
     }
 }
@@ -263,6 +276,11 @@ pub fn bestimmungen() -> Vec<Eintrag> {
         wesenheiten::BESTIMMUNGEN,
         grund::BESTIMMUNGEN,
         existenz::BESTIMMUNGEN,
+        erscheinung::BESTIMMUNGEN,
+        verhaeltniss::BESTIMMUNGEN,
+        wirklichkeit::BESTIMMUNGEN,
+        substanz::BESTIMMUNGEN,
+        begriff::BESTIMMUNGEN,
     ]
     .concat()
 }
@@ -279,6 +297,11 @@ pub fn beziehungen() -> Vec<Beziehung> {
         wesenheiten::BEZIEHUNGEN,
         grund::BEZIEHUNGEN,
         existenz::BEZIEHUNGEN,
+        erscheinung::BEZIEHUNGEN,
+        verhaeltniss::BEZIEHUNGEN,
+        wirklichkeit::BEZIEHUNGEN,
+        substanz::BEZIEHUNGEN,
+        begriff::BEZIEHUNGEN,
     ]
     .concat()
 }

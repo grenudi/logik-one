@@ -79,3 +79,21 @@ Rejected
 
 About
 : lehre-vom-wesen
+
+---
+
+
+<a id="2026-12-03-wesen-zweiter-und-dritter-abschnitt"></a>
+### Essence, second and third sections: Erscheinung, Wirklichkeit
+
+Entry date
+: 2026-12-02
+
+Done
+: Read Zweites Buch, Zweiter and Dritter Abschnitt in the German main text and wrote them down: src/existenz.rs (thing, thing in itself, property, matters: 6 notions), src/erscheinung.rs (appearance, law, the two worlds: 4), src/verhaeltniss.rs (whole and parts, force, inner and outer: 7), src/wirklichkeit.rs (the absolute, possibility, contingency, necessity: 11), src/substanz.rs (substance, cause, effect, reciprocity: 10), src/begriff.rs (Begriff only, as what substance arrives at). Two kinds of relation added in his words (erlischt in, ist erhoben zu). der_gang returns Begriff. 137 notions, 142 relations; every wording found in the text. The first part of the work is whole.
+
+Considered
+: Whether the Sprung, the Ding-an-sich's many, the Sollicitation, and Gewalt should be notions of their own; they are said in the comments of the steps.
+
+About
+: lehre-vom-wesen

@@ -75,3 +75,42 @@ Also seen, on the edition of the transcription: at "Die Veränderung ist nach di
 
 About
 : lehre-vom-seyn
+
+
+<a id="was-das-wesen-zu-den-notionen-von-one-sagt"></a>
+### was-das-wesen-zu-den-notionen-von-one-sagt
+
+Date
+: 2026-12-02
+
+Brief
+: Essence treats ground and condition, what makes a thing this thing, cause and its regress; recollection only as timeless
+
+Question
+: What does the doctrine of Essence say to the notions of one?
+
+Found
+: Read 2026-12-03 in the German main text (text/wissenschaft-der-logik-erster-teil-pg6729.txt), Zweites Buch Das Wesen, all three sections, without the Anmerkungen. What it says to the notions of one, each with his wording:
+
+1. The past. Essence is being that has been: "das Wesen ist das vergangene, aber zeitlos vergangene Seyn"; knowing finds it "indem das Wissen sich aus dem unmittelbaren Seyn erinnert". So recollection is in the Logic - but as timeless: the going-into-itself of being, not a record that ages. The author's doubt about drift of records stays open here too.
+
+2. What is found is posited. Reflection "findet ein Unmittelbares vor" which "wird nur darin, daß es verlassen wird"; external reflection takes it as given and what it determines in it stays external to it. Positedness (Gesetztseyn) is what Daseyn is here: "Das Daseyn ist nur Gesetztseyn".
+
+3. Same and different are a third's regard. "Ob Etwas einem andern Etwas gleich ist oder nicht, geht weder das eine noch das andere an"; likeness and unlikeness are "die Rücksicht eines Dritten, die außer ihnen fällt". Kept apart by "insofern" and "in dieser Rücksicht" they destroy themselves and become opposition.
+
+4. Why. The formal ground says the same thing twice ("will man dieselbe Bestimmung ... doppelt sehen"); the real ground says another content, and then "es ist ... ein äußerlicher Grund, welcher ... bestimmt, welcher der Grund ... sey". A thing has a ground and conditions, and they are not the same: "Etwas ist nicht durch seine Bedingung; seine Bedingung ist nicht sein Grund." "Wenn alle Bedingungen einer Sache vorhanden sind, so tritt sie in die Existenz."
+
+5. What a thing is. The thing in itself has no variety of its own: "hat Farbe erst an das Auge gebracht". A property is "nur vorhanden als eine Weise des Verhaltens zu einander". What counts as one thing is an outer joining: "Ein Buch ist ein Ding, und jedes seiner Blätter ist auch ein Ding"; "Die Bestimmtheit, wodurch ein Ding, nur dieses Ding ist, liegt allein in seinen Eigenschaften." This thing is "das Auch" of its matters, which "circuliren aus diesem Dinge unaufgehalten hinaus oder herein".
+
+6. Law and what it leaves out. The law is "das ruhige Abbild" of appearance, present in it, not beyond it; appearance holds the law "aber auch noch mehr, nämlich das Moment der sich selbst bewegenden Form". A law known from experience "erfordert noch einen Beweis" that it is necessary.
+
+7. Whole and parts mutually presuppose each other; "das Ganze als Ganzes nicht den Theilen, sondern dem Ganzen gleich ist". He calls this "das gedankenlose Verhältniß", the dead mechanical aggregate.
+
+8. Inside and outside. "Was Etwas ist, das ist es daher ganz in seiner Äußerlichkeit". What is only inner is for that reason only outer.
+
+9. Possible, real, necessary. "Die reale Möglichkeit einer Sache ist daher die daseyende Mannigfaltigkeit von Umständen, die sich auf sie beziehen"; "unter diesen Bedingungen und Umständen kann nicht etwas Anderes erfolgen". "Was wirklich ist, kann wirken; seine Wirklichkeit giebt Etwas kund durch das, was es hervorbringt."
+
+10. Who brought it forth. "Die Ursache ist nur Ursache, insofern sie eine Wirkung hervorbringt"; only what of its properties shows in the effect is in it as cause ("nach seinen übrigen Eigenschaften ist er nicht Ursache"). Naming a remote cause hides the identity and needs "diese mehrere Ursachen zusammen". The finite cause is itself an effect, hence "den unendlichen Regreß von Ursachen zu Ursachen"; its truth is reciprocity. On living and mental things he calls the cause-effect relation "unstatthaft": they take up what acts on them and turn it into their own.
+
+About
+: lehre-vom-wesen

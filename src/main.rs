@@ -8,20 +8,25 @@
 //!   logik weg NOTION      the steps by which a notion is reached from the beginning
 //!   logik was NOTION      what a notion comes from and what it passes into
 
+use logik::begriff::*;
 use logik::daseyn::*;
+use logik::erscheinung::*;
 use logik::existenz::*;
 use logik::fuersichseyn::*;
 use logik::grund::*;
 use logik::maass::*;
 use logik::quantitaet::*;
 use logik::seyn::*;
+use logik::substanz::*;
+use logik::verhaeltniss::*;
 use logik::wesen::*;
 use logik::wesenheiten::*;
+use logik::wirklichkeit::*;
 use logik::{Beziehung, Eintrag, bestimmungen, beziehungen, weg_zu};
 
 /// The derivation itself, as a chain of calls. It compiles only in this order: no notion can be
 /// used before the step that arrives at it. Returns the last notion reached.
-fn der_gang() -> Existenz {
+fn der_gang() -> Begriff {
     let seyn = Seyn::anfang();
     let nichts = das_seyn_das_unbestimmte_unmittelbare_ist_in_der_that_nichts(seyn);
     let seyn = das_nichts_ist_dasselbe_was_das_reine_seyn_ist(nichts);
@@ -243,7 +248,109 @@ fn der_gang() -> Existenz {
     let unbedingtes =
         bedingung_und_grund_haben_ihre_einheit_im_wahrhaft_unbedingten((bedingung, vollständiger));
 
-    die_sache_tritt_aus_dem_grunde_hervor_in_die_existenz((unbedingtes, bedingung, grund))
+    let existenz =
+        die_sache_tritt_aus_dem_grunde_hervor_in_die_existenz((unbedingtes, bedingung, grund));
+    let ding = das_existirende_etwas_ist_ein_ding(existenz);
+    let ding_an_sich =
+        die_existenz_enthält_den_unterschied_von_ding_an_sich_und_äußerlicher_existenz((
+            existenz, ding,
+        ));
+    let eigenschaft =
+        die_bestimmtheit_des_dings_an_sich_ist_die_eigenschaft((ding_an_sich, äußere));
+    let materien = die_eigenschaft_geht_über_in_selbstständige_materien((ding, eigenschaft));
+    let dieses_ding = das_ding_als_dieses_ist_das_auch_seiner_materien((ding, materien));
+
+    let erscheinung =
+        die_erscheinung_ist_einheit_des_scheins_und_der_existenz((schein, existenz, dieses_ding));
+    let gesetz =
+        die_existenz_geht_in_das_gesetz_als_in_ihren_grund_zurück((existenz, erscheinung));
+    let an_sich_seyende_welt =
+        die_in_sich_reflektirte_erscheinung_ist_eine_an_und_für_sich_seyende_welt(gesetz);
+    let erscheinende_welt =
+        die_an_und_für_sich_seyende_welt_stößt_sich_ab_in_die_welt_der_erscheinung((
+            an_sich_seyende_welt,
+            erscheinung,
+        ));
+
+    let wesentliches_verhältniß =
+        das_gesetz_ist_wesentliches_verhältniß((an_sich_seyende_welt, erscheinende_welt, gesetz));
+    let ganzes = das_wesentliche_verhältniß_ist_unmittelbar_das_des_ganzen_und_der_theile((
+        wesentliches_verhältniß,
+        an_sich_seyende_welt,
+    ));
+    let theile =
+        das_ganze_ist_nur_insofern_es_die_theile_zur_voraussetzung_hat((ganzes, erscheinende_welt));
+    let kraft = die_wahrheit_des_ganzen_und_der_theile_ist_die_kraft((ganzes, theile));
+    let äußerung = die_kraft_geht_in_ihre_äußerung_über(kraft);
+    let inneres =
+        die_kraft_äußert_daß_ihre_äußerlichkeit_identisch_ist_mit_ihrer_innerlichkeit((
+            kraft, äußerung,
+        ));
+    let äußeres = das_innere_ist_unmittelbar_nur_das_äußere((inneres, äußerung));
+
+    let wirklichkeit = das_wesentliche_verhältniß_hat_sich_zur_wirklichkeit_bestimmt((
+        inneres,
+        äußeres,
+        wesentliches_verhältniß,
+    ));
+    let absolutes = die_wirklichkeit_ist_zunächst_das_absolute_als_solches(wirklichkeit);
+    let attribut = das_absolute_in_einer_bestimmtheit_ist_attribut(absolutes);
+    let modus = die_form_des_attributs_ist_gesetzt_als_bloße_art_und_weise(attribut);
+    let wirklichkeit =
+        das_absolute_als_sich_für_sich_selbst_manifestiren_ist_wirklichkeit((absolutes, modus));
+
+    let möglichkeit = die_wirklichkeit_enthält_unmittelbar_die_möglichkeit(wirklichkeit);
+    let zufälligkeit = die_einheit_der_möglichkeit_und_wirklichkeit_ist_die_zufälligkeit((
+        wirklichkeit,
+        möglichkeit,
+    ));
+    let nothwendigkeit =
+        die_identität_der_wirklichkeit_und_möglichkeit_einer_in_der_andern_ist_die_nothwendigkeit(
+            (zufälligkeit, wirklichkeit, möglichkeit),
+        );
+    let reale_wirklichkeit =
+        die_nothwendigkeit_die_einen_inhalt_hat_ist_reale_wirklichkeit(nothwendigkeit);
+    let reale_möglichkeit =
+        die_reale_wirklichkeit_hat_die_reale_möglichkeit_an_ihr_selbst(reale_wirklichkeit);
+    let reale_nothwendigkeit =
+        die_sich_aufhebende_reale_möglichkeit_ist_die_reale_nothwendigkeit(reale_möglichkeit);
+    let absolute_nothwendigkeit =
+        die_absolute_nothwendigkeit_ist_die_wahrheit_der_formellen_und_realen((
+            reale_nothwendigkeit,
+            zufälligkeit,
+        ));
+
+    let substanz =
+        die_identität_des_seyns_in_seiner_negation_mit_sich_ist_substanz(absolute_nothwendigkeit);
+    let accidentalität = die_substanz_als_scheinende_totalität_ist_die_accidentalität(substanz);
+    let macht =
+        der_wechsel_der_accidenzen_ist_die_substanz_als_absolute_macht((substanz, accidentalität));
+    let ursache = das_substantialitäts_verhältniß_geht_in_das_kausalitäts_verhältniß_über((
+        substanz, macht,
+    ));
+    let wirkung = die_aufgehobene_substantialität_das_nur_gesetzte_ist_die_wirkung((
+        ursache,
+        accidentalität,
+    ));
+    let endliche_substanz = die_ursache_erlischt_in_ihrer_wirkung((ursache, wirkung));
+    let regreß =
+        die_endliche_kausalität_läuft_in_den_schlecht_unendlichen_progreß_aus(endliche_substanz);
+    let passive_substanz =
+        die_ursache_setzt_sich_die_passive_substanz_voraus((ursache, endliche_substanz));
+    let gegenwirkung =
+        die_passive_substanz_ist_selbst_in_ursache_verkehrt((ursache, passive_substanz));
+    let wechselwirkung =
+        das_ins_unendliche_auslaufende_wirken_wird_zum_in_sich_zurückkehrenden_wechselwirken((
+            ursache,
+            gegenwirkung,
+            regreß,
+        ));
+
+    die_nothwendigkeit_ist_zur_freiheit_erhoben_dieß_ist_der_begriff((
+        wechselwirkung,
+        substanz,
+        absolute_nothwendigkeit,
+    ))
 }
 
 fn name_von(typ: &str, alle: &[Eintrag]) -> &'static str {
