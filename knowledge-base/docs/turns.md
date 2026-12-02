@@ -35,3 +35,19 @@ About
 
 After
 : 2026-12-02-the-logic-as-rust
+
+
+<a id="2026-12-03-000634"></a>
+### 2026-12-03-000634
+
+At
+: 2026-12-03T00:06:34+01:00
+
+By
+: author
+
+Text
+: good. continue
+
+About
+: seyn-quantitaet-und-maass

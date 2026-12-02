@@ -10,13 +10,15 @@
 
 use logik::daseyn::*;
 use logik::fuersichseyn::*;
+use logik::maass::*;
 use logik::quantitaet::*;
 use logik::seyn::*;
+use logik::wesen::*;
 use logik::{Beziehung, Eintrag, bestimmungen, beziehungen, weg_zu};
 
 /// The derivation itself, as a chain of calls. It compiles only in this order: no notion can be
 /// used before the step that arrives at it. Returns the last notion reached.
-fn der_gang() -> Quantität {
+fn der_gang() -> Wesen {
     let seyn = Seyn::anfang();
     let nichts = das_seyn_das_unbestimmte_unmittelbare_ist_in_der_that_nichts(seyn);
     let seyn = das_nichts_ist_dasselbe_was_das_reine_seyn_ist(nichts);
@@ -89,8 +91,100 @@ fn der_gang() -> Quantität {
     let attraktion = die_repulsion_geht_in_attraktion_über((repulsion, viele_eins));
     let eines_eins =
         repulsion_und_attraktion_haben_ihre_einheit_im_einen_eins((repulsion, attraktion));
+    let quantität = repulsion_und_attraktion_sinken_zusammen_in_die_quantität((
+        eines_eins, repulsion, attraktion,
+    ));
+    let kontinuität =
+        die_attraktion_ist_in_der_quantität_das_moment_der_kontinuität((quantität, attraktion));
+    let diskretion = die_repulsion_ist_in_der_quantität_das_moment_der_diskretion((
+        quantität,
+        repulsion,
+        kontinuität,
+    ));
+    let quantität =
+        die_quantität_ist_die_einheit_der_kontinuität_und_diskretion((kontinuität, diskretion));
+    let kontinuirliche_größe =
+        die_kontinuität_als_einheit_des_diskreten_gesetzt_ist_kontinuirliche_größe((
+            quantität,
+            kontinuität,
+        ));
+    let diskrete_größe =
+        die_quantität_in_ihrer_immanenten_bestimmtheit_dem_eins_gesetzt_ist_diskrete_größe((
+            quantität, diskretion, eins,
+        ));
 
-    repulsion_und_attraktion_sinken_zusammen_in_die_quantität((eines_eins, repulsion, attraktion))
+    let quantum = kontinuirliche_und_diskrete_größe_gehen_darein_über_quanta_zu_seyn((
+        kontinuirliche_größe,
+        diskrete_größe,
+    ));
+    let zahl = das_quantum_vollständig_gesetzt_ist_die_zahl((quantum, eins));
+    let anzahl = die_diskretion_wie_sie_in_der_zahl_ist_ist_die_anzahl((zahl, diskretion));
+    let einheit = die_kontinuität_wie_sie_in_der_zahl_ist_ist_die_einheit((zahl, kontinuität));
+    let extensive_größe =
+        das_quantum_mit_seiner_grenze_als_vielfachem_ist_extensive_größe((zahl, anzahl));
+    let grad = die_extensive_größe_geht_in_intensive_größe_über(extensive_größe);
+    let _extensive_größe = die_intensive_größe_ist_eben_so_wesentlich_extensive_größe(grad);
+    let schlechte_unendlichkeit =
+        das_außersichseyn_des_quantums_ist_zunächst_die_schlechte_unendlichkeit(grad);
+    let progreß =
+        das_quantum_schickt_sich_über_sich_hinaus_und_verfällt_in_den_unendlichen_progreß((
+            grad,
+            schlechte_unendlichkeit,
+        ));
+
+    let verhältniß =
+        das_quantum_in_seiner_äußerlichkeit_auf_sich_bezogen_ist_das_quantitative_verhältniß((
+            progreß,
+            grad,
+            schlechte_unendlichkeit,
+        ));
+    let direktes = das_verhältniß_als_unmittelbar_ist_das_direkte_verhältniß(verhältniß);
+    let exponent =
+        die_eine_bestimmtheit_beider_seiten_ist_der_exponent((direktes, einheit, anzahl));
+    let umgekehrtes =
+        das_direkte_verhältniß_hebt_sich_auf_in_das_umgekehrte_verhältniß((direktes, exponent));
+    let potenzenverhältniß =
+        das_umgekehrte_verhältniß_ist_zum_potenzenverhältniß_bestimmt((umgekehrtes, exponent));
+
+    let maaß =
+        die_wahrheit_des_quantums_ist_maaß_zu_seyn((potenzenverhältniß, qualität, quantität));
+    let specifisches_quantum = das_maaß_ist_zunächst_ein_unmittelbares_specifisches_quantum(maaß);
+    let regel = das_maaß_äußerlich_gegen_das_bloße_quantum_ist_die_regel(specifisches_quantum);
+    let specificirendes = das_maaß_ist_nicht_nur_äußerliche_regel_sondern_specificirendes_maaß(
+        (regel, specifisches_quantum),
+    );
+    let realisirtes = beide_seiten_als_qualitativ_bestimmte_quanta_sind_das_realisirte_maaß((
+        specificirendes,
+        potenzenverhältniß,
+    ));
+    let fürsichseyn_im_maaße =
+        das_specificirte_und_das_unmittelbare_maaß_haben_ihre_einheit_im_fürsichseyn_des_maaßes(
+            (realisirtes, direktes, exponent),
+        );
+
+    let reales = das_maaß_ist_bestimmt_zu_einer_beziehung_von_maaßen(fürsichseyn_im_maaße);
+    let selbstständiges = das_reale_maaß_ist_erstens_ein_selbstständiges_maaß(reales);
+    let reihe =
+        die_specifische_selbstständigkeit_geht_in_eine_reihe_von_maaßen_über(selbstständiges);
+    let wahlverwandtschaft =
+        die_verwandtschaft_zu_den_mehrern_ist_als_ausschließende_wahlverwandtschaft(reihe);
+    let knotenlinie = das_ausschließende_maaß_stößt_sich_von_sich_selbst_ab_zur_knotenlinie(
+        wahlverwandtschaft,
+    );
+    let sprung = der_übergang_von_einer_qualität_in_die_andere_ist_ein_sprung(knotenlinie);
+    let maaßloses = das_maaß_geht_im_maaßlosen_zu_grunde((knotenlinie, sprung));
+    let substrat = dem_wechsel_der_maaße_liegt_ein_substrat_zu_grunde((knotenlinie, maaßloses));
+    let zustand = die_maaße_sind_zu_zuständen_herabgesetzt((selbstständiges, substrat));
+
+    let indifferenz = alle_bestimmtheiten_des_seyns_heben_sich_auf_in_die_absolute_indifferenz((
+        maaß, substrat, zustand,
+    ));
+    let faktoren = die_unterschiede_an_der_indifferenz_sind_im_umgekehrten_verhältnisse((
+        indifferenz,
+        umgekehrtes,
+    ));
+
+    das_seyn_ist_zum_wesen_bestimmt((seyn, indifferenz, faktoren))
 }
 
 fn name_von(typ: &str, alle: &[Eintrag]) -> &'static str {

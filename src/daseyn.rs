@@ -209,7 +209,7 @@ gang! {
     fn was_etwas_und_anderes_zusammenschließt_und_abscheidet_ist_die_grenze((Bestimmung, Beschaffenheit, Etwas, Anderes)) -> Grenze;
 
     /// Something, posited with its immanent limit as its own contradiction, is the finite.
-    GesetztAls ["Zweites Kapitel, B. Die Endlichkeit, b. Bestimmung, Beschaffenheit und Grenze, 3."]
+    GesetztAlsWiderspruch ["Zweites Kapitel, B. Die Endlichkeit, b. Bestimmung, Beschaffenheit und Grenze, 3."]
     "Etwas mit seiner immanenten Grenze gesetzt als der Widerspruch seiner selbst, durch den es über sich hinausgewiesen und getrieben wird, ist das Endliche."
     fn etwas_mit_seiner_immanenten_grenze_ist_das_endliche((Etwas, Grenze)) -> Endliches;
 
