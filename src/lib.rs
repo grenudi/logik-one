@@ -13,14 +13,17 @@
 //! step names where it comes from. What it does not prove: that Hegel's arguments hold.
 
 pub mod daseyn;
+pub mod erscheinung;
 pub mod existenz;
 pub mod fuersichseyn;
 pub mod grund;
 pub mod maass;
 pub mod quantitaet;
 pub mod seyn;
+pub mod verhaeltniss;
 pub mod wesen;
 pub mod wesenheiten;
+pub mod wirklichkeit;
 
 /// A notion of the Logic, as a type: its name as printed, today's spelling, an English word for
 /// it, the place in the work where it is introduced, and Hegel's wording there.
@@ -263,6 +266,9 @@ pub fn bestimmungen() -> Vec<Eintrag> {
         wesenheiten::BESTIMMUNGEN,
         grund::BESTIMMUNGEN,
         existenz::BESTIMMUNGEN,
+        erscheinung::BESTIMMUNGEN,
+        verhaeltniss::BESTIMMUNGEN,
+        wirklichkeit::BESTIMMUNGEN,
     ]
     .concat()
 }
@@ -279,6 +285,9 @@ pub fn beziehungen() -> Vec<Beziehung> {
         wesenheiten::BEZIEHUNGEN,
         grund::BEZIEHUNGEN,
         existenz::BEZIEHUNGEN,
+        erscheinung::BEZIEHUNGEN,
+        verhaeltniss::BEZIEHUNGEN,
+        wirklichkeit::BEZIEHUNGEN,
     ]
     .concat()
 }

@@ -9,19 +9,22 @@
 //!   logik was NOTION      what a notion comes from and what it passes into
 
 use logik::daseyn::*;
+use logik::erscheinung::*;
 use logik::existenz::*;
 use logik::fuersichseyn::*;
 use logik::grund::*;
 use logik::maass::*;
 use logik::quantitaet::*;
 use logik::seyn::*;
+use logik::verhaeltniss::*;
 use logik::wesen::*;
 use logik::wesenheiten::*;
+use logik::wirklichkeit::*;
 use logik::{Beziehung, Eintrag, bestimmungen, beziehungen, weg_zu};
 
 /// The derivation itself, as a chain of calls. It compiles only in this order: no notion can be
 /// used before the step that arrives at it. Returns the last notion reached.
-fn der_gang() -> Existenz {
+fn der_gang() -> Wirklichkeit {
     let seyn = Seyn::anfang();
     let nichts = das_seyn_das_unbestimmte_unmittelbare_ist_in_der_that_nichts(seyn);
     let seyn = das_nichts_ist_dasselbe_was_das_reine_seyn_ist(nichts);
@@ -243,7 +246,51 @@ fn der_gang() -> Existenz {
     let unbedingtes =
         bedingung_und_grund_haben_ihre_einheit_im_wahrhaft_unbedingten((bedingung, vollständiger));
 
-    die_sache_tritt_aus_dem_grunde_hervor_in_die_existenz((unbedingtes, bedingung, grund))
+    let existenz =
+        die_sache_tritt_aus_dem_grunde_hervor_in_die_existenz((unbedingtes, bedingung, grund));
+    let ding = das_existirende_etwas_ist_ein_ding(existenz);
+    let ding_an_sich =
+        die_existenz_enthält_den_unterschied_von_ding_an_sich_und_äußerlicher_existenz((
+            existenz, ding,
+        ));
+    let eigenschaft =
+        die_bestimmtheit_des_dings_an_sich_ist_die_eigenschaft((ding_an_sich, äußere));
+    let materien = die_eigenschaft_geht_über_in_selbstständige_materien((ding, eigenschaft));
+    let dieses_ding = das_ding_als_dieses_ist_das_auch_seiner_materien((ding, materien));
+
+    let erscheinung =
+        die_erscheinung_ist_einheit_des_scheins_und_der_existenz((schein, existenz, dieses_ding));
+    let gesetz =
+        die_existenz_geht_in_das_gesetz_als_in_ihren_grund_zurück((existenz, erscheinung));
+    let an_sich_seyende_welt =
+        die_in_sich_reflektirte_erscheinung_ist_eine_an_und_für_sich_seyende_welt(gesetz);
+    let erscheinende_welt =
+        die_an_und_für_sich_seyende_welt_stößt_sich_ab_in_die_welt_der_erscheinung((
+            an_sich_seyende_welt,
+            erscheinung,
+        ));
+
+    let wesentliches_verhältniß =
+        das_gesetz_ist_wesentliches_verhältniß((an_sich_seyende_welt, erscheinende_welt, gesetz));
+    let ganzes = das_wesentliche_verhältniß_ist_unmittelbar_das_des_ganzen_und_der_theile((
+        wesentliches_verhältniß,
+        an_sich_seyende_welt,
+    ));
+    let theile =
+        das_ganze_ist_nur_insofern_es_die_theile_zur_voraussetzung_hat((ganzes, erscheinende_welt));
+    let kraft = die_wahrheit_des_ganzen_und_der_theile_ist_die_kraft((ganzes, theile));
+    let äußerung = die_kraft_geht_in_ihre_äußerung_über(kraft);
+    let inneres =
+        die_kraft_äußert_daß_ihre_äußerlichkeit_identisch_ist_mit_ihrer_innerlichkeit((
+            kraft, äußerung,
+        ));
+    let äußeres = das_innere_ist_unmittelbar_nur_das_äußere((inneres, äußerung));
+
+    das_wesentliche_verhältniß_hat_sich_zur_wirklichkeit_bestimmt((
+        inneres,
+        äußeres,
+        wesentliches_verhältniß,
+    ))
 }
 
 fn name_von(typ: &str, alle: &[Eintrag]) -> &'static str {
