@@ -148,3 +148,18 @@ Done
 
 About
 : lehre-vom-begriff
+
+---
+
+
+<a id="2026-12-09-licence-0bsd-said-once"></a>
+### Licence 0BSD, said once
+
+Entry date
+: 2026-12-09
+
+Done
+: The repository's licence is said once: a root LICENSE with the 0BSD text, the Cargo.toml field 0BSD, and the README's Licence section pointing at it (the author's ask of 2026-12-09, practice licence-said-once). REUSE.toml and the licence check knowledge-base/bin/check-licences.sh with its CI step are taken out. The two Project Gutenberg files in text/ keep the Project Gutenberg licence text inside them.
+
+About
+: der-text

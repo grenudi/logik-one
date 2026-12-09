@@ -36,5 +36,3 @@ jobs:
           tad canon && tad render
           git add --intent-to-add . && git diff --exit-code --stat || {
             echo "data/ or docs/ is not what tad writes: run tad canon && tad render, and commit"; exit 1; }
-      - name: every tracked file has a licence (REUSE.toml), its text present
-        run: sh knowledge-base/bin/check-licences.sh
