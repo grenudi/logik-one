@@ -57,5 +57,4 @@ spelling and an English word are carried with each notion.
 
 ## Licence
 
-What is written here is 0BSD: [LICENSE](LICENSE). The files in `text/` are Hegel's work as distributed by Project
-Gutenberg, kept whole with the Project Gutenberg licence text inside them.
+[0BSD](LICENSE).

@@ -6,7 +6,7 @@
 - [Decisions](decisions.md): 1
 - [Hardware](hardware.md): 0
 - [Research](research.md): 5
-- [Session Log](session_log.md): 8
+- [Session Log](session_log.md): 9
 - [Sources](sources.md): 0
 - [Subjects](subjects.md): 5
 - [Summaries](summaries.md): 0
